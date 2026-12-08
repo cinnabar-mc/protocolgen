@@ -1,7 +1,7 @@
 {
   "minecraft_version": "1.26.70",
   "protocol_version": 2259,
-  "source_lock_sha256": "e7b806555d26efe59fbb077d352c4d04d49267121ba9146d105595394599fa5d",
+  "source_lock_sha256": "f51f577d60a20c246f8ce88138872cc1936f241562dcd8929b5c037960373601",
   "source_lock": {
     "schema_version": 2,
     "release": "1.26.70",
@@ -16,7 +16,7 @@
       },
       "mojang_samples": {
         "repository": "Mojang/bedrock-samples",
-        "revision": "847bd28a260da9369f0dfd4fded1893ccf5aed86"
+        "revision": "8f675ac1018d3c170a8cc1027421275c7867ad2b"
       },
       "native": {
         "repository": "didntpot/bedrock-data",
@@ -31,7 +31,7 @@
       "block_metadata": {
         "upstream": "mojang_samples",
         "file": "metadata/vanilladata_modules/mojang-blocks.json",
-        "sha256": "044d494af33347eb1f0e76bab64ce04f44261ec3dac7d1938549a41cf0a770ba",
+        "sha256": "9705cfb069268d2d31bcb65316c86192d7574a0f4f6d9177616b170c6737716e",
         "description": "Official Mojang block-property metadata used by block-state capture tools"
       },
       "block_palette": {
@@ -116,8 +116,8 @@
       "resource_pack": {
         "upstream": "mojang_samples",
         "archive": true,
-        "sha256": "48374e11c5696adc8f4b3b39b0837192917e07179e671297e23c382de5a343d7",
-        "description": "Official Mojang/bedrock-samples v1.26.50.27-preview resources for the 1.26.50 content line"
+        "sha256": "4db2715fbab4bd1aa0c68295795c906cd214edd556441d2afe5ac1b7ab661e53",
+        "description": "Official Mojang/bedrock-samples v1.26.70.3 resources"
       },
       "special_mining_tools": {
         "upstream": "prismarine",

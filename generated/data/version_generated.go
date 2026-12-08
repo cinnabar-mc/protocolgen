@@ -9,7 +9,7 @@ const (
 	NativeRef  = "bfd8f554a6cec60e5bdb150fd26d6da15676183f"
 	BDSVersion = "1.26.32.2"
 	// SemanticSourceLockSHA256 identifies the lock used for semantic generation.
-	SemanticSourceLockSHA256 = "e7b806555d26efe59fbb077d352c4d04d49267121ba9146d105595394599fa5d"
+	SemanticSourceLockSHA256 = "f51f577d60a20c246f8ce88138872cc1936f241562dcd8929b5c037960373601"
 )
 
 var GeneratedCounts = Counts{
