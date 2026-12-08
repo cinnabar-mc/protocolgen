@@ -58,6 +58,15 @@
       "minecraft_version": "1.26.60",
       "protocol_version": 2225,
       "snapshot": "1.26.60"
+    },
+    "1.26.70": {
+      "aliases": [
+        "1.26.70"
+      ],
+      "channel": "preview",
+      "minecraft_version": "1.26.70",
+      "protocol_version": 2259,
+      "snapshot": "1.26.70"
     }
   },
   "schema_version": 1

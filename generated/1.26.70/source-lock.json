@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "target": {
+    "minecraft_version": "1.26.70",
+    "protocol_version": 2259
+  },
+  "sources": [
+    {
+      "id": "mojang",
+      "kind": "mojang",
+      "revision": "772b0b69342e9d0f6bf69d3852db4af2f0a85102",
+      "digest": "sha256:73fd124c9e6aa3a24f779aa450538f5939de1c4a248cba91474368f105e6eb56",
+      "locator": "https://github.com/Mojang/bedrock-protocol-docs/tree/772b0b69342e9d0f6bf69d3852db4af2f0a85102/json",
+      "minecraft_version": "1.26.70",
+      "protocol_version": 2259
+    },
+    {
+      "id": "endstone",
+      "kind": "endstone",
+      "revision": "9bd126a1483282d55a8fed7410fffc25ab6a5381",
+      "digest": "sha256:2ef87b192d95296c13b9e85f3f9e5b7600add1a74d5378bcb11f3b56838f72ac",
+      "locator": "https://github.com/EndstoneMC/protocol-docs/tree/9bd126a1483282d55a8fed7410fffc25ab6a5381",
+      "minecraft_version": "1.26.70",
+      "protocol_version": 2259
+    }
+  ]
+}

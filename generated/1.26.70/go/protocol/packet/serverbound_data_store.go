@@ -1,0 +1,20 @@
+// Code generated from canonical protocol manifest v2. DO NOT EDIT.
+
+package packet
+
+import (
+	"protocolgen/generated/1.26.70/go/protocol"
+)
+
+type ServerboundDataStore struct {
+	Update protocol.BedrockDDUIDataStoreUpdate
+}
+
+// ID ...
+func (*ServerboundDataStore) ID() uint32 {
+	return IDServerboundDataStore
+}
+
+func (pk *ServerboundDataStore) Marshal(io protocol.IO) {
+	pk.Update.Marshal(io)
+}

@@ -1,0 +1,47 @@
+{
+  "operations": [
+    {
+      "id": "death-info-fields-are-not-wrapped",
+      "file": "DeathInfoPacketPayload.json",
+      "pointer": "/properties",
+      "pre_patch_sha256": "sha256:7135c996eaf2a6f1ef0976b2dbdfc5e5e9e7eb1e6d4de32a4ee39cd154e7dbf5",
+      "replace": {
+        "Death Cause Attack Name": {
+          "type": "string",
+          "x-ordinal-index": 0
+        },
+        "Death Cause Message List": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "x-ordinal-index": 1
+        }
+      },
+      "why": "DeathInfo writes two packet fields directly rather than a nested DeathCauseMessageType wrapper.",
+      "evidence": [
+        {
+          "locator": "https://github.com/CloudburstMC/Protocol/blob/fbbeee7d63f1ea3c586a6d5907bd69196679aee6/bedrock-codec/src/main/java/org/cloudburstmc/protocol/bedrock/codec/v534/serializer/DeathInfoSerializer_v534.java",
+          "summary": "The inherited serializer writes the cause string and message array directly."
+        }
+      ]
+    },
+    {
+      "id": "death-info-required-fields-follow-flat-layout",
+      "file": "DeathInfoPacketPayload.json",
+      "pointer": "/required",
+      "pre_patch_sha256": "sha256:3ee555d5389102bc31c1d0f3542a2fbe9a34b99a44bb4084ab6eab4f375f71c7",
+      "replace": [
+        "Death Cause Attack Name",
+        "Death Cause Message List"
+      ],
+      "why": "Both directly encoded DeathInfo fields are required.",
+      "evidence": [
+        {
+          "locator": "https://github.com/CloudburstMC/Protocol/blob/fbbeee7d63f1ea3c586a6d5907bd69196679aee6/bedrock-codec/src/main/java/org/cloudburstmc/protocol/bedrock/codec/v534/serializer/DeathInfoSerializer_v534.java",
+          "summary": "The inherited serializer unconditionally writes both fields."
+        }
+      ]
+    }
+  ]
+}
