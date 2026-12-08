@@ -9,8 +9,8 @@ var OrangePoplarLeaves = Block{
 }
 
 var orangePoplarLeavesStates = [...]State{
-	{Hash: 3276109443, Block: 1233, Properties: 3414},
-	{Hash: 2220802872, Block: 1233, Properties: 3414},
-	{Hash: 4282607088, Block: 1233, Properties: 3414},
-	{Hash: 1042946363, Block: 1233, Properties: 3414},
+	{Hash: 3276109443, Block: 1255, Properties: 3483},
+	{Hash: 2220802872, Block: 1255, Properties: 3483},
+	{Hash: 4282607088, Block: 1255, Properties: 3483},
+	{Hash: 1042946363, Block: 1255, Properties: 3483},
 }

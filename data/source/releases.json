@@ -1,6 +1,6 @@
 {
   "default_capture": "1.26.44",
-  "default_protocol": "1.26.60",
+  "default_protocol": "1.26.70",
   "releases": {
     "1.26.40": {
       "aliases": [
@@ -63,7 +63,7 @@
       "aliases": [
         "1.26.70"
       ],
-      "channel": "preview",
+      "channel": "retail",
       "minecraft_version": "1.26.70",
       "protocol_version": 2259,
       "snapshot": "1.26.70"

@@ -9,6 +9,6 @@ var YellowConcreteSlab = Block{
 }
 
 var yellowConcreteSlabStates = [...]State{
-	{Hash: 1669504351, Block: 256, Properties: 1065},
-	{Hash: 2034455872, Block: 256, Properties: 1066},
+	{Hash: 1669504351, Block: 262, Properties: 308},
+	{Hash: 2034455872, Block: 262, Properties: 309},
 }

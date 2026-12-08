@@ -9,8 +9,8 @@ var AzaleaLeavesFlowered = Block{
 }
 
 var azaleaLeavesFloweredStates = [...]State{
-	{Hash: 4068694843, Block: 950, Properties: 2788},
-	{Hash: 3013388272, Block: 950, Properties: 2788},
-	{Hash: 2011083496, Block: 950, Properties: 2788},
-	{Hash: 3066390067, Block: 950, Properties: 2788},
+	{Hash: 4068694843, Block: 969, Properties: 2861},
+	{Hash: 3013388272, Block: 969, Properties: 2861},
+	{Hash: 2011083496, Block: 969, Properties: 2861},
+	{Hash: 3066390067, Block: 969, Properties: 2861},
 }

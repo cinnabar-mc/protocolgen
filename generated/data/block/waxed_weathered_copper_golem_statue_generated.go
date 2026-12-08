@@ -9,8 +9,8 @@ var WaxedWeatheredCopperGolemStatue = Block{
 }
 
 var waxedWeatheredCopperGolemStatueStates = [...]State{
-	{Hash: 2900043720, Block: 633, Properties: 1978},
-	{Hash: 3948474741, Block: 633, Properties: 1978},
-	{Hash: 1429712102, Block: 633, Properties: 1978},
-	{Hash: 1742919087, Block: 633, Properties: 1978},
+	{Hash: 2900043720, Block: 646, Properties: 1989},
+	{Hash: 3948474741, Block: 646, Properties: 1989},
+	{Hash: 1429712102, Block: 646, Properties: 1989},
+	{Hash: 1742919087, Block: 646, Properties: 1989},
 }

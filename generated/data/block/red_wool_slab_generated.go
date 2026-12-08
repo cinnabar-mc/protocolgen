@@ -9,6 +9,6 @@ var RedWoolSlab = Block{
 }
 
 var redWoolSlabStates = [...]State{
-	{Hash: 2321831323, Block: 510, Properties: 963},
-	{Hash: 1121226308, Block: 510, Properties: 964},
+	{Hash: 2321831323, Block: 520, Properties: 964},
+	{Hash: 1121226308, Block: 520, Properties: 965},
 }

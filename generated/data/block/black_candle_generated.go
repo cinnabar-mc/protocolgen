@@ -9,12 +9,12 @@ var BlackCandle = Block{
 }
 
 var blackCandleStates = [...]State{
-	{Hash: 3785281241, Block: 58, Properties: 299},
-	{Hash: 2760770478, Block: 58, Properties: 300},
-	{Hash: 4022014519, Block: 58, Properties: 301},
-	{Hash: 2395093540, Block: 58, Properties: 302},
-	{Hash: 2729974670, Block: 58, Properties: 303},
-	{Hash: 3816077049, Block: 58, Properties: 304},
-	{Hash: 2966707948, Block: 58, Properties: 305},
-	{Hash: 3450400111, Block: 58, Properties: 306},
+	{Hash: 3785281241, Block: 59, Properties: 300},
+	{Hash: 2760770478, Block: 59, Properties: 301},
+	{Hash: 4022014519, Block: 59, Properties: 302},
+	{Hash: 2395093540, Block: 59, Properties: 303},
+	{Hash: 2729974670, Block: 59, Properties: 304},
+	{Hash: 3816077049, Block: 59, Properties: 305},
+	{Hash: 2966707948, Block: 59, Properties: 306},
+	{Hash: 3450400111, Block: 59, Properties: 307},
 }

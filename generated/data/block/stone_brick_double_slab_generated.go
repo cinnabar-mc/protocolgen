@@ -9,6 +9,6 @@ var StoneBrickDoubleSlab = Block{
 }
 
 var stoneBrickDoubleSlabStates = [...]State{
-	{Hash: 981620885, Block: 533, Properties: 483},
-	{Hash: 895500866, Block: 533, Properties: 483},
+	{Hash: 981620885, Block: 544, Properties: 482},
+	{Hash: 895500866, Block: 544, Properties: 482},
 }

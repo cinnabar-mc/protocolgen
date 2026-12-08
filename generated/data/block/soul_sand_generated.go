@@ -9,5 +9,5 @@ var SoulSand = Block{
 }
 
 var soulSandStates = [...]State{
-	{Hash: 3005092372, Block: 805, Properties: 2419},
+	{Hash: 3005092372, Block: 821, Properties: 2493},
 }

@@ -4,19 +4,19 @@ package data
 
 const (
 	SchemaVersion = 1
-	CloudburstRef = "293c848098cc636a2758937fb6610b8bed1f12c5"
+	CloudburstRef = "dd2130a5f71c598cd6ce59e15bf4af29fdfe5be0"
 	// NativeRef pins native block, biome and item measurements independently of shapes.
-	NativeRef  = "1e041bf547b7c12e94d2b998f68d5ed146975742"
+	NativeRef  = "bfd8f554a6cec60e5bdb150fd26d6da15676183f"
 	BDSVersion = "1.26.32.2"
 	// SemanticSourceLockSHA256 identifies the lock used for semantic generation.
-	SemanticSourceLockSHA256 = "a1c1c5faa367c92257dd19aa4521033e707f93868035cec568a6cc70a82dd953"
+	SemanticSourceLockSHA256 = "e7b806555d26efe59fbb077d352c4d04d49267121ba9146d105595394599fa5d"
 )
 
 var GeneratedCounts = Counts{
-	BlockStates:                 23960,
-	Biomes:                      89,
+	BlockStates:                 25047,
+	Biomes:                      90,
 	VoxelShapes:                 220,
 	Entities:                    96,
 	Foods:                       38,
-	UnavailableLiquidClipShapes: 30,
+	UnavailableLiquidClipShapes: 0,
 }

@@ -9,6 +9,6 @@ var PolishedCinnabarSlab = Block{
 }
 
 var polishedCinnabarSlabStates = [...]State{
-	{Hash: 2299791994, Block: 675, Properties: 2069},
-	{Hash: 277188011, Block: 675, Properties: 2070},
+	{Hash: 2299791994, Block: 689, Properties: 2079},
+	{Hash: 277188011, Block: 689, Properties: 2080},
 }

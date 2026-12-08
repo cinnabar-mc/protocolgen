@@ -9,5 +9,5 @@ var EndGateway = Block{
 }
 
 var endGatewayStates = [...]State{
-	{Hash: 1001207856, Block: 48, Properties: 218},
+	{Hash: 1001207856, Block: 49, Properties: 219},
 }

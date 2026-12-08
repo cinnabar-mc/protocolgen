@@ -9,6 +9,6 @@ var OxidizedCopperLantern = Block{
 }
 
 var oxidizedCopperLanternStates = [...]State{
-	{Hash: 2084297703, Block: 886, Properties: 1945},
-	{Hash: 1028991132, Block: 886, Properties: 1946},
+	{Hash: 2084297703, Block: 904, Properties: 1956},
+	{Hash: 1028991132, Block: 904, Properties: 1957},
 }

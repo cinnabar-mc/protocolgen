@@ -9,6 +9,6 @@ var CinnabarSlab = Block{
 }
 
 var cinnabarSlabStates = [...]State{
-	{Hash: 2811396302, Block: 1420, Properties: 2069},
-	{Hash: 2164626567, Block: 1420, Properties: 2070},
+	{Hash: 2811396302, Block: 1445, Properties: 2079},
+	{Hash: 2164626567, Block: 1445, Properties: 2080},
 }

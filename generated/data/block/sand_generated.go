@@ -9,5 +9,5 @@ var Sand = Block{
 }
 
 var sandStates = [...]State{
-	{Hash: 138639715, Block: 476, Properties: 1622},
+	{Hash: 138639715, Block: 486, Properties: 1626},
 }

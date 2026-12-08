@@ -9,9 +9,9 @@ var PotentSulfur = Block{
 }
 
 var potentSulfurStates = [...]State{
-	{Hash: 3634701163, Block: 829, Properties: 2489},
-	{Hash: 211563958, Block: 829, Properties: 2489},
-	{Hash: 2755781955, Block: 829, Properties: 2489},
-	{Hash: 2782319079, Block: 829, Properties: 2489},
-	{Hash: 1688575440, Block: 829, Properties: 2489},
+	{Hash: 3634701163, Block: 846, Properties: 2563},
+	{Hash: 211563958, Block: 846, Properties: 2563},
+	{Hash: 2755781955, Block: 846, Properties: 2563},
+	{Hash: 2782319079, Block: 846, Properties: 2563},
+	{Hash: 1688575440, Block: 846, Properties: 2563},
 }

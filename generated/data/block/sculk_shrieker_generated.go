@@ -9,8 +9,8 @@ var SculkShrieker = Block{
 }
 
 var sculkShriekerStates = [...]State{
-	{Hash: 879274693, Block: 79, Properties: 434},
-	{Hash: 1061393758, Block: 79, Properties: 434},
-	{Hash: 4118935418, Block: 79, Properties: 434},
-	{Hash: 2116700329, Block: 79, Properties: 434},
+	{Hash: 879274693, Block: 80, Properties: 431},
+	{Hash: 1061393758, Block: 80, Properties: 431},
+	{Hash: 4118935418, Block: 80, Properties: 431},
+	{Hash: 2116700329, Block: 80, Properties: 431},
 }

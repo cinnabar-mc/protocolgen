@@ -9,8 +9,8 @@ var Loom = Block{
 }
 
 var loomStates = [...]State{
-	{Hash: 3620856703, Block: 414, Properties: 1476},
-	{Hash: 3682331526, Block: 414, Properties: 1476},
-	{Hash: 3743806349, Block: 414, Properties: 1476},
-	{Hash: 3805281172, Block: 414, Properties: 1476},
+	{Hash: 3620856703, Block: 423, Properties: 1485},
+	{Hash: 3682331526, Block: 423, Properties: 1485},
+	{Hash: 3743806349, Block: 423, Properties: 1485},
+	{Hash: 3805281172, Block: 423, Properties: 1485},
 }

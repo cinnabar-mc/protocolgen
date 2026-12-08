@@ -9,6 +9,6 @@ var DarkPrismarineDoubleSlab = Block{
 }
 
 var darkPrismarineDoubleSlabStates = [...]State{
-	{Hash: 3491881247, Block: 109, Properties: 538},
-	{Hash: 2233858048, Block: 109, Properties: 538},
+	{Hash: 3491881247, Block: 112, Properties: 537},
+	{Hash: 2233858048, Block: 112, Properties: 537},
 }

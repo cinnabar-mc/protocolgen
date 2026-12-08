@@ -9,5 +9,5 @@ var InfoUpdate = Block{
 }
 
 var infoUpdateStates = [...]State{
-	{Hash: 2407365888, Block: 91, Properties: 478},
+	{Hash: 2407365888, Block: 94, Properties: 477},
 }

@@ -9,7 +9,7 @@ var StrippedJungleWood = Block{
 }
 
 var strippedJungleWoodStates = [...]State{
-	{Hash: 490498551, Block: 143, Properties: 431},
-	{Hash: 3730159276, Block: 143, Properties: 431},
-	{Hash: 1545805122, Block: 143, Properties: 431},
+	{Hash: 490498551, Block: 147, Properties: 428},
+	{Hash: 3730159276, Block: 147, Properties: 428},
+	{Hash: 1545805122, Block: 147, Properties: 428},
 }

@@ -9,5 +9,5 @@ var BrainCoral = Block{
 }
 
 var brainCoralStates = [...]State{
-	{Hash: 2251174062, Block: 226, Properties: 923},
+	{Hash: 2251174062, Block: 232, Properties: 924},
 }

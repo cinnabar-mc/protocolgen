@@ -9,6 +9,6 @@ var CrimsonDoubleSlab = Block{
 }
 
 var crimsonDoubleSlabStates = [...]State{
-	{Hash: 2390642915, Block: 232, Properties: 965},
-	{Hash: 416913788, Block: 232, Properties: 965},
+	{Hash: 2390642915, Block: 238, Properties: 966},
+	{Hash: 416913788, Block: 238, Properties: 966},
 }

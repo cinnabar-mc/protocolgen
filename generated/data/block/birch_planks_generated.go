@@ -9,5 +9,5 @@ var BirchPlanks = Block{
 }
 
 var birchPlanksStates = [...]State{
-	{Hash: 2430443199, Block: 706, Properties: 2171},
+	{Hash: 2430443199, Block: 721, Properties: 2182},
 }

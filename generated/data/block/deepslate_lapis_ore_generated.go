@@ -9,5 +9,5 @@ var DeepslateLapisOre = Block{
 }
 
 var deepslateLapisOreStates = [...]State{
-	{Hash: 3369869386, Block: 1160, Properties: 2686},
+	{Hash: 3369869386, Block: 1180, Properties: 106},
 }

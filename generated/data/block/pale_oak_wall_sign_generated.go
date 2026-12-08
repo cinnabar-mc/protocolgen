@@ -9,10 +9,10 @@ var PaleOakWallSign = Block{
 }
 
 var paleOakWallSignStates = [...]State{
-	{Hash: 3697065381, Block: 173, Properties: 773},
-	{Hash: 3758540204, Block: 173, Properties: 773},
-	{Hash: 3574115735, Block: 173, Properties: 774},
-	{Hash: 3635590558, Block: 173, Properties: 775},
-	{Hash: 3942964673, Block: 173, Properties: 776},
-	{Hash: 4004439496, Block: 173, Properties: 777},
+	{Hash: 3697065381, Block: 179, Properties: 775},
+	{Hash: 3758540204, Block: 179, Properties: 775},
+	{Hash: 3574115735, Block: 179, Properties: 776},
+	{Hash: 3635590558, Block: 179, Properties: 777},
+	{Hash: 3942964673, Block: 179, Properties: 778},
+	{Hash: 4004439496, Block: 179, Properties: 779},
 }

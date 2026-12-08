@@ -9,7 +9,7 @@ var StrippedWarpedHyphae = Block{
 }
 
 var strippedWarpedHyphaeStates = [...]State{
-	{Hash: 3286477979, Block: 775, Properties: 2357},
-	{Hash: 2231171408, Block: 775, Properties: 2357},
-	{Hash: 46817254, Block: 775, Properties: 2357},
+	{Hash: 3286477979, Block: 790, Properties: 2431},
+	{Hash: 2231171408, Block: 790, Properties: 2431},
+	{Hash: 46817254, Block: 790, Properties: 2431},
 }

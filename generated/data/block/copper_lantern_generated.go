@@ -9,6 +9,6 @@ var CopperLantern = Block{
 }
 
 var copperLanternStates = [...]State{
-	{Hash: 639828303, Block: 1473, Properties: 3487},
-	{Hash: 3879489028, Block: 1473, Properties: 3488},
+	{Hash: 639828303, Block: 1500, Properties: 3556},
+	{Hash: 3879489028, Block: 1500, Properties: 3557},
 }

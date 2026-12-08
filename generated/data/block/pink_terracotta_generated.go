@@ -9,5 +9,5 @@ var PinkTerracotta = Block{
 }
 
 var pinkTerracottaStates = [...]State{
-	{Hash: 2256229938, Block: 447, Properties: 1571},
+	{Hash: 2256229938, Block: 456, Properties: 1575},
 }

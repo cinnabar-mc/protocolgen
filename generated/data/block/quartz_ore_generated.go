@@ -9,5 +9,5 @@ var QuartzOre = Block{
 }
 
 var quartzOreStates = [...]State{
-	{Hash: 4089001907, Block: 569, Properties: 1856},
+	{Hash: 4089001907, Block: 580, Properties: 13},
 }

@@ -9,5 +9,5 @@ var Sponge = Block{
 }
 
 var spongeStates = [...]State{
-	{Hash: 4200304857, Block: 192, Properties: 32},
+	{Hash: 4200304857, Block: 198, Properties: 32},
 }

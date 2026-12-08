@@ -9,6 +9,6 @@ var BirchDoubleSlab = Block{
 }
 
 var birchDoubleSlabStates = [...]State{
-	{Hash: 3953840840, Block: 1441, Properties: 2171},
-	{Hash: 4009874837, Block: 1441, Properties: 2171},
+	{Hash: 3953840840, Block: 1466, Properties: 2182},
+	{Hash: 4009874837, Block: 1466, Properties: 2182},
 }

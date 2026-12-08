@@ -9,7 +9,7 @@ var OchreFroglight = Block{
 }
 
 var ochreFroglightStates = [...]State{
-	{Hash: 2635043821, Block: 318, Properties: 1252},
-	{Hash: 1579737250, Block: 318, Properties: 1252},
-	{Hash: 3764091404, Block: 318, Properties: 1252},
+	{Hash: 2635043821, Block: 325, Properties: 1251},
+	{Hash: 1579737250, Block: 325, Properties: 1251},
+	{Hash: 3764091404, Block: 325, Properties: 1251},
 }

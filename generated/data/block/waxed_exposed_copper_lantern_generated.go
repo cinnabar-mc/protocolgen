@@ -9,6 +9,6 @@ var WaxedExposedCopperLantern = Block{
 }
 
 var waxedExposedCopperLanternStates = [...]State{
-	{Hash: 1432913586, Block: 1196, Properties: 1561},
-	{Hash: 2488220157, Block: 1196, Properties: 1562},
+	{Hash: 1432913586, Block: 1216, Properties: 1569},
+	{Hash: 2488220157, Block: 1216, Properties: 1570},
 }

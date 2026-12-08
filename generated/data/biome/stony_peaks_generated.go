@@ -18,5 +18,5 @@ var StonyPeaks = Biome{
 	FoliageSnow:       0,
 	MapWaterColorRGBA: 0x60b7ffa6,
 	Rain:              true,
-	Tags:              []string{"monster", "mountains", "overworld", "spawns_cold_variant_farm_animals"},
+	Tags:              []string{"monster", "mountains", "overworld", "spawns_cold_variant_farm_animals", "spawns_cold_variant_frogs"},
 }

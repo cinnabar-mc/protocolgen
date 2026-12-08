@@ -124,7 +124,7 @@ func TestNativePaletteCoverage(t *testing.T) {
 			t.Fatalf("unmatched native state %d has guessed supplemental outline", i)
 		}
 	}
-	if block.StateCount() != 23960 || unavailable != 1902 {
+	if block.StateCount() != 25047 || unavailable != 1139 {
 		t.Fatalf("native state coverage = %d total, %d unavailable", block.StateCount(), unavailable)
 	}
 }

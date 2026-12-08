@@ -9,5 +9,5 @@ var FletchingTable = Block{
 }
 
 var fletchingTableStates = [...]State{
-	{Hash: 1247520413, Block: 810, Properties: 1476},
+	{Hash: 1247520413, Block: 826, Properties: 1485},
 }

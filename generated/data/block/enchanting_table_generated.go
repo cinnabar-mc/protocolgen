@@ -9,5 +9,5 @@ var EnchantingTable = Block{
 }
 
 var enchantingTableStates = [...]State{
-	{Hash: 1230080101, Block: 1059, Properties: 2964},
+	{Hash: 1230080101, Block: 1077, Properties: 3034},
 }

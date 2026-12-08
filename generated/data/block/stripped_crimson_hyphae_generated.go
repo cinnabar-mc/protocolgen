@@ -9,7 +9,7 @@ var StrippedCrimsonHyphae = Block{
 }
 
 var strippedCrimsonHyphaeStates = [...]State{
-	{Hash: 1851001188, Block: 997, Properties: 1666},
-	{Hash: 2906307759, Block: 997, Properties: 1666},
-	{Hash: 721953605, Block: 997, Properties: 1666},
+	{Hash: 1851001188, Block: 1015, Properties: 1671},
+	{Hash: 2906307759, Block: 1015, Properties: 1671},
+	{Hash: 721953605, Block: 1015, Properties: 1671},
 }

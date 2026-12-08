@@ -9,6 +9,6 @@ var NormalStoneSlab = Block{
 }
 
 var normalStoneSlabStates = [...]State{
-	{Hash: 1172986891, Block: 470, Properties: 1581},
-	{Hash: 854981140, Block: 470, Properties: 1582},
+	{Hash: 1172986891, Block: 480, Properties: 1585},
+	{Hash: 854981140, Block: 480, Properties: 1586},
 }

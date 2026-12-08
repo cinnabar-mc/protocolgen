@@ -7,18 +7,18 @@
       "upstream": "mojang_samples"
     },
     "block_palette": {
-      "path": "inputs/1.26.60/native/canonical_block_states.nbt",
-      "sha256": "88b8c903ac75d46247bed5ff785c0c050068d28440190f7412d697b045d2d51f",
+      "path": "inputs/1.26.70/native/canonical_block_states.nbt",
+      "sha256": "51dd86845922794a3973aeed9b84a88be596b048255757dd9f880112aac9c9d6",
       "upstream": "native"
     },
     "data_driven_blocks": {
       "file": "data_driven_blocks.nbt",
-      "sha256": "6177d78243a36ec6e28d4b0d22df1fa3c191e0cd61082ab8c85df0b15a1e1d9d",
+      "sha256": "449930ea95b812e3af86056a87410b60f0f142114012a7b31cde6cc1d2188f31",
       "upstream": "cloudburst"
     },
     "item_components": {
       "file": "item_components.nbt",
-      "sha256": "4af00111861dfb90a03e087053e8b6d9d3e581efe51ca75daad03d31fbff5717",
+      "sha256": "4b9697225e1522a5220c08f0b3aeec2f03db6ac9240b5597347f6341bfd5a312",
       "upstream": "cloudburst"
     },
     "item_corrections": {
@@ -30,7 +30,7 @@
     "item_registry": {
       "description": "Vanilla item identities from the same Cloudburst revision as block and biome data",
       "file": "runtime_item_states.json",
-      "sha256": "1dca3a7482201b7c2609cd2b03fa96c7406ed14af79b27e3e5ea8ce540df68ec",
+      "sha256": "09816c509563585c7cea9eb1ab5eaac5f346477ff00181646ecd95735499cb7c",
       "upstream": "cloudburst"
     },
     "item_tags": {
@@ -40,49 +40,49 @@
       "upstream": "allay"
     },
     "liquid_clip_omissions": {
-      "description": "Reviewed invalid liquid clip boxes in the pinned Cloudburst extract; expose them as unavailable without guessing geometry",
-      "path": "inputs/1.26.50/liquid_clip_omissions.json",
-      "sha256": "f3aa28c068265d9c1b78de9a27b8f44f8c14aacdf90c231c018451f9b515eb20",
+      "description": "Reviewed invalid liquid clip boxes in the pinned Cloudburst extract; none present in 1.26.70",
+      "path": "inputs/1.26.70/liquid_clip_omissions.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
       "upstream": "cloudburst"
     },
     "native_biome_ids": {
-      "path": "inputs/1.26.60/native/biome_id_map.json",
-      "sha256": "a4d67dd4bd577e0a3f30d785bab061911883c5c4443b0ea4768bd5f7f2f50919",
+      "path": "inputs/1.26.70/native/biome_id_map.json",
+      "sha256": "ff3746a89e5ff90d1d50ee613ad89a1c0eebff26235f0dea96b774d7163795bc",
       "upstream": "native"
     },
     "native_biomes": {
-      "path": "inputs/1.26.60/native/biome_definitions.json",
-      "sha256": "20e2da2467f8162ea9fc511cb6bd472c62e7741e72d941ac05a7a823cb0d1271",
+      "path": "inputs/1.26.70/native/biome_definitions.json",
+      "sha256": "5158b46c05da6b5332278cfb730c44973a108ef74cbf531a9bab396ac40bc482",
       "upstream": "native"
     },
     "native_block_properties": {
-      "path": "inputs/1.26.60/native/block_properties_table.json",
-      "sha256": "e091038128bc43b00db0e6a35764474de8a356a9e63e20fa1766feb45d85cbf6",
+      "path": "inputs/1.26.70/native/block_properties_table.json",
+      "sha256": "d5f54f7bc740b0538d96a8dd5aadb2a845dcca2fead766b4da9b6e5c45b0775a",
       "upstream": "native"
     },
     "native_block_states": {
-      "path": "inputs/1.26.60/native/block_state_data.json",
-      "sha256": "1e4e7ca182e0181d7cefabf5abe8736de552ef1a9b623416b4ce24a8bff0f167",
+      "path": "inputs/1.26.70/native/block_state_data.json",
+      "sha256": "5298da809b41bebfe7a2846ec3e8433490442ee0ef5bd437ee5a850cd840b7f9",
       "upstream": "native"
     },
     "native_block_tags": {
-      "path": "inputs/1.26.60/native/block_tags.json",
-      "sha256": "f9445d7f6b0beb54bf1022df29b38fdf933898c9cea39a2cf7011ce0ac9b374d",
+      "path": "inputs/1.26.70/native/block_tags.json",
+      "sha256": "87fc045df6cdd203cc04596cbba5c6584fb2a68b3eefb094c8cedaa8524950ef",
       "upstream": "native"
     },
     "native_item_properties": {
-      "path": "inputs/1.26.60/native/item_properties_table.json",
-      "sha256": "00cf9752282b6607e605ad365974c928df9797c72062de2aeca8f82e658e623e",
+      "path": "inputs/1.26.70/native/item_properties_table.json",
+      "sha256": "32e88850aafc559d2e95f0213d4540ea3f9524d12a2c1b1792c5081b3c8998e3",
       "upstream": "native"
     },
     "native_item_tags": {
-      "path": "inputs/1.26.60/native/item_tags.json",
-      "sha256": "4af255938ccb9617cb7d33f9d531e38e5f2cbfeda28dbaca80bcb6076350227d",
+      "path": "inputs/1.26.70/native/item_tags.json",
+      "sha256": "68346f7869e34db68d2f55f25aa506e8d155ab280cef9abdd1e122c7f60d0e34",
       "upstream": "native"
     },
     "native_version": {
-      "path": "inputs/1.26.60/native/version.json",
-      "sha256": "65d66eb026a7474c7de1d1abfeff82b76e6d50c92bbc35aaf94e9053bba56049",
+      "path": "inputs/1.26.70/native/version.json",
+      "sha256": "9f20a09c61c435d6b72bee26cfd0790105c6b7117696d8a0ea3d28494198a2d2",
       "upstream": "native"
     },
     "resource_pack": {
@@ -98,7 +98,7 @@
       "upstream": "prismarine"
     }
   },
-  "release": "1.26.60",
+  "release": "1.26.70",
   "schema_version": 2,
   "semantic": {
     "bds_files": {
@@ -246,8 +246,8 @@
     "bds_version": "1.26.32.2",
     "cloudburst": "cloudburst",
     "cloudburst_files": {
-      "blocks.json": "fc1a6860777440975638f020d3fb5fa63a5c2653e4201d2efc65ba88e3bfc10d",
-      "stripped_biome_definitions.json": "743f56178045cd79744a77494006c76fce8819ed15b8c366efe285e2fdbef7da",
+      "blocks.json": "559c723407303f4adc03dc76048a5a02000a26feed787623ba6112b94c986064",
+      "stripped_biome_definitions.json": "f233acdd43a296f6e51235de59b7f3debcd895cc73a3dc3ea190fac82a33950a",
       "voxel_shapes.json": "dddaa4f673305b63e3d1ad03858260307b9853b999c931b291627453a4f8ddb1"
     }
   },
@@ -258,7 +258,7 @@
     },
     "cloudburst": {
       "repository": "CloudburstMC/Data",
-      "revision": "293c848098cc636a2758937fb6610b8bed1f12c5"
+      "revision": "dd2130a5f71c598cd6ce59e15bf4af29fdfe5be0"
     },
     "mojang_samples": {
       "repository": "Mojang/bedrock-samples",
@@ -266,7 +266,7 @@
     },
     "native": {
       "repository": "didntpot/bedrock-data",
-      "revision": "1e041bf547b7c12e94d2b998f68d5ed146975742"
+      "revision": "bfd8f554a6cec60e5bdb150fd26d6da15676183f"
     },
     "prismarine": {
       "repository": "PrismarineJS/minecraft-data",

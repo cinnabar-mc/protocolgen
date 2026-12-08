@@ -9,12 +9,12 @@ var WhiteCandle = Block{
 }
 
 var whiteCandleStates = [...]State{
-	{Hash: 1754953123, Block: 704, Properties: 2163},
-	{Hash: 4009224016, Block: 704, Properties: 2164},
-	{Hash: 3516815973, Block: 704, Properties: 2165},
-	{Hash: 3192421930, Block: 704, Properties: 2166},
-	{Hash: 699646552, Block: 704, Properties: 2167},
-	{Hash: 769563291, Block: 704, Properties: 2168},
-	{Hash: 2461509402, Block: 704, Properties: 2169},
-	{Hash: 4247728501, Block: 704, Properties: 2170},
+	{Hash: 1754953123, Block: 719, Properties: 2174},
+	{Hash: 4009224016, Block: 719, Properties: 2175},
+	{Hash: 3516815973, Block: 719, Properties: 2176},
+	{Hash: 3192421930, Block: 719, Properties: 2177},
+	{Hash: 699646552, Block: 719, Properties: 2178},
+	{Hash: 769563291, Block: 719, Properties: 2179},
+	{Hash: 2461509402, Block: 719, Properties: 2180},
+	{Hash: 4247728501, Block: 719, Properties: 2181},
 }

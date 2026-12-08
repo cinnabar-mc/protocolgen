@@ -18,5 +18,5 @@ var ExtremeHillsEdge = Biome{
 	FoliageSnow:       0,
 	MapWaterColorRGBA: 0x045cd5a5,
 	Rain:              true,
-	Tags:              []string{"animal", "edge", "extreme_hills", "monster", "mountain", "overworld", "spawns_cold_variant_farm_animals"},
+	Tags:              []string{"animal", "edge", "extreme_hills", "monster", "mountain", "overworld", "spawns_cold_variant_farm_animals", "spawns_cold_variant_frogs"},
 }

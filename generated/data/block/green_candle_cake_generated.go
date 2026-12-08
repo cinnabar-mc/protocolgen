@@ -9,6 +9,6 @@ var GreenCandleCake = Block{
 }
 
 var greenCandleCakeStates = [...]State{
-	{Hash: 3849213735, Block: 344, Properties: 201},
-	{Hash: 2793907164, Block: 344, Properties: 202},
+	{Hash: 3849213735, Block: 353, Properties: 202},
+	{Hash: 2793907164, Block: 353, Properties: 203},
 }

@@ -9,12 +9,12 @@ var Potatoes = Block{
 }
 
 var potatoesStates = [...]State{
-	{Hash: 1882730424, Block: 138, Properties: 618},
-	{Hash: 1821255601, Block: 138, Properties: 619},
-	{Hash: 1759780778, Block: 138, Properties: 620},
-	{Hash: 1698305955, Block: 138, Properties: 621},
-	{Hash: 1636831132, Block: 138, Properties: 622},
-	{Hash: 1575356309, Block: 138, Properties: 623},
-	{Hash: 1513881486, Block: 138, Properties: 624},
-	{Hash: 1452406663, Block: 138, Properties: 625},
+	{Hash: 1882730424, Block: 141, Properties: 617},
+	{Hash: 1821255601, Block: 141, Properties: 618},
+	{Hash: 1759780778, Block: 141, Properties: 619},
+	{Hash: 1698305955, Block: 141, Properties: 620},
+	{Hash: 1636831132, Block: 141, Properties: 621},
+	{Hash: 1575356309, Block: 141, Properties: 622},
+	{Hash: 1513881486, Block: 141, Properties: 623},
+	{Hash: 1452406663, Block: 141, Properties: 624},
 }

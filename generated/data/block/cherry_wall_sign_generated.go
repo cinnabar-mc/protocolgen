@@ -9,10 +9,10 @@ var CherryWallSign = Block{
 }
 
 var cherryWallSignStates = [...]State{
-	{Hash: 1221622460, Block: 1382, Properties: 3489},
-	{Hash: 1160147637, Block: 1382, Properties: 3489},
-	{Hash: 1098672814, Block: 1382, Properties: 3490},
-	{Hash: 1037197991, Block: 1382, Properties: 3491},
-	{Hash: 1467521752, Block: 1382, Properties: 3492},
-	{Hash: 1406046929, Block: 1382, Properties: 3493},
+	{Hash: 1221622460, Block: 1405, Properties: 3558},
+	{Hash: 1160147637, Block: 1405, Properties: 3558},
+	{Hash: 1098672814, Block: 1405, Properties: 3559},
+	{Hash: 1037197991, Block: 1405, Properties: 3560},
+	{Hash: 1467521752, Block: 1405, Properties: 3561},
+	{Hash: 1406046929, Block: 1405, Properties: 3562},
 }

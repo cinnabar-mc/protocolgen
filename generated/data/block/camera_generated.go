@@ -9,5 +9,5 @@ var Camera = Block{
 }
 
 var cameraStates = [...]State{
-	{Hash: 2407351418, Block: 1184, Properties: 3315},
+	{Hash: 2407351418, Block: 1204, Properties: 3384},
 }

@@ -9,5 +9,5 @@ var InfestedCobblestone = Block{
 }
 
 var infestedCobblestoneStates = [...]State{
-	{Hash: 1889697702, Block: 449, Properties: 1572},
+	{Hash: 1889697702, Block: 459, Properties: 1576},
 }

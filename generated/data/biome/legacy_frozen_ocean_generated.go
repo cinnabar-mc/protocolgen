@@ -18,5 +18,5 @@ var LegacyFrozenOcean = Biome{
 	FoliageSnow:       0,
 	MapWaterColorRGBA: 0x60b7ffa6,
 	Rain:              true,
-	Tags:              []string{"fast_fishing", "frozen", "high_seas", "legacy", "ocean", "overworld", "spawns_cold_variant_farm_animals", "spawns_polar_bears_on_alternate_blocks"},
+	Tags:              []string{"fast_fishing", "frozen", "high_seas", "legacy", "ocean", "overworld", "spawns_cold_variant_farm_animals", "spawns_cold_variant_frogs", "spawns_polar_bears_on_alternate_blocks"},
 }

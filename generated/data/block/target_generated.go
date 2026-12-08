@@ -9,5 +9,5 @@ var Target = Block{
 }
 
 var targetStates = [...]State{
-	{Hash: 3452856560, Block: 967, Properties: 2046},
+	{Hash: 3452856560, Block: 986, Properties: 2056},
 }

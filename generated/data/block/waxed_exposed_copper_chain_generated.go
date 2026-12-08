@@ -9,7 +9,7 @@ var WaxedExposedCopperChain = Block{
 }
 
 var waxedExposedCopperChainStates = [...]State{
-	{Hash: 3095863122, Block: 68, Properties: 391},
-	{Hash: 4151169693, Block: 68, Properties: 392},
-	{Hash: 2040556551, Block: 68, Properties: 393},
+	{Hash: 3095863122, Block: 69, Properties: 19},
+	{Hash: 4151169693, Block: 69, Properties: 20},
+	{Hash: 2040556551, Block: 69, Properties: 21},
 }

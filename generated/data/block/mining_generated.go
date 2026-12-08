@@ -3,10 +3,10 @@
 package block
 
 // MiningEvidenceVersion identifies the native block-tag snapshot.
-const MiningEvidenceVersion = "1.26.60"
+const MiningEvidenceVersion = "1.26.70"
 
 // MiningEvidenceRevision pins the native measurements.
-const MiningEvidenceRevision = "1e041bf547b7c12e94d2b998f68d5ed146975742"
+const MiningEvidenceRevision = "bfd8f554a6cec60e5bdb150fd26d6da15676183f"
 
 // MiningSpecialRevision pins the retained special-tool speed evidence.
 const MiningSpecialRevision = "6ec59288287e4045331eaa47ee8fb104278f6b98"
@@ -15,7 +15,7 @@ const MiningSpecialRevision = "6ec59288287e4045331eaa47ee8fb104278f6b98"
 const MiningSpecialSHA256 = "12ff90b5094006b42d87ca7c296ed1bef0e1c2d6d67498aea85b6ece9408b494"
 
 // MiningSourceLockSHA256 identifies every input used for these facts.
-const MiningSourceLockSHA256 = "a1c1c5faa367c92257dd19aa4521033e707f93868035cec568a6cc70a82dd953"
+const MiningSourceLockSHA256 = "e7b806555d26efe59fbb077d352c4d04d49267121ba9146d105595394599fa5d"
 
 var miningRows = [...]miningRow{
 	{Name: "minecraft:acacia_button", Facts: MiningFacts{EffectiveTools: ToolAxe, HarvestTools: 0, HarvestLevel: -1}},
@@ -158,6 +158,7 @@ var miningRows = [...]miningRow{
 	{Name: "minecraft:brick_slab", Facts: MiningFacts{EffectiveTools: ToolPickaxe, HarvestTools: ToolPickaxe, HarvestLevel: 0}},
 	{Name: "minecraft:brick_stairs", Facts: MiningFacts{EffectiveTools: ToolPickaxe, HarvestTools: ToolPickaxe, HarvestLevel: 0}},
 	{Name: "minecraft:brick_wall", Facts: MiningFacts{EffectiveTools: ToolPickaxe, HarvestTools: ToolPickaxe, HarvestLevel: 0}},
+	{Name: "minecraft:brittle_ice", Facts: MiningFacts{EffectiveTools: ToolPickaxe, HarvestTools: 0, HarvestLevel: -1}},
 	{Name: "minecraft:brown_candle", Facts: MiningFacts{EffectiveTools: 0, HarvestTools: 0, HarvestLevel: -1}},
 	{Name: "minecraft:brown_candle_cake", Facts: MiningFacts{EffectiveTools: 0, HarvestTools: 0, HarvestLevel: -1}},
 	{Name: "minecraft:brown_carpet", Facts: MiningFacts{EffectiveTools: 0, HarvestTools: 0, HarvestLevel: -1}},
@@ -188,6 +189,11 @@ var miningRows = [...]miningRow{
 	{Name: "minecraft:cactus_flower", Facts: MiningFacts{EffectiveTools: 0, HarvestTools: 0, HarvestLevel: -1}},
 	{Name: "minecraft:cake", Facts: MiningFacts{EffectiveTools: 0, HarvestTools: 0, HarvestLevel: -1}},
 	{Name: "minecraft:calcite", Facts: MiningFacts{EffectiveTools: ToolPickaxe, HarvestTools: ToolPickaxe, HarvestLevel: 0}},
+	{Name: "minecraft:calcite_double_slab", Facts: MiningFacts{EffectiveTools: ToolPickaxe, HarvestTools: ToolPickaxe, HarvestLevel: 0}},
+	{Name: "minecraft:calcite_pillar", Facts: MiningFacts{EffectiveTools: ToolPickaxe, HarvestTools: ToolPickaxe, HarvestLevel: 0}},
+	{Name: "minecraft:calcite_slab", Facts: MiningFacts{EffectiveTools: ToolPickaxe, HarvestTools: ToolPickaxe, HarvestLevel: 0}},
+	{Name: "minecraft:calcite_stairs", Facts: MiningFacts{EffectiveTools: ToolPickaxe, HarvestTools: ToolPickaxe, HarvestLevel: 0}},
+	{Name: "minecraft:calcite_wall", Facts: MiningFacts{EffectiveTools: ToolPickaxe, HarvestTools: ToolPickaxe, HarvestLevel: 0}},
 	{Name: "minecraft:calibrated_sculk_sensor", Facts: MiningFacts{EffectiveTools: ToolHoe, HarvestTools: 0, HarvestLevel: -1}},
 	{Name: "minecraft:camera", Facts: MiningFacts{EffectiveTools: ToolAxe, HarvestTools: 0, HarvestLevel: -1}},
 	{Name: "minecraft:campfire", Facts: MiningFacts{EffectiveTools: ToolAxe, HarvestTools: 0, HarvestLevel: -1}},
@@ -228,11 +234,13 @@ var miningRows = [...]miningRow{
 	{Name: "minecraft:chiseled_copper", Facts: MiningFacts{EffectiveTools: ToolPickaxe, HarvestTools: ToolPickaxe, HarvestLevel: 1}},
 	{Name: "minecraft:chiseled_deepslate", Facts: MiningFacts{EffectiveTools: ToolPickaxe, HarvestTools: ToolPickaxe, HarvestLevel: 0}},
 	{Name: "minecraft:chiseled_nether_bricks", Facts: MiningFacts{EffectiveTools: ToolPickaxe, HarvestTools: ToolPickaxe, HarvestLevel: 0}},
+	{Name: "minecraft:chiseled_packed_ice", Facts: MiningFacts{EffectiveTools: ToolPickaxe, HarvestTools: ToolPickaxe, HarvestLevel: 0}},
 	{Name: "minecraft:chiseled_polished_blackstone", Facts: MiningFacts{EffectiveTools: ToolPickaxe, HarvestTools: ToolPickaxe, HarvestLevel: 0}},
 	{Name: "minecraft:chiseled_quartz_block", Facts: MiningFacts{EffectiveTools: ToolPickaxe, HarvestTools: ToolPickaxe, HarvestLevel: 0}},
 	{Name: "minecraft:chiseled_red_sandstone", Facts: MiningFacts{EffectiveTools: ToolPickaxe, HarvestTools: ToolPickaxe, HarvestLevel: 0}},
 	{Name: "minecraft:chiseled_resin_bricks", Facts: MiningFacts{EffectiveTools: ToolPickaxe, HarvestTools: ToolPickaxe, HarvestLevel: 0}},
 	{Name: "minecraft:chiseled_sandstone", Facts: MiningFacts{EffectiveTools: ToolPickaxe, HarvestTools: ToolPickaxe, HarvestLevel: 0}},
+	{Name: "minecraft:chiseled_soulshale", Facts: MiningFacts{EffectiveTools: ToolPickaxe, HarvestTools: 0, HarvestLevel: -1}},
 	{Name: "minecraft:chiseled_stone_bricks", Facts: MiningFacts{EffectiveTools: ToolPickaxe, HarvestTools: ToolPickaxe, HarvestLevel: 0}},
 	{Name: "minecraft:chiseled_sulfur", Facts: MiningFacts{EffectiveTools: ToolPickaxe, HarvestTools: ToolPickaxe, HarvestLevel: 0}},
 	{Name: "minecraft:chiseled_tuff", Facts: MiningFacts{EffectiveTools: ToolPickaxe, HarvestTools: ToolPickaxe, HarvestLevel: 0}},
@@ -422,7 +430,6 @@ var miningRows = [...]miningRow{
 	{Name: "minecraft:diorite_wall", Facts: MiningFacts{EffectiveTools: ToolPickaxe, HarvestTools: ToolPickaxe, HarvestLevel: 0}},
 	{Name: "minecraft:dirt", Facts: MiningFacts{EffectiveTools: ToolShovel, HarvestTools: 0, HarvestLevel: -1}},
 	{Name: "minecraft:dirt_with_roots", Facts: MiningFacts{EffectiveTools: ToolShovel, HarvestTools: 0, HarvestLevel: -1}},
-	{Name: "minecraft:disc_press", Facts: MiningFacts{EffectiveTools: 0, HarvestTools: 0, HarvestLevel: -1}},
 	{Name: "minecraft:dispenser", Facts: MiningFacts{EffectiveTools: ToolPickaxe, HarvestTools: ToolPickaxe, HarvestLevel: 0}},
 	{Name: "minecraft:double_cut_copper_slab", Facts: MiningFacts{EffectiveTools: ToolPickaxe, HarvestTools: ToolPickaxe, HarvestLevel: 1}},
 	{Name: "minecraft:dragon_egg", Facts: MiningFacts{EffectiveTools: 0, HarvestTools: 0, HarvestLevel: -1}},
@@ -962,6 +969,11 @@ var miningRows = [...]miningRow{
 	{Name: "minecraft:oxidized_double_cut_copper_slab", Facts: MiningFacts{EffectiveTools: ToolPickaxe, HarvestTools: ToolPickaxe, HarvestLevel: 1}},
 	{Name: "minecraft:oxidized_lightning_rod", Facts: MiningFacts{EffectiveTools: ToolPickaxe, HarvestTools: ToolPickaxe, HarvestLevel: 1}},
 	{Name: "minecraft:packed_ice", Facts: MiningFacts{EffectiveTools: ToolPickaxe, HarvestTools: 0, HarvestLevel: -1}},
+	{Name: "minecraft:packed_ice_brick_double_slab", Facts: MiningFacts{EffectiveTools: ToolPickaxe, HarvestTools: ToolPickaxe, HarvestLevel: 0}},
+	{Name: "minecraft:packed_ice_brick_slab", Facts: MiningFacts{EffectiveTools: ToolPickaxe, HarvestTools: ToolPickaxe, HarvestLevel: 0}},
+	{Name: "minecraft:packed_ice_brick_stairs", Facts: MiningFacts{EffectiveTools: ToolPickaxe, HarvestTools: ToolPickaxe, HarvestLevel: 0}},
+	{Name: "minecraft:packed_ice_brick_wall", Facts: MiningFacts{EffectiveTools: ToolPickaxe, HarvestTools: ToolPickaxe, HarvestLevel: 0}},
+	{Name: "minecraft:packed_ice_bricks", Facts: MiningFacts{EffectiveTools: ToolPickaxe, HarvestTools: ToolPickaxe, HarvestLevel: 0}},
 	{Name: "minecraft:packed_mud", Facts: MiningFacts{EffectiveTools: ToolPickaxe, HarvestTools: 0, HarvestLevel: -1}},
 	{Name: "minecraft:pale_hanging_moss", Facts: MiningFacts{EffectiveTools: 0, HarvestTools: 0, HarvestLevel: -1}},
 	{Name: "minecraft:pale_moss_block", Facts: MiningFacts{EffectiveTools: ToolHoe, HarvestTools: 0, HarvestLevel: -1}},
@@ -1032,6 +1044,16 @@ var miningRows = [...]miningRow{
 	{Name: "minecraft:polished_blackstone_slab", Facts: MiningFacts{EffectiveTools: ToolPickaxe, HarvestTools: ToolPickaxe, HarvestLevel: 0}},
 	{Name: "minecraft:polished_blackstone_stairs", Facts: MiningFacts{EffectiveTools: ToolPickaxe, HarvestTools: ToolPickaxe, HarvestLevel: 0}},
 	{Name: "minecraft:polished_blackstone_wall", Facts: MiningFacts{EffectiveTools: ToolPickaxe, HarvestTools: ToolPickaxe, HarvestLevel: 0}},
+	{Name: "minecraft:polished_calcite", Facts: MiningFacts{EffectiveTools: ToolPickaxe, HarvestTools: ToolPickaxe, HarvestLevel: 0}},
+	{Name: "minecraft:polished_calcite_brick_double_slab", Facts: MiningFacts{EffectiveTools: ToolPickaxe, HarvestTools: ToolPickaxe, HarvestLevel: 0}},
+	{Name: "minecraft:polished_calcite_brick_slab", Facts: MiningFacts{EffectiveTools: ToolPickaxe, HarvestTools: ToolPickaxe, HarvestLevel: 0}},
+	{Name: "minecraft:polished_calcite_brick_stairs", Facts: MiningFacts{EffectiveTools: ToolPickaxe, HarvestTools: ToolPickaxe, HarvestLevel: 0}},
+	{Name: "minecraft:polished_calcite_brick_wall", Facts: MiningFacts{EffectiveTools: ToolPickaxe, HarvestTools: ToolPickaxe, HarvestLevel: 0}},
+	{Name: "minecraft:polished_calcite_bricks", Facts: MiningFacts{EffectiveTools: ToolPickaxe, HarvestTools: ToolPickaxe, HarvestLevel: 0}},
+	{Name: "minecraft:polished_calcite_double_slab", Facts: MiningFacts{EffectiveTools: ToolPickaxe, HarvestTools: ToolPickaxe, HarvestLevel: 0}},
+	{Name: "minecraft:polished_calcite_slab", Facts: MiningFacts{EffectiveTools: ToolPickaxe, HarvestTools: ToolPickaxe, HarvestLevel: 0}},
+	{Name: "minecraft:polished_calcite_stairs", Facts: MiningFacts{EffectiveTools: ToolPickaxe, HarvestTools: ToolPickaxe, HarvestLevel: 0}},
+	{Name: "minecraft:polished_calcite_wall", Facts: MiningFacts{EffectiveTools: ToolPickaxe, HarvestTools: ToolPickaxe, HarvestLevel: 0}},
 	{Name: "minecraft:polished_cinnabar", Facts: MiningFacts{EffectiveTools: ToolPickaxe, HarvestTools: ToolPickaxe, HarvestLevel: 0}},
 	{Name: "minecraft:polished_cinnabar_double_slab", Facts: MiningFacts{EffectiveTools: ToolPickaxe, HarvestTools: ToolPickaxe, HarvestLevel: 0}},
 	{Name: "minecraft:polished_cinnabar_slab", Facts: MiningFacts{EffectiveTools: ToolPickaxe, HarvestTools: ToolPickaxe, HarvestLevel: 0}},
@@ -1223,6 +1245,11 @@ var miningRows = [...]miningRow{
 	{Name: "minecraft:smooth_stone_slab", Facts: MiningFacts{EffectiveTools: ToolPickaxe, HarvestTools: ToolPickaxe, HarvestLevel: 0}},
 	{Name: "minecraft:sniffer_egg", Facts: MiningFacts{EffectiveTools: 0, HarvestTools: 0, HarvestLevel: -1}},
 	{Name: "minecraft:snow", Facts: MiningFacts{EffectiveTools: ToolShovel, HarvestTools: ToolShovel, HarvestLevel: 0}},
+	{Name: "minecraft:snow_brick_double_slab", Facts: MiningFacts{EffectiveTools: ToolShovel, HarvestTools: ToolShovel, HarvestLevel: 0}},
+	{Name: "minecraft:snow_brick_slab", Facts: MiningFacts{EffectiveTools: ToolShovel, HarvestTools: ToolShovel, HarvestLevel: 0}},
+	{Name: "minecraft:snow_brick_stairs", Facts: MiningFacts{EffectiveTools: ToolShovel, HarvestTools: ToolShovel, HarvestLevel: 0}},
+	{Name: "minecraft:snow_brick_wall", Facts: MiningFacts{EffectiveTools: ToolShovel, HarvestTools: ToolShovel, HarvestLevel: 0}},
+	{Name: "minecraft:snow_bricks", Facts: MiningFacts{EffectiveTools: ToolShovel, HarvestTools: ToolShovel, HarvestLevel: 0}},
 	{Name: "minecraft:snow_layer", Facts: MiningFacts{EffectiveTools: ToolShovel, HarvestTools: ToolShovel, HarvestLevel: 0}},
 	{Name: "minecraft:soul_campfire", Facts: MiningFacts{EffectiveTools: ToolAxe, HarvestTools: 0, HarvestLevel: -1}},
 	{Name: "minecraft:soul_fire", Facts: MiningFacts{EffectiveTools: 0, HarvestTools: 0, HarvestLevel: -1}},

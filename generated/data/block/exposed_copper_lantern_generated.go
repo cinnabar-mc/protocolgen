@@ -9,6 +9,6 @@ var ExposedCopperLantern = Block{
 }
 
 var exposedCopperLanternStates = [...]State{
-	{Hash: 2162624154, Block: 432, Properties: 1561},
-	{Hash: 3217930725, Block: 432, Properties: 1562},
+	{Hash: 2162624154, Block: 441, Properties: 1569},
+	{Hash: 3217930725, Block: 441, Properties: 1570},
 }

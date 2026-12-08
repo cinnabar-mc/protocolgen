@@ -9,10 +9,10 @@ var PurpleGlazedTerracotta = Block{
 }
 
 var purpleGlazedTerracottaStates = [...]State{
-	{Hash: 1313381298, Block: 1095, Properties: 3166},
-	{Hash: 1251906475, Block: 1095, Properties: 3166},
-	{Hash: 1436330944, Block: 1095, Properties: 3166},
-	{Hash: 1374856121, Block: 1095, Properties: 3166},
-	{Hash: 1067482006, Block: 1095, Properties: 3166},
-	{Hash: 1006007183, Block: 1095, Properties: 3166},
+	{Hash: 1313381298, Block: 1113, Properties: 3235},
+	{Hash: 1251906475, Block: 1113, Properties: 3235},
+	{Hash: 1436330944, Block: 1113, Properties: 3235},
+	{Hash: 1374856121, Block: 1113, Properties: 3235},
+	{Hash: 1067482006, Block: 1113, Properties: 3235},
+	{Hash: 1006007183, Block: 1113, Properties: 3235},
 }

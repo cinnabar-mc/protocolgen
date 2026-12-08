@@ -9,8 +9,8 @@ var LitBlastFurnace = Block{
 }
 
 var litBlastFurnaceStates = [...]State{
-	{Hash: 1464259042, Block: 1119, Properties: 3191},
-	{Hash: 1215033323, Block: 1119, Properties: 3191},
-	{Hash: 3697737228, Block: 1119, Properties: 3191},
-	{Hash: 3322658681, Block: 1119, Properties: 3191},
+	{Hash: 1464259042, Block: 1137, Properties: 3260},
+	{Hash: 1215033323, Block: 1137, Properties: 3260},
+	{Hash: 3697737228, Block: 1137, Properties: 3260},
+	{Hash: 3322658681, Block: 1137, Properties: 3260},
 }

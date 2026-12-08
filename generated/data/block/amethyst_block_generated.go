@@ -9,5 +9,5 @@ var AmethystBlock = Block{
 }
 
 var amethystBlockStates = [...]State{
-	{Hash: 3463019504, Block: 126, Properties: 594},
+	{Hash: 3463019504, Block: 129, Properties: 593},
 }

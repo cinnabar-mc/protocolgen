@@ -9,5 +9,5 @@ var DeepslateIronOre = Block{
 }
 
 var deepslateIronOreStates = [...]State{
-	{Hash: 1047475280, Block: 1172, Properties: 2686},
+	{Hash: 1047475280, Block: 1192, Properties: 106},
 }

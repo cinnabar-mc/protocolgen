@@ -9,10 +9,10 @@ var SpruceWallSign = Block{
 }
 
 var spruceWallSignStates = [...]State{
-	{Hash: 2855525059, Block: 1215, Properties: 3381},
-	{Hash: 2916999882, Block: 1215, Properties: 3381},
-	{Hash: 2978474705, Block: 1215, Properties: 3382},
-	{Hash: 3039949528, Block: 1215, Properties: 3383},
-	{Hash: 2609625767, Block: 1215, Properties: 3384},
-	{Hash: 2671100590, Block: 1215, Properties: 3385},
+	{Hash: 2855525059, Block: 1237, Properties: 3450},
+	{Hash: 2916999882, Block: 1237, Properties: 3450},
+	{Hash: 2978474705, Block: 1237, Properties: 3451},
+	{Hash: 3039949528, Block: 1237, Properties: 3452},
+	{Hash: 2609625767, Block: 1237, Properties: 3453},
+	{Hash: 2671100590, Block: 1237, Properties: 3454},
 }

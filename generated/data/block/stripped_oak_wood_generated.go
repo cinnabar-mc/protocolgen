@@ -9,7 +9,7 @@ var StrippedOakWood = Block{
 }
 
 var strippedOakWoodStates = [...]State{
-	{Hash: 2055607698, Block: 654, Properties: 572},
-	{Hash: 3110914269, Block: 654, Properties: 572},
-	{Hash: 1000301127, Block: 654, Properties: 572},
+	{Hash: 2055607698, Block: 667, Properties: 571},
+	{Hash: 3110914269, Block: 667, Properties: 571},
+	{Hash: 1000301127, Block: 667, Properties: 571},
 }

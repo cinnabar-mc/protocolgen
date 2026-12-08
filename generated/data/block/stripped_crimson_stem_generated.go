@@ -9,7 +9,7 @@ var StrippedCrimsonStem = Block{
 }
 
 var strippedCrimsonStemStates = [...]State{
-	{Hash: 850053242, Block: 1082, Properties: 2506},
-	{Hash: 1905359813, Block: 1082, Properties: 2506},
-	{Hash: 4089713967, Block: 1082, Properties: 2506},
+	{Hash: 850053242, Block: 1100, Properties: 2580},
+	{Hash: 1905359813, Block: 1100, Properties: 2580},
+	{Hash: 4089713967, Block: 1100, Properties: 2580},
 }

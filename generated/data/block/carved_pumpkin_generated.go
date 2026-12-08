@@ -9,8 +9,8 @@ var CarvedPumpkin = Block{
 }
 
 var carvedPumpkinStates = [...]State{
-	{Hash: 3848786780, Block: 1211, Properties: 1902},
-	{Hash: 795460305, Block: 1211, Properties: 1902},
-	{Hash: 1890932090, Block: 1211, Properties: 1902},
-	{Hash: 2817331619, Block: 1211, Properties: 1902},
+	{Hash: 3848786780, Block: 1232, Properties: 1912},
+	{Hash: 795460305, Block: 1232, Properties: 1912},
+	{Hash: 1890932090, Block: 1232, Properties: 1912},
+	{Hash: 2817331619, Block: 1232, Properties: 1912},
 }

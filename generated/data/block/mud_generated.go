@@ -9,5 +9,5 @@ var Mud = Block{
 }
 
 var mudStates = [...]State{
-	{Hash: 1234506994, Block: 1036, Properties: 2951},
+	{Hash: 1234506994, Block: 1054, Properties: 3021},
 }

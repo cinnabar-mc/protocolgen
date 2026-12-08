@@ -9,12 +9,12 @@ var GreenCandle = Block{
 }
 
 var greenCandleStates = [...]State{
-	{Hash: 1000092441, Block: 235, Properties: 972},
-	{Hash: 2782079726, Block: 235, Properties: 973},
-	{Hash: 4089478519, Block: 235, Properties: 974},
-	{Hash: 974088292, Block: 235, Properties: 975},
-	{Hash: 4239753166, Block: 235, Properties: 976},
-	{Hash: 3837386297, Block: 235, Properties: 977},
-	{Hash: 3034171948, Block: 235, Properties: 978},
-	{Hash: 2029394863, Block: 235, Properties: 979},
+	{Hash: 1000092441, Block: 241, Properties: 973},
+	{Hash: 2782079726, Block: 241, Properties: 974},
+	{Hash: 4089478519, Block: 241, Properties: 975},
+	{Hash: 974088292, Block: 241, Properties: 976},
+	{Hash: 4239753166, Block: 241, Properties: 977},
+	{Hash: 3837386297, Block: 241, Properties: 978},
+	{Hash: 3034171948, Block: 241, Properties: 979},
+	{Hash: 2029394863, Block: 241, Properties: 980},
 }

@@ -9,6 +9,6 @@ var PaleHangingMoss = Block{
 }
 
 var paleHangingMossStates = [...]State{
-	{Hash: 1318033419, Block: 897, Properties: 2608},
-	{Hash: 262726848, Block: 897, Properties: 2609},
+	{Hash: 1318033419, Block: 915, Properties: 2682},
+	{Hash: 262726848, Block: 915, Properties: 2683},
 }

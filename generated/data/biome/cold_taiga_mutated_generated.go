@@ -18,5 +18,5 @@ var ColdTaigaMutated = Biome{
 	FoliageSnow:       0,
 	MapWaterColorRGBA: 0x205e83a5,
 	Rain:              true,
-	Tags:              []string{"animal", "cold", "forest", "monster", "mutated", "overworld_generation", "spawns_cold_variant_farm_animals", "taiga"},
+	Tags:              []string{"animal", "cold", "forest", "monster", "mutated", "overworld_generation", "spawns_cold_variant_farm_animals", "spawns_cold_variant_frogs", "taiga"},
 }

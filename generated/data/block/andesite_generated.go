@@ -9,5 +9,5 @@ var Andesite = Block{
 }
 
 var andesiteStates = [...]State{
-	{Hash: 1683032592, Block: 218, Properties: 107},
+	{Hash: 1683032592, Block: 224, Properties: 107},
 }

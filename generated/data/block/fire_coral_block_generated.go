@@ -9,5 +9,5 @@ var FireCoralBlock = Block{
 }
 
 var fireCoralBlockStates = [...]State{
-	{Hash: 2070863273, Block: 563, Properties: 1629},
+	{Hash: 2070863273, Block: 574, Properties: 1633},
 }

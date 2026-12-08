@@ -5,14 +5,14 @@ package block
 // IceCrystal is the generated definition for minecraft:ice_crystal.
 var IceCrystal = Block{
 	Name:           "minecraft:ice_crystal",
-	TranslationKey: "",
+	TranslationKey: "tile.ice_crystal.name",
 }
 
 var iceCrystalStates = [...]State{
-	{Hash: 2398089602, Block: 525, Properties: 1733},
-	{Hash: 1179756793, Block: 525, Properties: 1733},
-	{Hash: 2671452834, Block: 525, Properties: 1733},
-	{Hash: 1897054036, Block: 525, Properties: 1733},
-	{Hash: 3906966905, Block: 525, Properties: 1733},
-	{Hash: 1799341547, Block: 525, Properties: 1733},
+	{Hash: 2398089602, Block: 536, Properties: 1738},
+	{Hash: 1179756793, Block: 536, Properties: 1739},
+	{Hash: 2671452834, Block: 536, Properties: 1740},
+	{Hash: 1897054036, Block: 536, Properties: 1741},
+	{Hash: 3906966905, Block: 536, Properties: 1742},
+	{Hash: 1799341547, Block: 536, Properties: 1743},
 }

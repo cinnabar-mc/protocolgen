@@ -9,12 +9,12 @@ var PinkCandle = Block{
 }
 
 var pinkCandleStates = [...]State{
-	{Hash: 3831985371, Block: 1208, Properties: 3373},
-	{Hash: 341777128, Block: 1208, Properties: 3374},
-	{Hash: 3108708029, Block: 1208, Properties: 3375},
-	{Hash: 874498210, Block: 1208, Properties: 3376},
-	{Hash: 2776678800, Block: 1208, Properties: 3377},
-	{Hash: 1397083699, Block: 1208, Properties: 3378},
-	{Hash: 2053401458, Block: 1208, Properties: 3379},
-	{Hash: 1929804781, Block: 1208, Properties: 3380},
+	{Hash: 3831985371, Block: 1229, Properties: 3442},
+	{Hash: 341777128, Block: 1229, Properties: 3443},
+	{Hash: 3108708029, Block: 1229, Properties: 3444},
+	{Hash: 874498210, Block: 1229, Properties: 3445},
+	{Hash: 2776678800, Block: 1229, Properties: 3446},
+	{Hash: 1397083699, Block: 1229, Properties: 3447},
+	{Hash: 2053401458, Block: 1229, Properties: 3448},
+	{Hash: 1929804781, Block: 1229, Properties: 3449},
 }

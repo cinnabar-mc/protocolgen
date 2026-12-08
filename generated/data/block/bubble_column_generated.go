@@ -9,6 +9,6 @@ var BubbleColumn = Block{
 }
 
 var bubbleColumnStates = [...]State{
-	{Hash: 2375032216, Block: 800, Properties: 2414},
-	{Hash: 3430338787, Block: 800, Properties: 2414},
+	{Hash: 2375032216, Block: 816, Properties: 2488},
+	{Hash: 3430338787, Block: 816, Properties: 2488},
 }
