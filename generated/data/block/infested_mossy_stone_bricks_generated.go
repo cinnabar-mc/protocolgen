@@ -9,5 +9,5 @@ var InfestedMossyStoneBricks = Block{
 }
 
 var infestedMossyStoneBricksStates = [...]State{
-	{Hash: 4227024645, Block: 252, Properties: 983},
+	{Hash: 4227024645, Block: 258, Properties: 984},
 }

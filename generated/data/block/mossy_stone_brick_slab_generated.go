@@ -9,6 +9,6 @@ var MossyStoneBrickSlab = Block{
 }
 
 var mossyStoneBrickSlabStates = [...]State{
-	{Hash: 2391051962, Block: 152, Properties: 683},
-	{Hash: 120811755, Block: 152, Properties: 684},
+	{Hash: 2391051962, Block: 158, Properties: 685},
+	{Hash: 120811755, Block: 158, Properties: 686},
 }

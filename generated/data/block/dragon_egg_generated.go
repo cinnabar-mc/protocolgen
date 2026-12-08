@@ -9,5 +9,5 @@ var DragonEgg = Block{
 }
 
 var dragonEggStates = [...]State{
-	{Hash: 2438740960, Block: 1169, Properties: 3308},
+	{Hash: 2438740960, Block: 1189, Properties: 3377},
 }

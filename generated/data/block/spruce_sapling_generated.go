@@ -9,6 +9,6 @@ var SpruceSapling = Block{
 }
 
 var spruceSaplingStates = [...]State{
-	{Hash: 1772161361, Block: 473, Properties: 735},
-	{Hash: 716854790, Block: 473, Properties: 735},
+	{Hash: 1772161361, Block: 483, Properties: 737},
+	{Hash: 716854790, Block: 483, Properties: 737},
 }

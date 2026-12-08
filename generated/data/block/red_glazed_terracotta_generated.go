@@ -9,10 +9,10 @@ var RedGlazedTerracotta = Block{
 }
 
 var redGlazedTerracottaStates = [...]State{
-	{Hash: 556073414, Block: 456, Properties: 1575},
-	{Hash: 494598591, Block: 456, Properties: 1575},
-	{Hash: 679023060, Block: 456, Properties: 1575},
-	{Hash: 617548237, Block: 456, Properties: 1575},
-	{Hash: 801972706, Block: 456, Properties: 1575},
-	{Hash: 740497883, Block: 456, Properties: 1575},
+	{Hash: 556073414, Block: 466, Properties: 1579},
+	{Hash: 494598591, Block: 466, Properties: 1579},
+	{Hash: 679023060, Block: 466, Properties: 1579},
+	{Hash: 617548237, Block: 466, Properties: 1579},
+	{Hash: 801972706, Block: 466, Properties: 1579},
+	{Hash: 740497883, Block: 466, Properties: 1579},
 }

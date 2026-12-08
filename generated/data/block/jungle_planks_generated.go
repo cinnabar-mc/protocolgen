@@ -9,5 +9,5 @@ var JunglePlanks = Block{
 }
 
 var junglePlanksStates = [...]State{
-	{Hash: 1113608855, Block: 1022, Properties: 2925},
+	{Hash: 1113608855, Block: 1040, Properties: 2995},
 }

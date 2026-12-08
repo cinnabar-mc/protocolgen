@@ -9,5 +9,5 @@ var DeepslateEmeraldOre = Block{
 }
 
 var deepslateEmeraldOreStates = [...]State{
-	{Hash: 2877006551, Block: 956, Properties: 2686},
+	{Hash: 2877006551, Block: 975, Properties: 106},
 }

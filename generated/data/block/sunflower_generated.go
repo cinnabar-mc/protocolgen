@@ -9,6 +9,6 @@ var Sunflower = Block{
 }
 
 var sunflowerStates = [...]State{
-	{Hash: 713651213, Block: 613, Properties: 1489},
-	{Hash: 3953311938, Block: 613, Properties: 1490},
+	{Hash: 713651213, Block: 625, Properties: 1498},
+	{Hash: 3953311938, Block: 625, Properties: 1499},
 }

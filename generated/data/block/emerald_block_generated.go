@@ -9,5 +9,5 @@ var EmeraldBlock = Block{
 }
 
 var emeraldBlockStates = [...]State{
-	{Hash: 770369380, Block: 300, Properties: 1195},
+	{Hash: 770369380, Block: 307, Properties: 1194},
 }

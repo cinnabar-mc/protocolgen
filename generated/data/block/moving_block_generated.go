@@ -9,5 +9,5 @@ var MovingBlock = Block{
 }
 
 var movingBlockStates = [...]State{
-	{Hash: 3651099133, Block: 776, Properties: 2358},
+	{Hash: 3651099133, Block: 791, Properties: 2432},
 }

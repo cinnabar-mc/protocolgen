@@ -9,5 +9,5 @@ var MagentaConcrete = Block{
 }
 
 var magentaConcreteStates = [...]State{
-	{Hash: 2643716572, Block: 542, Properties: 1749},
+	{Hash: 2643716572, Block: 553, Properties: 1759},
 }

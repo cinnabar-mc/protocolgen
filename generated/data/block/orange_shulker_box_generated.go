@@ -9,5 +9,5 @@ var OrangeShulkerBox = Block{
 }
 
 var orangeShulkerBoxStates = [...]State{
-	{Hash: 2563968618, Block: 930, Properties: 2742},
+	{Hash: 2563968618, Block: 948, Properties: 2815},
 }

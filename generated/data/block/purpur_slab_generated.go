@@ -9,6 +9,6 @@ var PurpurSlab = Block{
 }
 
 var purpurSlabStates = [...]State{
-	{Hash: 3860482118, Block: 225, Properties: 960},
-	{Hash: 2355684303, Block: 225, Properties: 961},
+	{Hash: 3860482118, Block: 231, Properties: 961},
+	{Hash: 2355684303, Block: 231, Properties: 962},
 }

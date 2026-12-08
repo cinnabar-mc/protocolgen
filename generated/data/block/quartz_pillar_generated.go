@@ -9,7 +9,7 @@ var QuartzPillar = Block{
 }
 
 var quartzPillarStates = [...]State{
-	{Hash: 3412412605, Block: 409, Properties: 1406},
-	{Hash: 2357106034, Block: 409, Properties: 1406},
-	{Hash: 246492892, Block: 409, Properties: 1406},
+	{Hash: 3412412605, Block: 418, Properties: 1417},
+	{Hash: 2357106034, Block: 418, Properties: 1417},
+	{Hash: 246492892, Block: 418, Properties: 1417},
 }

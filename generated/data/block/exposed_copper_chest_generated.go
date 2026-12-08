@@ -9,8 +9,8 @@ var ExposedCopperChest = Block{
 }
 
 var exposedCopperChestStates = [...]State{
-	{Hash: 2899136942, Block: 730, Properties: 394},
-	{Hash: 2615587839, Block: 730, Properties: 394},
-	{Hash: 987437688, Block: 730, Properties: 394},
-	{Hash: 526176197, Block: 730, Properties: 394},
+	{Hash: 2899136942, Block: 745, Properties: 391},
+	{Hash: 2615587839, Block: 745, Properties: 391},
+	{Hash: 987437688, Block: 745, Properties: 391},
+	{Hash: 526176197, Block: 745, Properties: 391},
 }

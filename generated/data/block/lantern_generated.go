@@ -9,6 +9,6 @@ var Lantern = Block{
 }
 
 var lanternStates = [...]State{
-	{Hash: 4077620580, Block: 1115, Properties: 3185},
-	{Hash: 837959855, Block: 1115, Properties: 3186},
+	{Hash: 4077620580, Block: 1133, Properties: 3254},
+	{Hash: 837959855, Block: 1133, Properties: 3255},
 }

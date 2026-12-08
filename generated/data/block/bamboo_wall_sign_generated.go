@@ -9,10 +9,10 @@ var BambooWallSign = Block{
 }
 
 var bambooWallSignStates = [...]State{
-	{Hash: 4288896805, Block: 1071, Properties: 3038},
-	{Hash: 55404332, Block: 1071, Properties: 3038},
-	{Hash: 4165947159, Block: 1071, Properties: 3039},
-	{Hash: 4227421982, Block: 1071, Properties: 3040},
-	{Hash: 239828801, Block: 1071, Properties: 3041},
-	{Hash: 301303624, Block: 1071, Properties: 3042},
+	{Hash: 4288896805, Block: 1089, Properties: 3107},
+	{Hash: 55404332, Block: 1089, Properties: 3107},
+	{Hash: 4165947159, Block: 1089, Properties: 3108},
+	{Hash: 4227421982, Block: 1089, Properties: 3109},
+	{Hash: 239828801, Block: 1089, Properties: 3110},
+	{Hash: 301303624, Block: 1089, Properties: 3111},
 }

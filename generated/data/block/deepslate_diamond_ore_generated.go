@@ -9,5 +9,5 @@ var DeepslateDiamondOre = Block{
 }
 
 var deepslateDiamondOreStates = [...]State{
-	{Hash: 811072115, Block: 1428, Properties: 2686},
+	{Hash: 811072115, Block: 1453, Properties: 106},
 }

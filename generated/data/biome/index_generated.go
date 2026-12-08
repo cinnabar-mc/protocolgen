@@ -42,6 +42,7 @@ var all = []Biome{
 	FrozenRiver,
 	Grove,
 	Hell,
+	IceCaves,
 	IceMountains,
 	IcePlains,
 	IcePlainsSpikes,

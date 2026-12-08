@@ -9,5 +9,5 @@ var SoulSoil = Block{
 }
 
 var soulSoilStates = [...]State{
-	{Hash: 601701031, Block: 804, Properties: 2418},
+	{Hash: 601701031, Block: 820, Properties: 2492},
 }

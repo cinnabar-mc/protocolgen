@@ -9,5 +9,5 @@ var Stone = Block{
 }
 
 var stoneStates = [...]State{
-	{Hash: 2150698529, Block: 220, Properties: 107},
+	{Hash: 2150698529, Block: 226, Properties: 107},
 }

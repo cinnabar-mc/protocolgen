@@ -9,5 +9,5 @@ var WaxedExposedCopperGrate = Block{
 }
 
 var waxedExposedCopperGrateStates = [...]State{
-	{Hash: 1125768945, Block: 184, Properties: 829},
+	{Hash: 1125768945, Block: 190, Properties: 831},
 }

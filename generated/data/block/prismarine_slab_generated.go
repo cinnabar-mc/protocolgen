@@ -9,6 +9,6 @@ var PrismarineSlab = Block{
 }
 
 var prismarineSlabStates = [...]State{
-	{Hash: 476501012, Block: 513, Properties: 1659},
-	{Hash: 3628381353, Block: 513, Properties: 1660},
+	{Hash: 476501012, Block: 523, Properties: 1663},
+	{Hash: 3628381353, Block: 523, Properties: 1664},
 }

@@ -170,30 +170,43 @@ var GeneratedCounts = Counts{
 }
 
 type rawBlockState struct {
-	Name                        string          `json:"name"`
-	Hash                        uint32          `json:"blockStateHash"`
-	TranslationKey              string          `json:"translationKey"`
-	Solid                       bool            `json:"isSolid"`
-	Hardness                    float32         `json:"hardness"`
-	ExplosionResistance         float32         `json:"explosionResistance"`
-	Friction                    float32         `json:"friction"`
-	Thickness                   float32         `json:"thickness"`
-	RequiresCorrectToolForDrops bool            `json:"requiresCorrectToolForDrops"`
-	Translucency                float32         `json:"translucency"`
-	MapColor                    string          `json:"mapColor"`
-	TintMethod                  string          `json:"tintMethod"`
-	LightEmission               uint8           `json:"lightEmission"`
-	LightDampening              uint8           `json:"lightDampening"`
-	BurnOdds                    uint8           `json:"burnOdds"`
-	FlameOdds                   uint8           `json:"flameOdds"`
-	CanContainLiquidSource      bool            `json:"canContainLiquidSource"`
-	LiquidReactionOnTouch       string          `json:"liquidReactionOnTouch"`
-	CollisionShape              json.RawMessage `json:"collisionShape"`
-	OutlineShape                json.RawMessage `json:"outlineShape"`
-	VisualShape                 json.RawMessage `json:"visualShape"`
-	UIShape                     json.RawMessage `json:"uiShape"`
-	LiquidClipShape             json.RawMessage `json:"liquidClipShape"`
+	Name                        string            `json:"name"`
+	Hash                        uint32            `json:"blockStateHash"`
+	TranslationKey              string            `json:"translationKey"`
+	Solid                       bool              `json:"isSolid"`
+	Hardness                    float32           `json:"hardness"`
+	ExplosionResistance         float32           `json:"explosionResistance"`
+	Friction                    float32           `json:"friction"`
+	Thickness                   float32           `json:"thickness"`
+	RequiresCorrectToolForDrops bool              `json:"requiresCorrectToolForDrops"`
+	Translucency                float32           `json:"translucency"`
+	MapColor                    string            `json:"mapColor"`
+	TintMethod                  string            `json:"tintMethod"`
+	LightEmission               uint8             `json:"lightEmission"`
+	LightDampening              uint8             `json:"lightDampening"`
+	BurnOdds                    uint8             `json:"burnOdds"`
+	FlameOdds                   uint8             `json:"flameOdds"`
+	CanContainLiquidSource      bool              `json:"canContainLiquidSource"`
+	LiquidReactionOnTouch       string            `json:"liquidReactionOnTouch"`
+	CollisionShape              json.RawMessage   `json:"collisionShape"`
+	OutlineShape                json.RawMessage   `json:"outlineShape"`
+	VisualShape                 json.RawMessage   `json:"visualShape"`
+	UIShape                     json.RawMessage   `json:"uiShape"`
+	LiquidClipShape             json.RawMessage   `json:"liquidClipShape"`
+	Geometry                    *rawBlockGeometry `json:"geometry"`
 	supplementalUnavailable     bool
+}
+
+type rawBlockGeometry struct {
+	Collision *struct {
+		Boxes json.RawMessage `json:"boxes"`
+	} `json:"collision"`
+	Outline *struct {
+		Box json.RawMessage `json:"box"`
+	} `json:"outline"`
+	Visual     json.RawMessage `json:"visual"`
+	UI         json.RawMessage `json:"ui"`
+	LiquidClip json.RawMessage `json:"liquidClip"`
 }
 
 type generatedBox [6]float32

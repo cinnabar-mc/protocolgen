@@ -9,5 +9,5 @@ var CherryPlanks = Block{
 }
 
 var cherryPlanksStates = [...]State{
-	{Hash: 1754553875, Block: 1393, Properties: 2595},
+	{Hash: 1754553875, Block: 1417, Properties: 2669},
 }

@@ -9,5 +9,5 @@ var BubbleCoralBlock = Block{
 }
 
 var bubbleCoralBlockStates = [...]State{
-	{Hash: 2730779673, Block: 499, Properties: 1636},
+	{Hash: 2730779673, Block: 509, Properties: 1640},
 }

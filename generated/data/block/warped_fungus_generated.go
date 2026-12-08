@@ -9,5 +9,5 @@ var WarpedFungus = Block{
 }
 
 var warpedFungusStates = [...]State{
-	{Hash: 2872033764, Block: 122, Properties: 584},
+	{Hash: 2872033764, Block: 125, Properties: 583},
 }

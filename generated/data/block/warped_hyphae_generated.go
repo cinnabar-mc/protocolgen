@@ -9,7 +9,7 @@ var WarpedHyphae = Block{
 }
 
 var warpedHyphaeStates = [...]State{
-	{Hash: 16963668, Block: 842, Properties: 2357},
-	{Hash: 1072270239, Block: 842, Properties: 2357},
-	{Hash: 3182883381, Block: 842, Properties: 2357},
+	{Hash: 16963668, Block: 859, Properties: 2431},
+	{Hash: 1072270239, Block: 859, Properties: 2431},
+	{Hash: 3182883381, Block: 859, Properties: 2431},
 }

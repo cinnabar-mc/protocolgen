@@ -18,5 +18,5 @@ var ColdOcean = Biome{
 	FoliageSnow:       0,
 	MapWaterColorRGBA: 0x2080c9a5,
 	Rain:              true,
-	Tags:              []string{"cold", "fast_fishing", "high_seas", "monster", "ocean", "overworld", "spawns_cold_variant_farm_animals"},
+	Tags:              []string{"cold", "fast_fishing", "high_seas", "monster", "ocean", "overworld", "spawns_cold_variant_farm_animals", "spawns_cold_variant_frogs"},
 }

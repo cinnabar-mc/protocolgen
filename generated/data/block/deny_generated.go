@@ -9,5 +9,5 @@ var Deny = Block{
 }
 
 var denyStates = [...]State{
-	{Hash: 2775363607, Block: 797, Properties: 2404},
+	{Hash: 2775363607, Block: 813, Properties: 2478},
 }

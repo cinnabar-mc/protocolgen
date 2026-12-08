@@ -9,5 +9,5 @@ var Air = Block{
 }
 
 var airStates = [...]State{
-	{Hash: 3690217760, Block: 1039, Properties: 2953},
+	{Hash: 3690217760, Block: 1057, Properties: 3023},
 }

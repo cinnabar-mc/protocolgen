@@ -9,5 +9,5 @@ var OrangeConcrete = Block{
 }
 
 var orangeConcreteStates = [...]State{
-	{Hash: 1060622528, Block: 1051, Properties: 2959},
+	{Hash: 1060622528, Block: 1069, Properties: 3029},
 }

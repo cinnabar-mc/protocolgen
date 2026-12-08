@@ -9,5 +9,5 @@ var BrownWool = Block{
 }
 
 var brownWoolStates = [...]State{
-	{Hash: 4242034531, Block: 101, Properties: 497},
+	{Hash: 4242034531, Block: 104, Properties: 496},
 }

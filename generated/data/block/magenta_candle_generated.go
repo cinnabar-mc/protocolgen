@@ -9,12 +9,12 @@ var MagentaCandle = Block{
 }
 
 var magentaCandleStates = [...]State{
-	{Hash: 2441941495, Block: 176, Properties: 781},
-	{Hash: 3621518564, Block: 176, Properties: 782},
-	{Hash: 3647522713, Block: 176, Properties: 783},
-	{Hash: 1134542702, Block: 176, Properties: 784},
-	{Hash: 1386634924, Block: 176, Properties: 785},
-	{Hash: 381857839, Block: 176, Properties: 786},
-	{Hash: 2592216142, Block: 176, Properties: 787},
-	{Hash: 2189849273, Block: 176, Properties: 788},
+	{Hash: 2441941495, Block: 182, Properties: 783},
+	{Hash: 3621518564, Block: 182, Properties: 784},
+	{Hash: 3647522713, Block: 182, Properties: 785},
+	{Hash: 1134542702, Block: 182, Properties: 786},
+	{Hash: 1386634924, Block: 182, Properties: 787},
+	{Hash: 381857839, Block: 182, Properties: 788},
+	{Hash: 2592216142, Block: 182, Properties: 789},
+	{Hash: 2189849273, Block: 182, Properties: 790},
 }

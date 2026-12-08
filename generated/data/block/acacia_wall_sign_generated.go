@@ -9,10 +9,10 @@ var AcaciaWallSign = Block{
 }
 
 var acaciaWallSignStates = [...]State{
-	{Hash: 1772350155, Block: 367, Properties: 1395},
-	{Hash: 1833824978, Block: 367, Properties: 1395},
-	{Hash: 1895299801, Block: 367, Properties: 1396},
-	{Hash: 1956774624, Block: 367, Properties: 1397},
-	{Hash: 1526450863, Block: 367, Properties: 1398},
-	{Hash: 1587925686, Block: 367, Properties: 1399},
+	{Hash: 1772350155, Block: 376, Properties: 1406},
+	{Hash: 1833824978, Block: 376, Properties: 1406},
+	{Hash: 1895299801, Block: 376, Properties: 1407},
+	{Hash: 1956774624, Block: 376, Properties: 1408},
+	{Hash: 1526450863, Block: 376, Properties: 1409},
+	{Hash: 1587925686, Block: 376, Properties: 1410},
 }

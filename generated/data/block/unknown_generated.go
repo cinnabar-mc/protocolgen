@@ -9,5 +9,5 @@ var Unknown = Block{
 }
 
 var unknownStates = [...]State{
-	{Hash: 4294967294, Block: 607, Properties: 1944},
+	{Hash: 4294967294, Block: 619, Properties: 1955},
 }

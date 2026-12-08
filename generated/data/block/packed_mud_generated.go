@@ -9,5 +9,5 @@ var PackedMud = Block{
 }
 
 var packedMudStates = [...]State{
-	{Hash: 4070731732, Block: 119, Properties: 582},
+	{Hash: 4070731732, Block: 122, Properties: 581},
 }

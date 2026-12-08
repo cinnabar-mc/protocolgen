@@ -9,5 +9,5 @@ var Bookshelf = Block{
 }
 
 var bookshelfStates = [...]State{
-	{Hash: 2361398807, Block: 1035, Properties: 2950},
+	{Hash: 2361398807, Block: 1053, Properties: 3020},
 }

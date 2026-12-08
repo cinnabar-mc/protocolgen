@@ -9,6 +9,6 @@ var RedSandstoneSlab = Block{
 }
 
 var redSandstoneSlabStates = [...]State{
-	{Hash: 1823406212, Block: 262, Properties: 1075},
-	{Hash: 1911353593, Block: 262, Properties: 1076},
+	{Hash: 1823406212, Block: 268, Properties: 1074},
+	{Hash: 1911353593, Block: 268, Properties: 1075},
 }

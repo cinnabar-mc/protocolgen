@@ -9,5 +9,5 @@ var LilyOfTheValley = Block{
 }
 
 var lilyOfTheValleyStates = [...]State{
-	{Hash: 2096774481, Block: 84, Properties: 219},
+	{Hash: 2096774481, Block: 86, Properties: 220},
 }

@@ -3,17 +3,17 @@
 package data
 
 // MinecraftVersion is the target release of the active catalog.
-const MinecraftVersion = "1.26.60"
+const MinecraftVersion = "1.26.70"
 
 // ProtocolVersion is the protocol used by the target release.
-const ProtocolVersion = 2225
+const ProtocolVersion = 2259
 
 // ProtocolSnapshot identifies the compatible generated codec directory.
-const ProtocolSnapshot = "1.26.60"
+const ProtocolSnapshot = "1.26.70"
 
 // ReleaseChannel distinguishes retail labels from preview labels.
 const ReleaseChannel = "retail"
 
 // SourceLockSHA256 identifies every pinned input in the source lock.
 // It includes the resolved release record as well as every input identity.
-const SourceLockSHA256 = "a1c1c5faa367c92257dd19aa4521033e707f93868035cec568a6cc70a82dd953"
+const SourceLockSHA256 = "e7b806555d26efe59fbb077d352c4d04d49267121ba9146d105595394599fa5d"

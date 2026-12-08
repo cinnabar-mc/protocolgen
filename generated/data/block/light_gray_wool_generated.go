@@ -9,5 +9,5 @@ var LightGrayWool = Block{
 }
 
 var lightGrayWoolStates = [...]State{
-	{Hash: 2164889994, Block: 1431, Properties: 3577},
+	{Hash: 2164889994, Block: 1456, Properties: 3647},
 }

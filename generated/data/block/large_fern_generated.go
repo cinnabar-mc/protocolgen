@@ -9,6 +9,6 @@ var LargeFern = Block{
 }
 
 var largeFernStates = [...]State{
-	{Hash: 3088185042, Block: 995, Properties: 2843},
-	{Hash: 4143491613, Block: 995, Properties: 2844},
+	{Hash: 3088185042, Block: 1014, Properties: 2916},
+	{Hash: 4143491613, Block: 1014, Properties: 2917},
 }

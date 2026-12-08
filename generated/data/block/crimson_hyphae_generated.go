@@ -9,7 +9,7 @@ var CrimsonHyphae = Block{
 }
 
 var crimsonHyphaeStates = [...]State{
-	{Hash: 2914597369, Block: 517, Properties: 1666},
-	{Hash: 1859290798, Block: 517, Properties: 1666},
-	{Hash: 4043644952, Block: 517, Properties: 1666},
+	{Hash: 2914597369, Block: 528, Properties: 1671},
+	{Hash: 1859290798, Block: 528, Properties: 1671},
+	{Hash: 4043644952, Block: 528, Properties: 1671},
 }

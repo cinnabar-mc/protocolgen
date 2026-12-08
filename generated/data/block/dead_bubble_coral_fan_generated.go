@@ -9,6 +9,6 @@ var DeadBubbleCoralFan = Block{
 }
 
 var deadBubbleCoralFanStates = [...]State{
-	{Hash: 297061818, Block: 75, Properties: 430},
-	{Hash: 235586995, Block: 75, Properties: 430},
+	{Hash: 297061818, Block: 76, Properties: 427},
+	{Hash: 235586995, Block: 76, Properties: 427},
 }

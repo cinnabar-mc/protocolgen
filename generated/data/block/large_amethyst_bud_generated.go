@@ -9,10 +9,10 @@ var LargeAmethystBud = Block{
 }
 
 var largeAmethystBudStates = [...]State{
-	{Hash: 3556735186, Block: 639, Properties: 1986},
-	{Hash: 3888386217, Block: 639, Properties: 1987},
-	{Hash: 3930542834, Block: 639, Properties: 1988},
-	{Hash: 4089051012, Block: 639, Properties: 1989},
-	{Hash: 1248213577, Block: 639, Properties: 1990},
-	{Hash: 3666145691, Block: 639, Properties: 1991},
+	{Hash: 3556735186, Block: 652, Properties: 1997},
+	{Hash: 3888386217, Block: 652, Properties: 1998},
+	{Hash: 3930542834, Block: 652, Properties: 1999},
+	{Hash: 4089051012, Block: 652, Properties: 2000},
+	{Hash: 1248213577, Block: 652, Properties: 2001},
+	{Hash: 3666145691, Block: 652, Properties: 2002},
 }

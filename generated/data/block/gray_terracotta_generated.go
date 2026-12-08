@@ -9,5 +9,5 @@ var GrayTerracotta = Block{
 }
 
 var grayTerracottaStates = [...]State{
-	{Hash: 1561153741, Block: 591, Properties: 1903},
+	{Hash: 1561153741, Block: 602, Properties: 1913},
 }

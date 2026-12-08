@@ -9,5 +9,5 @@ var Dirt = Block{
 }
 
 var dirtStates = [...]State{
-	{Hash: 2186211206, Block: 795, Properties: 1857},
+	{Hash: 2186211206, Block: 811, Properties: 1866},
 }

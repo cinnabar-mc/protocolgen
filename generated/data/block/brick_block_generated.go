@@ -9,5 +9,5 @@ var BrickBlock = Block{
 }
 
 var brickBlockStates = [...]State{
-	{Hash: 1184293289, Block: 644, Properties: 2004},
+	{Hash: 1184293289, Block: 657, Properties: 299},
 }

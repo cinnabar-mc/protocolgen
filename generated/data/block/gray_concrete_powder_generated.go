@@ -9,5 +9,5 @@ var GrayConcretePowder = Block{
 }
 
 var grayConcretePowderStates = [...]State{
-	{Hash: 3615672906, Block: 1205, Properties: 3369},
+	{Hash: 3615672906, Block: 1226, Properties: 3438},
 }

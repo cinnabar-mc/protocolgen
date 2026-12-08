@@ -9,8 +9,8 @@ var CopperGolemStatue = Block{
 }
 
 var copperGolemStatueStates = [...]State{
-	{Hash: 3273233700, Block: 537, Properties: 1745},
-	{Hash: 2875315049, Block: 537, Properties: 1745},
-	{Hash: 883925650, Block: 537, Properties: 1745},
-	{Hash: 3229079739, Block: 537, Properties: 1745},
+	{Hash: 3273233700, Block: 548, Properties: 1755},
+	{Hash: 2875315049, Block: 548, Properties: 1755},
+	{Hash: 883925650, Block: 548, Properties: 1755},
+	{Hash: 3229079739, Block: 548, Properties: 1755},
 }

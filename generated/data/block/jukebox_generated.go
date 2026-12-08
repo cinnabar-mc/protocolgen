@@ -9,5 +9,5 @@ var Jukebox = Block{
 }
 
 var jukeboxStates = [...]State{
-	{Hash: 1605519270, Block: 669, Properties: 2067},
+	{Hash: 1605519270, Block: 683, Properties: 2077},
 }

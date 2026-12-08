@@ -9,5 +9,5 @@ var MagentaCarpet = Block{
 }
 
 var magentaCarpetStates = [...]State{
-	{Hash: 413981434, Block: 99, Properties: 491},
+	{Hash: 413981434, Block: 102, Properties: 490},
 }

@@ -9,5 +9,5 @@ var Magma = Block{
 }
 
 var magmaStates = [...]State{
-	{Hash: 1719727561, Block: 1424, Properties: 3572},
+	{Hash: 1719727561, Block: 1449, Properties: 3642},
 }

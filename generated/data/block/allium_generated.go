@@ -9,5 +9,5 @@ var Allium = Block{
 }
 
 var alliumStates = [...]State{
-	{Hash: 3179430719, Block: 154, Properties: 219},
+	{Hash: 3179430719, Block: 160, Properties: 220},
 }

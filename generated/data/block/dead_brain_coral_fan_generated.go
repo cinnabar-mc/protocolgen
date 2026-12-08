@@ -9,6 +9,6 @@ var DeadBrainCoralFan = Block{
 }
 
 var deadBrainCoralFanStates = [...]State{
-	{Hash: 1659995561, Block: 90, Properties: 430},
-	{Hash: 1721470384, Block: 90, Properties: 430},
+	{Hash: 1659995561, Block: 93, Properties: 427},
+	{Hash: 1721470384, Block: 93, Properties: 427},
 }

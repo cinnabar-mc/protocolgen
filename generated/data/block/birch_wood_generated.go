@@ -9,7 +9,7 @@ var BirchWood = Block{
 }
 
 var birchWoodStates = [...]State{
-	{Hash: 1439623604, Block: 238, Properties: 924},
-	{Hash: 2494930175, Block: 238, Properties: 924},
-	{Hash: 310576021, Block: 238, Properties: 924},
+	{Hash: 1439623604, Block: 244, Properties: 925},
+	{Hash: 2494930175, Block: 244, Properties: 925},
+	{Hash: 310576021, Block: 244, Properties: 925},
 }

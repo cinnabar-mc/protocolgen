@@ -5,16 +5,16 @@ package registry
 import _ "embed"
 
 // SourceLockSHA256 identifies the authenticated inputs used for these payloads.
-const SourceLockSHA256 = "a1c1c5faa367c92257dd19aa4521033e707f93868035cec568a6cc70a82dd953"
+const SourceLockSHA256 = "e7b806555d26efe59fbb077d352c4d04d49267121ba9146d105595394599fa5d"
 
 // BlockStateCount is the number of versioned states in BlockStatesNBT.
-const BlockStateCount = 23960
+const BlockStateCount = 25047
 
 // DataDrivenBlockCount is the number of component definitions in DataDrivenBlocksNBT.
-const DataDrivenBlockCount = 98
+const DataDrivenBlockCount = 125
 
 // ItemCount is the number of entries in ItemsNBT.
-const ItemCount = 2080
+const ItemCount = 2109
 
 //go:embed block_states.nbt
 var blockStates []byte

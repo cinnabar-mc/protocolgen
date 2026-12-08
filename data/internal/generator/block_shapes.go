@@ -29,6 +29,23 @@ func prepareBlockShapes(states []rawBlockState, omissions []LiquidClipOmission) 
 	}
 	for i := range states {
 		state := &states[i]
+		if state.Geometry != nil {
+			if len(state.CollisionShape) == 0 && state.Geometry.Collision != nil {
+				state.CollisionShape = state.Geometry.Collision.Boxes
+			}
+			if len(state.OutlineShape) == 0 && state.Geometry.Outline != nil {
+				state.OutlineShape = state.Geometry.Outline.Box
+			}
+			if len(state.VisualShape) == 0 {
+				state.VisualShape = state.Geometry.Visual
+			}
+			if len(state.UIShape) == 0 {
+				state.UIShape = state.Geometry.UI
+			}
+			if len(state.LiquidClipShape) == 0 {
+				state.LiquidClipShape = state.Geometry.LiquidClip
+			}
+		}
 		if _, present, err := decodeShape(state.CollisionShape); err != nil || !present {
 			return fmt.Errorf("%s collision shape is missing or invalid: %v", state.Name, err)
 		}

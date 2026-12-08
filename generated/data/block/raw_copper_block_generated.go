@@ -9,5 +9,5 @@ var RawCopperBlock = Block{
 }
 
 var rawCopperBlockStates = [...]State{
-	{Hash: 1063959733, Block: 697, Properties: 2157},
+	{Hash: 1063959733, Block: 712, Properties: 2168},
 }

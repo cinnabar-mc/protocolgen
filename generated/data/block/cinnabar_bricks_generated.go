@@ -9,5 +9,5 @@ var CinnabarBricks = Block{
 }
 
 var cinnabarBricksStates = [...]State{
-	{Hash: 258074389, Block: 822, Properties: 1629},
+	{Hash: 258074389, Block: 839, Properties: 1633},
 }

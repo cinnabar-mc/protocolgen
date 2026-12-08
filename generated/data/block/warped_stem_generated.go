@@ -9,7 +9,7 @@ var WarpedStem = Block{
 }
 
 var warpedStemStates = [...]State{
-	{Hash: 867349882, Block: 992, Properties: 2856},
-	{Hash: 1922656453, Block: 992, Properties: 2856},
-	{Hash: 4107010607, Block: 992, Properties: 2856},
+	{Hash: 867349882, Block: 1011, Properties: 2929},
+	{Hash: 1922656453, Block: 1011, Properties: 2929},
+	{Hash: 4107010607, Block: 1011, Properties: 2929},
 }

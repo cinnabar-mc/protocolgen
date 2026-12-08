@@ -9,5 +9,5 @@ var WhiteTerracotta = Block{
 }
 
 var whiteTerracottaStates = [...]State{
-	{Hash: 1051498658, Block: 653, Properties: 2039},
+	{Hash: 1051498658, Block: 666, Properties: 2049},
 }

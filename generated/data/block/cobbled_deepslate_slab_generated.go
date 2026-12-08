@@ -9,6 +9,6 @@ var CobbledDeepslateSlab = Block{
 }
 
 var cobbledDeepslateSlabStates = [...]State{
-	{Hash: 4186243800, Block: 1191, Properties: 1442},
-	{Hash: 3790166597, Block: 1191, Properties: 1443},
+	{Hash: 4186243800, Block: 1211, Properties: 587},
+	{Hash: 3790166597, Block: 1211, Properties: 588},
 }

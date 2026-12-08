@@ -9,5 +9,5 @@ var Podzol = Block{
 }
 
 var podzolStates = [...]State{
-	{Hash: 1711067891, Block: 620, Properties: 1963},
+	{Hash: 1711067891, Block: 632, Properties: 1974},
 }

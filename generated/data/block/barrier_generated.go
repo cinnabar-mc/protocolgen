@@ -9,5 +9,5 @@ var Barrier = Block{
 }
 
 var barrierStates = [...]State{
-	{Hash: 951810905, Block: 878, Properties: 2591},
+	{Hash: 951810905, Block: 895, Properties: 2665},
 }

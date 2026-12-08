@@ -9,6 +9,6 @@ var JungleSlab = Block{
 }
 
 var jungleSlabStates = [...]State{
-	{Hash: 2206898405, Block: 423, Properties: 1522},
-	{Hash: 2626457906, Block: 423, Properties: 1523},
+	{Hash: 2206898405, Block: 432, Properties: 1530},
+	{Hash: 2626457906, Block: 432, Properties: 1531},
 }

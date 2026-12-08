@@ -9,5 +9,5 @@ var WarpedNylium = Block{
 }
 
 var warpedNyliumStates = [...]State{
-	{Hash: 2756181678, Block: 955, Properties: 2789},
+	{Hash: 2756181678, Block: 974, Properties: 2862},
 }

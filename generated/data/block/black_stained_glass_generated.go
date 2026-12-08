@@ -9,5 +9,5 @@ var BlackStainedGlass = Block{
 }
 
 var blackStainedGlassStates = [...]State{
-	{Hash: 165342613, Block: 852, Properties: 2555},
+	{Hash: 165342613, Block: 869, Properties: 2629},
 }

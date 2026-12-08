@@ -9,5 +9,5 @@ var ChiseledCinnabar = Block{
 }
 
 var chiseledCinnabarStates = [...]State{
-	{Hash: 3779517914, Block: 954, Properties: 1629},
+	{Hash: 3779517914, Block: 973, Properties: 1633},
 }

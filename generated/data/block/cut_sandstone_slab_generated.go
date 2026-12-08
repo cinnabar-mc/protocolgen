@@ -9,6 +9,6 @@ var CutSandstoneSlab = Block{
 }
 
 var cutSandstoneSlabStates = [...]State{
-	{Hash: 2263821947, Block: 728, Properties: 681},
-	{Hash: 696144548, Block: 728, Properties: 682},
+	{Hash: 2263821947, Block: 743, Properties: 682},
+	{Hash: 696144548, Block: 743, Properties: 683},
 }

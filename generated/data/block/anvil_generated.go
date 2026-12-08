@@ -9,8 +9,8 @@ var Anvil = Block{
 }
 
 var anvilStates = [...]State{
-	{Hash: 2412608681, Block: 1027, Properties: 1984},
-	{Hash: 2047166698, Block: 1027, Properties: 1985},
-	{Hash: 1509232843, Block: 1027, Properties: 1984},
-	{Hash: 484875168, Block: 1027, Properties: 1985},
+	{Hash: 2412608681, Block: 1045, Properties: 1995},
+	{Hash: 2047166698, Block: 1045, Properties: 1996},
+	{Hash: 1509232843, Block: 1045, Properties: 1995},
+	{Hash: 484875168, Block: 1045, Properties: 1996},
 }

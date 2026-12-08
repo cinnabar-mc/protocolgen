@@ -9,8 +9,8 @@ var WaxedOxidizedCopperBulb = Block{
 }
 
 var waxedOxidizedCopperBulbStates = [...]State{
-	{Hash: 1752871630, Block: 947, Properties: 390},
-	{Hash: 2550421503, Block: 947, Properties: 1153},
-	{Hash: 2808178201, Block: 947, Properties: 390},
-	{Hash: 1495114932, Block: 947, Properties: 1153},
+	{Hash: 1752871630, Block: 966, Properties: 31},
+	{Hash: 2550421503, Block: 966, Properties: 1152},
+	{Hash: 2808178201, Block: 966, Properties: 31},
+	{Hash: 1495114932, Block: 966, Properties: 1152},
 }
