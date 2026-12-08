@@ -3,7 +3,7 @@
     "block_metadata": {
       "description": "Official Mojang block-property metadata used by block-state capture tools",
       "file": "metadata/vanilladata_modules/mojang-blocks.json",
-      "sha256": "044d494af33347eb1f0e76bab64ce04f44261ec3dac7d1938549a41cf0a770ba",
+      "sha256": "9705cfb069268d2d31bcb65316c86192d7574a0f4f6d9177616b170c6737716e",
       "upstream": "mojang_samples"
     },
     "block_palette": {
@@ -87,8 +87,8 @@
     },
     "resource_pack": {
       "archive": true,
-      "description": "Official Mojang/bedrock-samples v1.26.50.27-preview resources for the 1.26.50 content line",
-      "sha256": "48374e11c5696adc8f4b3b39b0837192917e07179e671297e23c382de5a343d7",
+      "description": "Official Mojang/bedrock-samples v1.26.70.3 resources",
+      "sha256": "4db2715fbab4bd1aa0c68295795c906cd214edd556441d2afe5ac1b7ab661e53",
       "upstream": "mojang_samples"
     },
     "special_mining_tools": {
@@ -262,7 +262,7 @@
     },
     "mojang_samples": {
       "repository": "Mojang/bedrock-samples",
-      "revision": "847bd28a260da9369f0dfd4fded1893ccf5aed86"
+      "revision": "8f675ac1018d3c170a8cc1027421275c7867ad2b"
     },
     "native": {
       "repository": "didntpot/bedrock-data",

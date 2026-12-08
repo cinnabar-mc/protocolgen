@@ -16,4 +16,4 @@ const ReleaseChannel = "retail"
 
 // SourceLockSHA256 identifies every pinned input in the source lock.
 // It includes the resolved release record as well as every input identity.
-const SourceLockSHA256 = "e7b806555d26efe59fbb077d352c4d04d49267121ba9146d105595394599fa5d"
+const SourceLockSHA256 = "f51f577d60a20c246f8ce88138872cc1936f241562dcd8929b5c037960373601"

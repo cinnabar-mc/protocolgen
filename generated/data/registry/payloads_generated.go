@@ -5,7 +5,7 @@ package registry
 import _ "embed"
 
 // SourceLockSHA256 identifies the authenticated inputs used for these payloads.
-const SourceLockSHA256 = "e7b806555d26efe59fbb077d352c4d04d49267121ba9146d105595394599fa5d"
+const SourceLockSHA256 = "f51f577d60a20c246f8ce88138872cc1936f241562dcd8929b5c037960373601"
 
 // BlockStateCount is the number of versioned states in BlockStatesNBT.
 const BlockStateCount = 25047
