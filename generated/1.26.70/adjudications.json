@@ -1,0 +1,858 @@
+[
+  {
+    "id": "protocol-2259-binary-packet-1-field-1",
+    "target": "LoginPacket.Connection Request",
+    "pre_patch_context_sha256": "sha256:35585aeb1f2fa579fa6727cf25c69a1afd194f311a57c0a1bc9c0c66b6556ef7",
+    "claims": [
+      {
+        "source_id": "endstone",
+        "digest": "sha256:a71d50118aa32a7d63ad0380dd280edd1890b574c42c2675f569dedbae9b7237"
+      },
+      {
+        "source_id": "mojang",
+        "digest": "sha256:f2362df862a9bc017d3cb6e01aadcfab199413776bd2bab81aab864f5f849051"
+      }
+    ],
+    "selected_source": "endstone",
+    "evidence": [
+      {
+        "source_id": "endstone",
+        "locator": "https://github.com/hashimthearab/gophertunnel/blob/be6713da4dc051a4197f897d04835e89e9c54321/minecraft/protocol/packet/login.go",
+        "summary": "The pinned hand-written serializer writes this value as a length-prefixed arbitrary byte buffer rather than UTF-8 text."
+      },
+      {
+        "source_id": "endstone",
+        "locator": "packets/LoginPacket.json#/fields/1",
+        "claim_fingerprint": "sha256:a71d50118aa32a7d63ad0380dd280edd1890b574c42c2675f569dedbae9b7237",
+        "summary": "The exact target source claim is byte-equivalent to the previous canonical wire field."
+      },
+      {
+        "source_id": "endstone",
+        "locator": "packets/LoginPacket.json#/fields/1",
+        "claim_fingerprint": "sha256:a71d50118aa32a7d63ad0380dd280edd1890b574c42c2675f569dedbae9b7237",
+        "summary": "The exact target source claim is byte-equivalent to the previous canonical wire field."
+      },
+      {
+        "source_id": "endstone",
+        "locator": "packets/LoginPacket.json#/fields/1",
+        "claim_fingerprint": "sha256:a71d50118aa32a7d63ad0380dd280edd1890b574c42c2675f569dedbae9b7237",
+        "summary": "The exact target source claim is byte-equivalent to the previous canonical wire field."
+      },
+      {
+        "source_id": "endstone",
+        "locator": "packets/LoginPacket.json#/fields/1",
+        "claim_fingerprint": "sha256:a71d50118aa32a7d63ad0380dd280edd1890b574c42c2675f569dedbae9b7237",
+        "summary": "The exact target source claim is byte-equivalent to the previous canonical wire field."
+      }
+    ],
+    "reason": "The protocol framing is byte-equivalent, but the binary payload must retain arbitrary bytes losslessly; select the corrected Endstone byte-buffer claim. Carried forward only after byte-equivalence with the previous canonical field was verified. Carried forward only after byte-equivalence with the previous canonical field was verified. Carried forward only after byte-equivalence with the previous canonical field was verified. Carried forward only after byte-equivalence with the previous canonical field was verified."
+  },
+  {
+    "id": "protocol-2259-binary-packet-155-field-1",
+    "target": "DebugInfoPacket.Data",
+    "pre_patch_context_sha256": "sha256:8e4665c9b4cce423d1aa0b732962b84eeee455bd080796a84458065b71bda8ac",
+    "claims": [
+      {
+        "source_id": "endstone",
+        "digest": "sha256:74e79d4443237662711271e703e1bd99790961ace4e7330ca0daefa069132b48"
+      },
+      {
+        "source_id": "mojang",
+        "digest": "sha256:787a14ffab7293cdb785085d225cb3db159e604091b4d18a9b280fa31e8a3643"
+      }
+    ],
+    "selected_source": "endstone",
+    "evidence": [
+      {
+        "source_id": "endstone",
+        "locator": "https://github.com/hashimthearab/gophertunnel/blob/be6713da4dc051a4197f897d04835e89e9c54321/minecraft/protocol/packet/debug_info.go",
+        "summary": "The pinned hand-written serializer writes this value as a length-prefixed arbitrary byte buffer rather than UTF-8 text."
+      },
+      {
+        "source_id": "endstone",
+        "locator": "packets/DebugInfoPacket.json#/fields/1",
+        "claim_fingerprint": "sha256:74e79d4443237662711271e703e1bd99790961ace4e7330ca0daefa069132b48",
+        "summary": "The exact target source claim is byte-equivalent to the previous canonical wire field."
+      },
+      {
+        "source_id": "endstone",
+        "locator": "packets/DebugInfoPacket.json#/fields/1",
+        "claim_fingerprint": "sha256:74e79d4443237662711271e703e1bd99790961ace4e7330ca0daefa069132b48",
+        "summary": "The exact target source claim is byte-equivalent to the previous canonical wire field."
+      },
+      {
+        "source_id": "endstone",
+        "locator": "packets/DebugInfoPacket.json#/fields/1",
+        "claim_fingerprint": "sha256:74e79d4443237662711271e703e1bd99790961ace4e7330ca0daefa069132b48",
+        "summary": "The exact target source claim is byte-equivalent to the previous canonical wire field."
+      },
+      {
+        "source_id": "endstone",
+        "locator": "packets/DebugInfoPacket.json#/fields/1",
+        "claim_fingerprint": "sha256:74e79d4443237662711271e703e1bd99790961ace4e7330ca0daefa069132b48",
+        "summary": "The exact target source claim is byte-equivalent to the previous canonical wire field."
+      }
+    ],
+    "reason": "The protocol framing is byte-equivalent, but the binary payload must retain arbitrary bytes losslessly; select the corrected Endstone byte-buffer claim. Carried forward only after byte-equivalence with the previous canonical field was verified. Carried forward only after byte-equivalence with the previous canonical field was verified. Carried forward only after byte-equivalence with the previous canonical field was verified. Carried forward only after byte-equivalence with the previous canonical field was verified."
+  },
+  {
+    "id": "protocol-2259-binary-packet-177-field-1",
+    "target": "ScriptMessagePacket.Message Value",
+    "pre_patch_context_sha256": "sha256:45f7015a44237923c28dab84bc644d2d4987185992ed66b762da8c51ce9e97e8",
+    "claims": [
+      {
+        "source_id": "endstone",
+        "digest": "sha256:65d91135688e56a5c8d9aac3cfa1d6e6bdf3651c97cfbdd268071e4429d5c6ec"
+      },
+      {
+        "source_id": "mojang",
+        "digest": "sha256:3c342226d7e98650141b86617eb5896d92f487e3c33e900db0724e1bbe26183b"
+      }
+    ],
+    "selected_source": "endstone",
+    "evidence": [
+      {
+        "source_id": "endstone",
+        "locator": "https://github.com/hashimthearab/gophertunnel/blob/be6713da4dc051a4197f897d04835e89e9c54321/minecraft/protocol/packet/script_message.go",
+        "summary": "The pinned hand-written serializer writes this value as a length-prefixed arbitrary byte buffer rather than UTF-8 text."
+      },
+      {
+        "source_id": "endstone",
+        "locator": "packets/ScriptMessagePacket.json#/fields/1",
+        "claim_fingerprint": "sha256:65d91135688e56a5c8d9aac3cfa1d6e6bdf3651c97cfbdd268071e4429d5c6ec",
+        "summary": "The exact target source claim is byte-equivalent to the previous canonical wire field."
+      },
+      {
+        "source_id": "endstone",
+        "locator": "packets/ScriptMessagePacket.json#/fields/1",
+        "claim_fingerprint": "sha256:65d91135688e56a5c8d9aac3cfa1d6e6bdf3651c97cfbdd268071e4429d5c6ec",
+        "summary": "The exact target source claim is byte-equivalent to the previous canonical wire field."
+      },
+      {
+        "source_id": "endstone",
+        "locator": "packets/ScriptMessagePacket.json#/fields/1",
+        "claim_fingerprint": "sha256:65d91135688e56a5c8d9aac3cfa1d6e6bdf3651c97cfbdd268071e4429d5c6ec",
+        "summary": "The exact target source claim is byte-equivalent to the previous canonical wire field."
+      },
+      {
+        "source_id": "endstone",
+        "locator": "packets/ScriptMessagePacket.json#/fields/1",
+        "claim_fingerprint": "sha256:65d91135688e56a5c8d9aac3cfa1d6e6bdf3651c97cfbdd268071e4429d5c6ec",
+        "summary": "The exact target source claim is byte-equivalent to the previous canonical wire field."
+      }
+    ],
+    "reason": "The protocol framing is byte-equivalent, but the binary payload must retain arbitrary bytes losslessly; select the corrected Endstone byte-buffer claim. Carried forward only after byte-equivalence with the previous canonical field was verified. Carried forward only after byte-equivalence with the previous canonical field was verified. Carried forward only after byte-equivalence with the previous canonical field was verified. Carried forward only after byte-equivalence with the previous canonical field was verified."
+  },
+  {
+    "id": "protocol-2259-binary-packet-191-field-0",
+    "target": "FeatureRegistryPacket.FeaturesDataList",
+    "pre_patch_context_sha256": "sha256:e02bce89652318fd64887d13387754b9c28918231ecc4ed9ec60c373f0c4988c",
+    "claims": [
+      {
+        "source_id": "endstone",
+        "digest": "sha256:7c8f1a134d0e9ced7786a63a5ba3b13f0e2b8a07be7189409e62ade8c93bc0c2"
+      },
+      {
+        "source_id": "mojang",
+        "digest": "sha256:75b71cff11dc1449c1652608f3c9a0acdf79516e4813d0ad622cbd72157c8322"
+      }
+    ],
+    "selected_source": "endstone",
+    "evidence": [
+      {
+        "source_id": "endstone",
+        "locator": "https://github.com/hashimthearab/gophertunnel/blob/be6713da4dc051a4197f897d04835e89e9c54321/minecraft/protocol/world.go",
+        "summary": "The pinned hand-written serializer writes this value as a length-prefixed arbitrary byte buffer rather than UTF-8 text."
+      },
+      {
+        "source_id": "endstone",
+        "locator": "packets/FeatureRegistryPacket.json#/fields/0",
+        "claim_fingerprint": "sha256:7c8f1a134d0e9ced7786a63a5ba3b13f0e2b8a07be7189409e62ade8c93bc0c2",
+        "summary": "The exact target source claim is byte-equivalent to the previous canonical wire field."
+      },
+      {
+        "source_id": "endstone",
+        "locator": "packets/FeatureRegistryPacket.json#/fields/0",
+        "claim_fingerprint": "sha256:7c8f1a134d0e9ced7786a63a5ba3b13f0e2b8a07be7189409e62ade8c93bc0c2",
+        "summary": "The exact target source claim is byte-equivalent to the previous canonical wire field."
+      },
+      {
+        "source_id": "endstone",
+        "locator": "packets/FeatureRegistryPacket.json#/fields/0",
+        "claim_fingerprint": "sha256:7c8f1a134d0e9ced7786a63a5ba3b13f0e2b8a07be7189409e62ade8c93bc0c2",
+        "summary": "The exact target source claim is byte-equivalent to the previous canonical wire field."
+      },
+      {
+        "source_id": "endstone",
+        "locator": "packets/FeatureRegistryPacket.json#/fields/0",
+        "claim_fingerprint": "sha256:7c8f1a134d0e9ced7786a63a5ba3b13f0e2b8a07be7189409e62ade8c93bc0c2",
+        "summary": "The exact target source claim is byte-equivalent to the previous canonical wire field."
+      }
+    ],
+    "reason": "The protocol framing is byte-equivalent, but the binary payload must retain arbitrary bytes losslessly; select the corrected Endstone byte-buffer claim. Carried forward only after byte-equivalence with the previous canonical field was verified. Carried forward only after byte-equivalence with the previous canonical field was verified. Carried forward only after byte-equivalence with the previous canonical field was verified. Carried forward only after byte-equivalence with the previous canonical field was verified."
+  },
+  {
+    "id": "protocol-2259-binary-packet-82-field-4",
+    "target": "ResourcePackDataInfoPacket.File Hash",
+    "pre_patch_context_sha256": "sha256:fef46809acb70614639805aaca0488c53b4b94e9aec63cb4c4758410f5668c36",
+    "claims": [
+      {
+        "source_id": "endstone",
+        "digest": "sha256:6c0c956c74e7758b07739f66326553084679313851af49b2939b2ed181e07de4"
+      },
+      {
+        "source_id": "mojang",
+        "digest": "sha256:6769f82be39ae961bee0ea237d280a7a8f1fea6d2c0ec417911f61352fcd526c"
+      }
+    ],
+    "selected_source": "endstone",
+    "evidence": [
+      {
+        "source_id": "endstone",
+        "locator": "https://github.com/hashimthearab/gophertunnel/blob/be6713da4dc051a4197f897d04835e89e9c54321/minecraft/protocol/packet/resource_pack_data_info.go",
+        "summary": "The pinned hand-written serializer writes this value as a length-prefixed arbitrary byte buffer rather than UTF-8 text."
+      },
+      {
+        "source_id": "endstone",
+        "locator": "packets/ResourcePackDataInfoPacket.json#/fields/4",
+        "claim_fingerprint": "sha256:6c0c956c74e7758b07739f66326553084679313851af49b2939b2ed181e07de4",
+        "summary": "The exact target source claim is byte-equivalent to the previous canonical wire field."
+      },
+      {
+        "source_id": "endstone",
+        "locator": "packets/ResourcePackDataInfoPacket.json#/fields/4",
+        "claim_fingerprint": "sha256:6c0c956c74e7758b07739f66326553084679313851af49b2939b2ed181e07de4",
+        "summary": "The exact target source claim is byte-equivalent to the previous canonical wire field."
+      },
+      {
+        "source_id": "endstone",
+        "locator": "packets/ResourcePackDataInfoPacket.json#/fields/4",
+        "claim_fingerprint": "sha256:6c0c956c74e7758b07739f66326553084679313851af49b2939b2ed181e07de4",
+        "summary": "The exact target source claim is byte-equivalent to the previous canonical wire field."
+      },
+      {
+        "source_id": "endstone",
+        "locator": "packets/ResourcePackDataInfoPacket.json#/fields/4",
+        "claim_fingerprint": "sha256:6c0c956c74e7758b07739f66326553084679313851af49b2939b2ed181e07de4",
+        "summary": "The exact target source claim is byte-equivalent to the previous canonical wire field."
+      }
+    ],
+    "reason": "The protocol framing is byte-equivalent, but the binary payload must retain arbitrary bytes losslessly; select the corrected Endstone byte-buffer claim. Carried forward only after byte-equivalence with the previous canonical field was verified. Carried forward only after byte-equivalence with the previous canonical field was verified. Carried forward only after byte-equivalence with the previous canonical field was verified. Carried forward only after byte-equivalence with the previous canonical field was verified."
+  },
+  {
+    "id": "protocol-2259-binary-packet-94-field-0",
+    "target": "SubClientLoginPacket.Sub Client Connection Request",
+    "pre_patch_context_sha256": "sha256:1d4f796a214d61eefa3e4ea2d1d03dc28cf7fae1929c2b8448a51a495eb8d418",
+    "claims": [
+      {
+        "source_id": "endstone",
+        "digest": "sha256:c1b54cc28732e1909dce1ad185e880952bea6e3ca43c491ba6a21ee9cb863524"
+      },
+      {
+        "source_id": "mojang",
+        "digest": "sha256:4997ae43b9dd2a03f79d1cec11c3bbb03fd71dcb87a2184caa68f30e22aa5d44"
+      }
+    ],
+    "selected_source": "endstone",
+    "evidence": [
+      {
+        "source_id": "endstone",
+        "locator": "https://github.com/hashimthearab/gophertunnel/blob/be6713da4dc051a4197f897d04835e89e9c54321/minecraft/protocol/packet/sub_client_login.go",
+        "summary": "The pinned hand-written serializer writes this value as a length-prefixed arbitrary byte buffer rather than UTF-8 text."
+      },
+      {
+        "source_id": "endstone",
+        "locator": "packets/SubClientLoginPacket.json#/fields/0",
+        "claim_fingerprint": "sha256:c1b54cc28732e1909dce1ad185e880952bea6e3ca43c491ba6a21ee9cb863524",
+        "summary": "The exact target source claim is byte-equivalent to the previous canonical wire field."
+      },
+      {
+        "source_id": "endstone",
+        "locator": "packets/SubClientLoginPacket.json#/fields/0",
+        "claim_fingerprint": "sha256:c1b54cc28732e1909dce1ad185e880952bea6e3ca43c491ba6a21ee9cb863524",
+        "summary": "The exact target source claim is byte-equivalent to the previous canonical wire field."
+      },
+      {
+        "source_id": "endstone",
+        "locator": "packets/SubClientLoginPacket.json#/fields/0",
+        "claim_fingerprint": "sha256:c1b54cc28732e1909dce1ad185e880952bea6e3ca43c491ba6a21ee9cb863524",
+        "summary": "The exact target source claim is byte-equivalent to the previous canonical wire field."
+      },
+      {
+        "source_id": "endstone",
+        "locator": "packets/SubClientLoginPacket.json#/fields/0",
+        "claim_fingerprint": "sha256:c1b54cc28732e1909dce1ad185e880952bea6e3ca43c491ba6a21ee9cb863524",
+        "summary": "The exact target source claim is byte-equivalent to the previous canonical wire field."
+      }
+    ],
+    "reason": "The protocol framing is byte-equivalent, but the binary payload must retain arbitrary bytes losslessly; select the corrected Endstone byte-buffer claim. Carried forward only after byte-equivalence with the previous canonical field was verified. Carried forward only after byte-equivalence with the previous canonical field was verified. Carried forward only after byte-equivalence with the previous canonical field was verified. Carried forward only after byte-equivalence with the previous canonical field was verified."
+  },
+  {
+    "id": "protocol-2259-gophertunnel-packet-3-field-0",
+    "target": "ServerToClientHandshakePacket.Handshake WebToken",
+    "pre_patch_context_sha256": "sha256:baf84d88a0be0e909d044825fb3a73236ce8ff168652f3e759753b064c397d4e",
+    "claims": [
+      {
+        "source_id": "endstone",
+        "digest": "sha256:80430be535e7e69f6f33cc9f60c0b6a003b3894f62c821e0ec3360b6835c8aa3"
+      },
+      {
+        "source_id": "mojang",
+        "digest": "sha256:6e07fb64bd0e10d75be0650e00274bdb37199a851be3243f5d889cb02e99661a"
+      }
+    ],
+    "selected_source": "endstone",
+    "evidence": [
+      {
+        "source_id": "endstone",
+        "locator": "https://github.com/CloudburstMC/Protocol/blob/17a89ac156ff874fc8773e42a96bbc0635be9eed/bedrock-codec/src/main/java/org/cloudburstmc/protocol/bedrock/codec/v291/serializer/ServerToClientHandshakeSerializer_v291.java",
+        "summary": "The serializer inherited by v2225 writes the JWT as a varuint-length-prefixed string."
+      },
+      {
+        "source_id": "endstone",
+        "locator": "https://github.com/hashimthearab/gophertunnel/blob/be6713da4dc051a4197f897d04835e89e9c54321/minecraft/protocol/packet/server_to_client_handshake.go#L21",
+        "summary": "The pinned hand-written Marshal implementation agrees byte-for-byte with the complete Endstone packet layout in protocolgen's Gophertunnel oracle."
+      },
+      {
+        "source_id": "endstone",
+        "locator": "packets/ServerToClientHandshakePacket.json#/fields/0",
+        "claim_fingerprint": "sha256:80430be535e7e69f6f33cc9f60c0b6a003b3894f62c821e0ec3360b6835c8aa3",
+        "summary": "The exact target source claim is byte-equivalent to the previous canonical wire field."
+      },
+      {
+        "source_id": "endstone",
+        "locator": "packets/ServerToClientHandshakePacket.json#/fields/0",
+        "claim_fingerprint": "sha256:80430be535e7e69f6f33cc9f60c0b6a003b3894f62c821e0ec3360b6835c8aa3",
+        "summary": "The exact target source claim is byte-equivalent to the previous canonical wire field."
+      },
+      {
+        "source_id": "endstone",
+        "locator": "packets/ServerToClientHandshakePacket.json#/fields/0",
+        "claim_fingerprint": "sha256:80430be535e7e69f6f33cc9f60c0b6a003b3894f62c821e0ec3360b6835c8aa3",
+        "summary": "The exact target source claim is byte-equivalent to the previous canonical wire field."
+      },
+      {
+        "source_id": "endstone",
+        "locator": "packets/ServerToClientHandshakePacket.json#/fields/0",
+        "claim_fingerprint": "sha256:80430be535e7e69f6f33cc9f60c0b6a003b3894f62c821e0ec3360b6835c8aa3",
+        "summary": "The exact target source claim is byte-equivalent to the previous canonical wire field."
+      }
+    ],
+    "reason": "The serializer inherited by v2225 writes the JWT as a varuint-length-prefixed string. Select the fingerprinted endstone claim; other source limitations remain explicit. Carried forward only after byte-equivalence with the previous canonical field was verified."
+  },
+  {
+    "id": "protocol-2259-gophertunnel-packet-308-field-0",
+    "target": "SetHudPacket.Hud Element",
+    "pre_patch_context_sha256": "sha256:828a233f1579944c5cc62de0ab0ab1566d7d9f31167da07852136598e8092d06",
+    "claims": [
+      {
+        "source_id": "endstone",
+        "digest": "sha256:e03e35dd8d5135ac676eec3ac98baa1c9005837ddd37d96716614ffe9338a696"
+      },
+      {
+        "source_id": "mojang",
+        "digest": "sha256:a0182f210a25f51d742271e2f775ee0ee4dc65d23483e66d0c7d8bf421333ddc"
+      }
+    ],
+    "selected_source": "endstone",
+    "evidence": [
+      {
+        "source_id": "endstone",
+        "locator": "https://github.com/CloudburstMC/Protocol/blob/17a89ac156ff874fc8773e42a96bbc0635be9eed/bedrock-codec/src/main/java/org/cloudburstmc/protocol/bedrock/codec/v786/serializer/SetHudSerializer_v786.java",
+        "summary": "The serializer inherited by v2225 writes the element array with signed zigzag varint32 values, not strings."
+      },
+      {
+        "source_id": "endstone",
+        "locator": "https://github.com/hashimthearab/gophertunnel/blob/be6713da4dc051a4197f897d04835e89e9c54321/minecraft/protocol/packet/set_hud.go#L43",
+        "summary": "The pinned hand-written Marshal implementation agrees byte-for-byte with the complete Endstone packet layout in protocolgen's Gophertunnel oracle."
+      },
+      {
+        "source_id": "endstone",
+        "locator": "packets/SetHudPacket.json#/fields/0",
+        "claim_fingerprint": "sha256:66a375a2fcd57de1c9cfcd874f9182233549b56e30774a39f2794d811cd56b03",
+        "summary": "The exact target source claim is byte-equivalent to the previous canonical wire field."
+      },
+      {
+        "source_id": "endstone",
+        "locator": "packets/SetHudPacket.json#/fields/0",
+        "claim_fingerprint": "sha256:e03e35dd8d5135ac676eec3ac98baa1c9005837ddd37d96716614ffe9338a696",
+        "summary": "The exact target source claim is byte-equivalent to the previous canonical wire field."
+      },
+      {
+        "source_id": "endstone",
+        "locator": "packets/SetHudPacket.json#/fields/0",
+        "claim_fingerprint": "sha256:e03e35dd8d5135ac676eec3ac98baa1c9005837ddd37d96716614ffe9338a696",
+        "summary": "The exact target source claim is byte-equivalent to the previous canonical wire field."
+      },
+      {
+        "source_id": "endstone",
+        "locator": "packets/SetHudPacket.json#/fields/0",
+        "claim_fingerprint": "sha256:e03e35dd8d5135ac676eec3ac98baa1c9005837ddd37d96716614ffe9338a696",
+        "summary": "The exact target source claim is byte-equivalent to the previous canonical wire field."
+      }
+    ],
+    "reason": "The serializer inherited by v2225 writes the element array with signed zigzag varint32 values, not strings. Select the fingerprinted endstone claim; other source limitations remain explicit. Carried forward only after byte-equivalence with the previous canonical field was verified."
+  },
+  {
+    "id": "protocol-2259-gophertunnel-packet-344-field-0",
+    "target": "SyncWorldClocksPacket.Data",
+    "pre_patch_context_sha256": "sha256:63d9cd99c0390c3aa19b86bff1ce25edf343983fb1acf6d553408da6fb686a71",
+    "claims": [
+      {
+        "source_id": "endstone",
+        "digest": "sha256:0495f90d919ac8c9f0ba7dd675d34fd1f25462506e805b862d223a98c296bb54"
+      },
+      {
+        "source_id": "mojang",
+        "digest": "sha256:c331fdc2bdc42250778a9b6e22bdaab6b20cf16b5a432b2f367e2cfe224cef66"
+      }
+    ],
+    "selected_source": "endstone",
+    "evidence": [
+      {
+        "source_id": "endstone",
+        "locator": "https://github.com/CloudburstMC/Protocol/blob/17a89ac156ff874fc8773e42a96bbc0635be9eed/bedrock-codec/src/main/java/org/cloudburstmc/protocol/bedrock/codec/v944/serializer/SyncWorldClocksSerializer_v944.java",
+        "summary": "The serializer inherited by v2225 writes four positional payload variants with registry and time-marker data."
+      },
+      {
+        "source_id": "endstone",
+        "locator": "https://github.com/hashimthearab/gophertunnel/blob/be6713da4dc051a4197f897d04835e89e9c54321/minecraft/protocol/packet/sync_world_clocks.go#L30",
+        "summary": "The pinned hand-written Marshal implementation and its helper or conditional chain are the independent serializer witness; the AST oracle marks the packet unresolved rather than contradictory because it cannot flatten that control flow."
+      },
+      {
+        "source_id": "endstone",
+        "locator": "packets/SyncWorldClocksPacket.json#/fields/0",
+        "claim_fingerprint": "sha256:0495f90d919ac8c9f0ba7dd675d34fd1f25462506e805b862d223a98c296bb54",
+        "summary": "The exact target source claim is byte-equivalent to the previous canonical wire field."
+      },
+      {
+        "source_id": "endstone",
+        "locator": "packets/SyncWorldClocksPacket.json#/fields/0",
+        "claim_fingerprint": "sha256:0495f90d919ac8c9f0ba7dd675d34fd1f25462506e805b862d223a98c296bb54",
+        "summary": "The exact target source claim is byte-equivalent to the previous canonical wire field."
+      },
+      {
+        "source_id": "endstone",
+        "locator": "packets/SyncWorldClocksPacket.json#/fields/0",
+        "claim_fingerprint": "sha256:0495f90d919ac8c9f0ba7dd675d34fd1f25462506e805b862d223a98c296bb54",
+        "summary": "The exact target source claim is byte-equivalent to the previous canonical wire field."
+      },
+      {
+        "source_id": "endstone",
+        "locator": "packets/SyncWorldClocksPacket.json#/fields/0",
+        "claim_fingerprint": "sha256:0495f90d919ac8c9f0ba7dd675d34fd1f25462506e805b862d223a98c296bb54",
+        "summary": "The exact target source claim is byte-equivalent to the previous canonical wire field."
+      }
+    ],
+    "reason": "The serializer inherited by v2225 writes four positional payload variants with registry and time-marker data. Select the fingerprinted endstone claim; other source limitations remain explicit. Carried forward only after byte-equivalence with the previous canonical field was verified."
+  },
+  {
+    "id": "protocol-2259-retarget-035",
+    "target": "SubChunkPacket.SubChunk Data",
+    "pre_patch_context_sha256": "sha256:d6548b8e75e5816ac8269e3ea8ee13f1093964c095d045efb5661eb1e8b7a863",
+    "claims": [
+      {
+        "source_id": "endstone",
+        "digest": "sha256:999a1358840a9a804cff8a058949c1ef2888cf05b9a13d21c72532e508a89269"
+      },
+      {
+        "source_id": "mojang",
+        "digest": "sha256:d162aece5f5057bc38384d6451a8a494b618852b28284b309b6634a93ea45946"
+      }
+    ],
+    "selected_source": "endstone",
+    "evidence": [
+      {
+        "source_id": "endstone",
+        "locator": "https://github.com/CloudburstMC/Protocol/blob/17a89ac156ff874fc8773e42a96bbc0635be9eed/bedrock-codec/src/main/java/org/cloudburstmc/protocol/bedrock/codec/v2193/serializer/SubChunkSerializer_v2193.java",
+        "summary": "The serializer inherited by v2225 writes each optional height map as 16 rows, each with a varuint32 length of 16. This corroborates the Endstone row prefixes."
+      },
+      {
+        "source_id": "endstone",
+        "locator": "https://github.com/HashimTheArab/gophertunnel/blob/8d903c5192f794ca33fea2d84f7afec3e3393bc5/minecraft/protocol/sub_chunk.go#L73",
+        "summary": "The protocol 2193 gophertunnel marshal writes this wire shape."
+      },
+      {
+        "source_id": "endstone",
+        "locator": "packets/SubChunkPacket.json#/fields/3",
+        "claim_fingerprint": "sha256:77407083a29986db6f0adade8704aa719a01f04e21c7a5cfd98d5442d968c74b",
+        "summary": "Exact target source claim selected by this reviewed adjudication."
+      },
+      {
+        "source_id": "endstone",
+        "locator": "packets/SubChunkPacket.json#/fields/3",
+        "claim_fingerprint": "sha256:999a1358840a9a804cff8a058949c1ef2888cf05b9a13d21c72532e508a89269",
+        "summary": "The exact target source claim is byte-equivalent to the previous canonical wire field."
+      },
+      {
+        "source_id": "mojang",
+        "locator": "https://github.com/Mojang/bedrock-protocol-docs/tree/8667debe0adad27de6c692c88942c489a1193206/json",
+        "summary": "The exact 1.26.51 Mojang schema independently documents the field order and intended semantics; Endstone supplies the complete runtime wire shape."
+      },
+      {
+        "source_id": "endstone",
+        "locator": "packets/SubChunkPacket.json#/fields/3",
+        "claim_fingerprint": "sha256:999a1358840a9a804cff8a058949c1ef2888cf05b9a13d21c72532e508a89269",
+        "summary": "The exact target source claim is byte-equivalent to the previous canonical wire field."
+      }
+    ],
+    "reason": "The serializer inherited by v2225 writes each optional height map as 16 rows, each with a varuint32 length of 16. This corroborates the Endstone row prefixes. Select the fingerprinted endstone claim; other source limitations remain explicit. Carried forward only after byte-equivalence with the previous canonical field was verified."
+  },
+  {
+    "id": "protocol-2259-reviewed-001",
+    "target": "LevelEventGenericPacket.__[[CTD]]__",
+    "pre_patch_context_sha256": "sha256:b9b044f87d5da615cecdc08f95ba72e9ddde1bdcad863fbf19673e8b715e7b0e",
+    "claims": [
+      {
+        "source_id": "endstone",
+        "digest": "sha256:a51103bad76aa01a64387a36b34906854f5a5a689241c89a9997462e2b0967b1"
+      },
+      {
+        "source_id": "mojang",
+        "digest": "sha256:67d17770347648e011cff604b8a88bccdf4d16e15a7c454cd5223b645d4588c1"
+      }
+    ],
+    "selected_source": "endstone",
+    "evidence": [
+      {
+        "source_id": "mojang",
+        "locator": "https://github.com/Mojang/bedrock-protocol-docs/tree/772b0b69342e9d0f6bf69d3852db4af2f0a85102/json/LevelEventGenericPacketPayload.json",
+        "summary": "The target documents the special compound field after Event Id but does not supply a complete serializable type."
+      },
+      {
+        "source_id": "endstone",
+        "locator": "https://github.com/EndstoneMC/protocol-docs/tree/9bd126a1483282d55a8fed7410fffc25ab6a5381/packets/LevelEventGenericPacket.json",
+        "summary": "The target dump declares the field as CompoundTag, matching the prior canonical representation."
+      },
+      {
+        "source_id": "endstone",
+        "locator": "packets/LevelEventGenericPacket.json#/fields/1",
+        "claim_fingerprint": "sha256:a51103bad76aa01a64387a36b34906854f5a5a689241c89a9997462e2b0967b1",
+        "summary": "Exact target source claim selected by this reviewed adjudication."
+      }
+    ],
+    "reason": "Mojang leaves its special compound payload without a lowerable type. Retain the complete target Endstone CompoundTag claim and the existing network-NBT encoding overlay."
+  },
+  {
+    "id": "protocol-2259-reviewed-002",
+    "target": "CameraPresetsPacket.Camera Presets",
+    "pre_patch_context_sha256": "sha256:337cfe3a1ce634eb0cd63d78b9bf598a3a4f2caceaea6ee24ecc0f8296b4e4db",
+    "claims": [
+      {
+        "source_id": "endstone",
+        "digest": "sha256:a740b7ba90f7343d0fff196132e2fd5874124847caf06f94ab5809831c1e0740"
+      },
+      {
+        "source_id": "mojang",
+        "digest": "sha256:66480b3c9f3219fe9c206d170b4b6eee1504782c59e96b18b0d82c5b49e09088"
+      }
+    ],
+    "selected_source": "endstone",
+    "evidence": [
+      {
+        "source_id": "endstone",
+        "locator": "https://github.com/EndstoneMC/protocol-docs/tree/9bd126a1483282d55a8fed7410fffc25ab6a5381/packets/CameraPresetsPacket.json",
+        "summary": "The target dump carries the wrapped preset array and uint8 aim-assist TargetMode matching BDS."
+      },
+      {
+        "source_id": "mojang",
+        "locator": "https://github.com/Mojang/bedrock-protocol-docs/tree/772b0b69342e9d0f6bf69d3852db4af2f0a85102/json/SharedTypes__Comprehensive__CameraAimAssistCommandDefinition.json",
+        "summary": "Corroborates uint8 TargetMode; matches upstream Sandertv/gophertunnel#559."
+      },
+      {
+        "source_id": "endstone",
+        "locator": "packets/CameraPresetsPacket.json#/fields/0",
+        "claim_fingerprint": "sha256:a740b7ba90f7343d0fff196132e2fd5874124847caf06f94ab5809831c1e0740",
+        "summary": "Exact target source claim selected by this reviewed adjudication."
+      }
+    ],
+    "reason": "Endstone preserves the CameraPresets array wrapper and the native uint8 AimAssist TargetMode confirmed against BDS in Sandertv/gophertunnel#559."
+  },
+  {
+    "id": "protocol-2259-reviewed-003",
+    "target": "ClientMovementPredictionSyncPacket.Actor Data Flag",
+    "pre_patch_context_sha256": "sha256:a5fe068d6ac0319fb13849f234005bf6bf8bb5762b5bb737734489033c5238f8",
+    "claims": [
+      {
+        "source_id": "endstone",
+        "digest": "sha256:9cf8c6eea3784883a8eee2660b5740a9e5218651b04d938c6585d81ce1ffe2c5"
+      },
+      {
+        "source_id": "mojang",
+        "digest": "sha256:b8eaf718ff0d63a888e16fd9e6a0fc630abbbb6f94276349e98f39194467a507"
+      }
+    ],
+    "selected_source": "endstone",
+    "evidence": [
+      {
+        "source_id": "endstone",
+        "locator": "https://github.com/EndstoneMC/protocol-docs/tree/9bd126a1483282d55a8fed7410fffc25ab6a5381/packets/ClientMovementPredictionSyncPacket.json",
+        "summary": "The target dump declares a 133-bit bitset for Actor Data Flag."
+      },
+      {
+        "source_id": "mojang",
+        "locator": "https://github.com/Mojang/bedrock-protocol-docs/tree/772b0b69342e9d0f6bf69d3852db4af2f0a85102/json/ClientMovementPredictionSyncPacketPayload.json",
+        "summary": "Mojang models the bitset as a plain uint8 array rather than a bitset."
+      },
+      {
+        "source_id": "endstone",
+        "locator": "packets/ClientMovementPredictionSyncPacket.json#/fields/0",
+        "claim_fingerprint": "sha256:9cf8c6eea3784883a8eee2660b5740a9e5218651b04d938c6585d81ce1ffe2c5",
+        "summary": "Exact target source claim selected by this reviewed adjudication."
+      }
+    ],
+    "reason": "Select the complete Endstone 133-bit bitset claim, matching vanilla wire encoding."
+  },
+  {
+    "id": "protocol-2259-reviewed-004",
+    "target": "ClientboundPlayAudioContentPacket.Play Sound",
+    "pre_patch_context_sha256": "sha256:de04e8b9cfbc2d4b9dff826cef52cdcd8c6ba2c004409b152d96175564b3a1f4",
+    "claims": [
+      {
+        "source_id": "endstone",
+        "digest": "sha256:97215561f09bd2aaa6a3480d6b58542ba30be9453805e2ea916169c4e7d82c01"
+      },
+      {
+        "source_id": "mojang",
+        "digest": "sha256:c19a8bce25e10249776c4b48c0e03ea20e1c82a55761cf3fd9ff73f059e10420"
+      }
+    ],
+    "selected_source": "mojang",
+    "evidence": [
+      {
+        "source_id": "mojang",
+        "locator": "https://github.com/Mojang/bedrock-protocol-docs/tree/772b0b69342e9d0f6bf69d3852db4af2f0a85102/json/ClientboundPlayAudioContentPacketPayload.json",
+        "summary": "Play Sound references PlaySoundPacketPayload after the signed audio strings and playback type."
+      },
+      {
+        "source_id": "mojang",
+        "locator": "https://github.com/Mojang/bedrock-protocol-docs/tree/772b0b69342e9d0f6bf69d3852db4af2f0a85102/json/PlaySoundPacketPayload.json",
+        "summary": "The referenced payload supplies all sound fields including 1.26.70 StartDelaySeconds and AttachOptions."
+      },
+      {
+        "source_id": "endstone",
+        "locator": "https://github.com/EndstoneMC/protocol-docs/tree/9bd126a1483282d55a8fed7410fffc25ab6a5381/packets/PlaySoundPacket.json",
+        "summary": "The standalone target packet independently corroborates the nested sound field order and types."
+      },
+      {
+        "source_id": "mojang",
+        "locator": "ClientboundPlayAudioContentPacketPayload.json#/properties/Play Sound",
+        "claim_fingerprint": "sha256:c19a8bce25e10249776c4b48c0e03ea20e1c82a55761cf3fd9ff73f059e10420",
+        "summary": "Exact target source claim selected by this reviewed adjudication."
+      }
+    ],
+    "reason": "The target Endstone field references PlaySoundPacketPayload without emitting that type file. Select the complete Mojang referenced payload, corroborated by Endstone's standalone PlaySoundPacket dump."
+  },
+  {
+    "id": "protocol-2259-reviewed-024",
+    "target": "PlayerAuthInputPacket.Input Data",
+    "pre_patch_context_sha256": "sha256:d061a952c1af10c8c7d539c3399c251fa222e2c31bdcad368cd6ec9f7ad5ae68",
+    "claims": [
+      {
+        "source_id": "endstone",
+        "digest": "sha256:a466e6ba2d48eb91178562486423251917360b87643379781429e86e52bab43c"
+      },
+      {
+        "source_id": "mojang",
+        "digest": "sha256:c56a2d02b312285c5b4a9cb381ce9ce73043255b73587e0f43ac4aae30454e44"
+      }
+    ],
+    "selected_source": "endstone",
+    "evidence": [
+      {
+        "source_id": "endstone",
+        "locator": "https://github.com/CloudburstMC/Protocol/blob/17a89ac156ff874fc8773e42a96bbc0635be9eed/bedrock-codec/src/main/java/org/cloudburstmc/protocol/bedrock/codec/v2193/serializer/PlayerAuthInputSerializer_v2193.java",
+        "summary": "The serializer inherited by v2225 writes an array of signed zigzag flag ordinals rather than a packed bitset."
+      },
+      {
+        "source_id": "endstone",
+        "locator": "packets/PlayerAuthInputPacket.json#/fields/4",
+        "claim_fingerprint": "sha256:34f49bd4115ce8d3dd6da19e93d60581b0d2a998f00a6ec44f5cd2b712893e43",
+        "summary": "The exact target source claim is byte-equivalent to the previous canonical wire field."
+      },
+      {
+        "source_id": "endstone",
+        "locator": "packets/PlayerAuthInputPacket.json#/fields/4",
+        "claim_fingerprint": "sha256:cb81f1eae9bc0d2169605adc83f2aa61772f84dee0cc93246c74f838c80c8c72",
+        "summary": "Exact target source claim selected by this reviewed adjudication."
+      },
+      {
+        "source_id": "endstone",
+        "locator": "packets/PlayerAuthInputPacket.json#/fields/4",
+        "claim_fingerprint": "sha256:cb81f1eae9bc0d2169605adc83f2aa61772f84dee0cc93246c74f838c80c8c72",
+        "summary": "The exact target source claim is byte-equivalent to the previous canonical wire field."
+      },
+      {
+        "source_id": "mojang",
+        "locator": "https://github.com/Mojang/bedrock-protocol-docs/tree/e0a1dad9341b85d3191f998c3d84b7d2c96e6c81/json",
+        "summary": "The exact target Mojang schema independently documents the field order and intended semantics; Endstone supplies the complete runtime wire shape."
+      },
+      {
+        "source_id": "endstone",
+        "locator": "packets/PlayerAuthInputPacket.json#/fields/4",
+        "claim_fingerprint": "sha256:a466e6ba2d48eb91178562486423251917360b87643379781429e86e52bab43c",
+        "summary": "The exact target source claim is byte-equivalent to the previous canonical wire field."
+      }
+    ],
+    "reason": "The serializer inherited by v2225 writes an array of signed zigzag flag ordinals rather than a packed bitset. Select the fingerprinted endstone claim; other source limitations remain explicit. Carried forward only after byte-equivalence with the previous canonical field was verified."
+  },
+  {
+    "id": "protocol-2259-reviewed-027",
+    "target": "PlayerAuthInputPacket.Player Block Actions",
+    "pre_patch_context_sha256": "sha256:c439a7198200a506e9f260dcc9b039734ad2020841855e8c822ff3e769d6824f",
+    "claims": [
+      {
+        "source_id": "endstone",
+        "digest": "sha256:39cc4b6aae5c9622184da3d06d026e24191bd5f190be9e6731e4327057c6b3a2"
+      },
+      {
+        "source_id": "mojang",
+        "digest": "sha256:7d199dab62383366c4636327d58616262e97183ed0844a54278c68a444118ec7"
+      }
+    ],
+    "selected_source": "endstone",
+    "evidence": [
+      {
+        "source_id": "endstone",
+        "locator": "https://github.com/CloudburstMC/Protocol/blob/17a89ac156ff874fc8773e42a96bbc0635be9eed/bedrock-codec/src/main/java/org/cloudburstmc/protocol/bedrock/codec/v2193/serializer/PlayerAuthInputSerializer_v2193.java",
+        "summary": "The serializer inherited by v2225 writes one presence boolean followed by a counted block-action array."
+      },
+      {
+        "source_id": "endstone",
+        "locator": "packets/PlayerAuthInputPacket.json#/fields/13",
+        "claim_fingerprint": "sha256:57184431b5ce43762d237b75f393edc623cf786d98c83f56e0b4573f6d9f57c9",
+        "summary": "The exact target source claim is byte-equivalent to the previous canonical wire field."
+      },
+      {
+        "source_id": "endstone",
+        "locator": "packets/PlayerAuthInputPacket.json#/fields/13",
+        "claim_fingerprint": "sha256:5fcfeff87548d52ad02003820797f8ba513d920439ef4003abc274b0deb1db84",
+        "summary": "Exact target source claim selected by this reviewed adjudication."
+      },
+      {
+        "source_id": "endstone",
+        "locator": "packets/PlayerAuthInputPacket.json#/fields/13",
+        "claim_fingerprint": "sha256:5fcfeff87548d52ad02003820797f8ba513d920439ef4003abc274b0deb1db84",
+        "summary": "The exact target source claim is byte-equivalent to the previous canonical wire field."
+      },
+      {
+        "source_id": "mojang",
+        "locator": "https://github.com/Mojang/bedrock-protocol-docs/tree/e0a1dad9341b85d3191f998c3d84b7d2c96e6c81/json",
+        "summary": "The exact target Mojang schema independently documents the field order and intended semantics; Endstone supplies the complete runtime wire shape."
+      },
+      {
+        "source_id": "endstone",
+        "locator": "packets/PlayerAuthInputPacket.json#/fields/13",
+        "claim_fingerprint": "sha256:39cc4b6aae5c9622184da3d06d026e24191bd5f190be9e6731e4327057c6b3a2",
+        "summary": "The exact target source claim is byte-equivalent to the previous canonical wire field."
+      }
+    ],
+    "reason": "The serializer inherited by v2225 writes one presence boolean followed by a counted block-action array. Select the fingerprinted endstone claim; other source limitations remain explicit. Carried forward only after byte-equivalence with the previous canonical field was verified."
+  },
+  {
+    "id": "protocol-2259-reviewed-028",
+    "target": "PlayerAuthInputPacket.Vehicle Rotation",
+    "pre_patch_context_sha256": "sha256:39b5bfe9dd978ada4d07cf0c5e9904b9e2596bafdc6c2d9b466a3a908b303cd8",
+    "claims": [
+      {
+        "source_id": "endstone",
+        "digest": "sha256:e4aa5f3f65ce8382999d0d24d97ed562757f3c3420b2919a3e4646975da25b2c"
+      },
+      {
+        "source_id": "mojang",
+        "digest": "sha256:9331dff4553798e4ea5d3220c56e9c53459edbddf09c126cd2a7b8f5a129b601"
+      }
+    ],
+    "selected_source": "endstone",
+    "evidence": [
+      {
+        "source_id": "endstone",
+        "locator": "https://github.com/CloudburstMC/Protocol/blob/17a89ac156ff874fc8773e42a96bbc0635be9eed/bedrock-codec/src/main/java/org/cloudburstmc/protocol/bedrock/codec/v2193/serializer/PlayerAuthInputSerializer_v2193.java",
+        "summary": "The serializer inherited by v2225 writes a separate presence boolean before the two vehicle-rotation floats."
+      },
+      {
+        "source_id": "endstone",
+        "locator": "packets/PlayerAuthInputPacket.json#/fields/14",
+        "claim_fingerprint": "sha256:e4aa5f3f65ce8382999d0d24d97ed562757f3c3420b2919a3e4646975da25b2c",
+        "summary": "Exact target source claim selected by this reviewed adjudication."
+      },
+      {
+        "source_id": "endstone",
+        "locator": "packets/PlayerAuthInputPacket.json#/fields/14",
+        "claim_fingerprint": "sha256:e4aa5f3f65ce8382999d0d24d97ed562757f3c3420b2919a3e4646975da25b2c",
+        "summary": "The exact target source claim is byte-equivalent to the previous canonical wire field."
+      },
+      {
+        "source_id": "endstone",
+        "locator": "packets/PlayerAuthInputPacket.json#/fields/14",
+        "claim_fingerprint": "sha256:e4aa5f3f65ce8382999d0d24d97ed562757f3c3420b2919a3e4646975da25b2c",
+        "summary": "The exact target source claim is byte-equivalent to the previous canonical wire field."
+      },
+      {
+        "source_id": "mojang",
+        "locator": "https://github.com/Mojang/bedrock-protocol-docs/tree/e0a1dad9341b85d3191f998c3d84b7d2c96e6c81/json",
+        "summary": "The exact target Mojang schema independently documents the field order and intended semantics; Endstone supplies the complete runtime wire shape."
+      },
+      {
+        "source_id": "endstone",
+        "locator": "packets/PlayerAuthInputPacket.json#/fields/14",
+        "claim_fingerprint": "sha256:e4aa5f3f65ce8382999d0d24d97ed562757f3c3420b2919a3e4646975da25b2c",
+        "summary": "The exact target source claim is byte-equivalent to the previous canonical wire field."
+      }
+    ],
+    "reason": "The serializer inherited by v2225 writes a separate presence boolean before the two vehicle-rotation floats. Select the fingerprinted endstone claim; other source limitations remain explicit. Carried forward only after byte-equivalence with the previous canonical field was verified."
+  },
+  {
+    "id": "protocol-2259-reviewed-029",
+    "target": "PlayerAuthInputPacket.Client Predicted Vehicle",
+    "pre_patch_context_sha256": "sha256:8959c86267ddb7883abba215c71d4fd274265c43cce05021fd3e63fa09914884",
+    "claims": [
+      {
+        "source_id": "endstone",
+        "digest": "sha256:cdf39cdc523e639e34a3dc997203139ae5cad816129f4bec4ddb3106bc89b47b"
+      },
+      {
+        "source_id": "mojang",
+        "digest": "sha256:5db74304861a734a062187f605e9028415149ac3222606b0652e0b2b9611e1d8"
+      }
+    ],
+    "selected_source": "endstone",
+    "evidence": [
+      {
+        "source_id": "endstone",
+        "locator": "https://github.com/CloudburstMC/Protocol/blob/17a89ac156ff874fc8773e42a96bbc0635be9eed/bedrock-codec/src/main/java/org/cloudburstmc/protocol/bedrock/codec/v2193/serializer/PlayerAuthInputSerializer_v2193.java",
+        "summary": "The serializer inherited by v2225 writes a separate presence boolean and a signed zigzag varint64 vehicle ID."
+      },
+      {
+        "source_id": "endstone",
+        "locator": "packets/PlayerAuthInputPacket.json#/fields/15",
+        "claim_fingerprint": "sha256:cdf39cdc523e639e34a3dc997203139ae5cad816129f4bec4ddb3106bc89b47b",
+        "summary": "Exact target source claim selected by this reviewed adjudication."
+      },
+      {
+        "source_id": "endstone",
+        "locator": "packets/PlayerAuthInputPacket.json#/fields/15",
+        "claim_fingerprint": "sha256:cdf39cdc523e639e34a3dc997203139ae5cad816129f4bec4ddb3106bc89b47b",
+        "summary": "The exact target source claim is byte-equivalent to the previous canonical wire field."
+      },
+      {
+        "source_id": "endstone",
+        "locator": "packets/PlayerAuthInputPacket.json#/fields/15",
+        "claim_fingerprint": "sha256:cdf39cdc523e639e34a3dc997203139ae5cad816129f4bec4ddb3106bc89b47b",
+        "summary": "The exact target source claim is byte-equivalent to the previous canonical wire field."
+      },
+      {
+        "source_id": "mojang",
+        "locator": "https://github.com/Mojang/bedrock-protocol-docs/tree/e0a1dad9341b85d3191f998c3d84b7d2c96e6c81/json",
+        "summary": "The exact target Mojang schema independently documents the field order and intended semantics; Endstone supplies the complete runtime wire shape."
+      },
+      {
+        "source_id": "endstone",
+        "locator": "packets/PlayerAuthInputPacket.json#/fields/15",
+        "claim_fingerprint": "sha256:cdf39cdc523e639e34a3dc997203139ae5cad816129f4bec4ddb3106bc89b47b",
+        "summary": "The exact target source claim is byte-equivalent to the previous canonical wire field."
+      }
+    ],
+    "reason": "The serializer inherited by v2225 writes a separate presence boolean and a signed zigzag varint64 vehicle ID. Select the fingerprinted endstone claim; other source limitations remain explicit. Carried forward only after byte-equivalence with the previous canonical field was verified."
+  }
+]

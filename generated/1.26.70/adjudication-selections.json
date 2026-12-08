@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "target": {
+    "minecraft_version": "1.26.70",
+    "protocol_version": 2259
+  },
+  "selections": [
+    {
+      "id": "protocol-2259-reviewed-001",
+      "target": "LevelEventGenericPacket.__[[CTD]]__",
+      "selected_source": "endstone",
+      "evidence": [
+        {
+          "source_id": "mojang",
+          "locator": "https://github.com/Mojang/bedrock-protocol-docs/tree/772b0b69342e9d0f6bf69d3852db4af2f0a85102/json/LevelEventGenericPacketPayload.json",
+          "summary": "The target documents the special compound field after Event Id but does not supply a complete serializable type."
+        },
+        {
+          "source_id": "endstone",
+          "locator": "https://github.com/EndstoneMC/protocol-docs/tree/9bd126a1483282d55a8fed7410fffc25ab6a5381/packets/LevelEventGenericPacket.json",
+          "summary": "The target dump declares the field as CompoundTag, matching the prior canonical representation."
+        }
+      ],
+      "reason": "Mojang leaves its special compound payload without a lowerable type. Retain the complete target Endstone CompoundTag claim and the existing network-NBT encoding overlay."
+    },
+    {
+      "id": "protocol-2259-reviewed-002",
+      "target": "CameraPresetsPacket.Camera Presets",
+      "selected_source": "endstone",
+      "evidence": [
+        {
+          "source_id": "endstone",
+          "locator": "https://github.com/EndstoneMC/protocol-docs/tree/9bd126a1483282d55a8fed7410fffc25ab6a5381/packets/CameraPresetsPacket.json",
+          "summary": "The target dump carries the wrapped preset array and uint8 aim-assist TargetMode matching BDS."
+        },
+        {
+          "source_id": "mojang",
+          "locator": "https://github.com/Mojang/bedrock-protocol-docs/tree/772b0b69342e9d0f6bf69d3852db4af2f0a85102/json/SharedTypes__Comprehensive__CameraAimAssistCommandDefinition.json",
+          "summary": "Corroborates uint8 TargetMode; matches upstream Sandertv/gophertunnel#559."
+        }
+      ],
+      "reason": "Endstone preserves the CameraPresets array wrapper and the native uint8 AimAssist TargetMode confirmed against BDS in Sandertv/gophertunnel#559."
+    },
+    {
+      "id": "protocol-2259-reviewed-003",
+      "target": "ClientMovementPredictionSyncPacket.Actor Data Flag",
+      "selected_source": "endstone",
+      "evidence": [
+        {
+          "source_id": "endstone",
+          "locator": "https://github.com/EndstoneMC/protocol-docs/tree/9bd126a1483282d55a8fed7410fffc25ab6a5381/packets/ClientMovementPredictionSyncPacket.json",
+          "summary": "The target dump declares a 133-bit bitset for Actor Data Flag."
+        },
+        {
+          "source_id": "mojang",
+          "locator": "https://github.com/Mojang/bedrock-protocol-docs/tree/772b0b69342e9d0f6bf69d3852db4af2f0a85102/json/ClientMovementPredictionSyncPacketPayload.json",
+          "summary": "Mojang models the bitset as a plain uint8 array rather than a bitset."
+        }
+      ],
+      "reason": "Select the complete Endstone 133-bit bitset claim, matching vanilla wire encoding."
+    },
+    {
+      "id": "protocol-2259-reviewed-004",
+      "target": "ClientboundPlayAudioContentPacket.Play Sound",
+      "selected_source": "mojang",
+      "evidence": [
+        {
+          "source_id": "mojang",
+          "locator": "https://github.com/Mojang/bedrock-protocol-docs/tree/772b0b69342e9d0f6bf69d3852db4af2f0a85102/json/ClientboundPlayAudioContentPacketPayload.json",
+          "summary": "Play Sound references PlaySoundPacketPayload after the signed audio strings and playback type."
+        },
+        {
+          "source_id": "mojang",
+          "locator": "https://github.com/Mojang/bedrock-protocol-docs/tree/772b0b69342e9d0f6bf69d3852db4af2f0a85102/json/PlaySoundPacketPayload.json",
+          "summary": "The referenced payload supplies all sound fields including 1.26.70 StartDelaySeconds and AttachOptions."
+        },
+        {
+          "source_id": "endstone",
+          "locator": "https://github.com/EndstoneMC/protocol-docs/tree/9bd126a1483282d55a8fed7410fffc25ab6a5381/packets/PlaySoundPacket.json",
+          "summary": "The standalone target packet independently corroborates the nested sound field order and types."
+        }
+      ],
+      "reason": "The target Endstone field references PlaySoundPacketPayload without emitting that type file. Select the complete Mojang referenced payload, corroborated by Endstone's standalone PlaySoundPacket dump."
+    }
+  ]
+}

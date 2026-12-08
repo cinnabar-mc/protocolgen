@@ -43,11 +43,15 @@ TARGET_12660 := generated/1.26.60
 CLAIMS_STABLE_12660_MOJANG ?= /tmp/protocolgen-1.26.60-mojang-claims.json
 CLAIMS_STABLE_12660_ENDSTONE ?= /tmp/protocolgen-1.26.60-endstone-claims.json
 
+TARGET_12670 := generated/1.26.70
+CLAIMS_12670_MOJANG ?= /tmp/protocolgen-1.26.70-mojang-claims.json
+CLAIMS_12670_ENDSTONE ?= /tmp/protocolgen-1.26.70-endstone-claims.json
+
 CANDIDATE_12660 := candidates/1.26.60-preview.25
 CLAIMS_12660_MOJANG ?= /tmp/protocolgen-1.26.60-preview.25-mojang-claims.json
 CLAIMS_12660_ENDSTONE ?= /tmp/protocolgen-1.26.60-preview.25-endstone-claims.json
 
-.PHONY: regen regen-1.26.50 regen-1.26.51 regen-1.26.60 verify-1.26.60 ingest-1.26.60 hotfix vanilla-data differential verify verify-1.26.50 verify-1.26.51 rust-contract emit-rust regen-rust verify-rust
+.PHONY: regen regen-1.26.50 regen-1.26.51 regen-1.26.60 regen-1.26.70 verify-1.26.60 verify-1.26.70 ingest-1.26.60 hotfix vanilla-data differential verify verify-1.26.50 verify-1.26.51 rust-contract emit-rust regen-rust verify-rust
 
 differential:
 	$(GO) -C differential test ./...
@@ -191,6 +195,38 @@ regen-1.26.60:
 	$(GO) test ./generated/1.26.60/go/... -count=1
 	cargo test --manifest-path "$(TARGET_12660)/rust/Cargo.toml"
 
+regen-1.26.70:
+	@test -n "$(MOJANG_DIR)" || (echo "MOJANG_DIR is required" >&2; exit 2)
+	@test -n "$(ENDSTONE_DIR)" || (echo "ENDSTONE_DIR is required" >&2; exit 2)
+	$(PROTOCOLGEN) ingest \
+		-lock "$(TARGET_12670)/source-lock.json" -kind mojang -id mojang \
+		-root "$(MOJANG_DIR)" -corrections "$(TARGET_12670)/corrections/mojang" \
+		-out "$(CLAIMS_12670_MOJANG)"
+	$(PROTOCOLGEN) ingest \
+		-lock "$(TARGET_12670)/source-lock.json" -kind endstone -id endstone \
+		-root "$(ENDSTONE_DIR)" -corrections "$(TARGET_12670)/corrections/endstone" \
+		-out "$(CLAIMS_12670_ENDSTONE)"
+	$(PROTOCOLGEN) reconcile-claims \
+		-lock "$(TARGET_12670)/source-lock.json" \
+		-claims "$(CLAIMS_12670_MOJANG)" \
+		-claims "$(CLAIMS_12670_ENDSTONE)" \
+		-adjudications "$(TARGET_12670)/adjudications.json" \
+		-directions "$(TARGET_12670)/directions.json" \
+		-nbt-encodings "$(TARGET_12670)/nbt-encodings.json" \
+		-out "$(TARGET_12670)/manifest.json"
+	$(PROTOCOLGEN) validate -manifest "$(TARGET_12670)/manifest.json"
+	$(PROTOCOLGEN) emit-go \
+		-manifest "$(TARGET_12670)/manifest.json" \
+		-naming "$(TARGET_12670)/naming.json" \
+		-domains "$(TARGET_12670)/domains.json" \
+		-docs "$(TARGET_12670)/docs.json" \
+		-out "$(TARGET_12670)/go" \
+		-protocol-import protocolgen/generated/1.26.70/go/protocol
+	$(call emit-rust-snapshot,$(TARGET_12670),rust)
+	$(call emit-rust-contract,$(TARGET_12670))
+	$(GO) test ./generated/1.26.70/go/... -count=1
+	cargo test --manifest-path "$(TARGET_12670)/rust/Cargo.toml"
+
 hotfix:
 	$(PROTOCOLGEN) hotfix \
 		-base "$(MANIFEST)" \
@@ -230,6 +266,10 @@ verify-1.26.51: regen-1.26.51
 verify-1.26.60: regen-1.26.60
 	git diff --exit-code HEAD -- "$(TARGET_12660)"
 	@test -z "$$(git ls-files --others --exclude-standard -- "$(TARGET_12660)")" || (echo "1.26.60 regeneration added untracked files" >&2; exit 1)
+
+verify-1.26.70: regen-1.26.70
+	git diff --exit-code HEAD -- "$(TARGET_12670)"
+	@test -z "$$(git ls-files --others --exclude-standard -- "$(TARGET_12670)")" || (echo "1.26.70 regeneration added untracked files" >&2; exit 1)
 
 # Emit manifest $(1) to $(2), passing optional profile/overlay flags $(3), then
 # normalize every Rust source and integration test to its checked-in representation.

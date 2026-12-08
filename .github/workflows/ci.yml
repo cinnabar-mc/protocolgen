@@ -202,6 +202,15 @@ jobs:
           path: ${{ runner.temp }}/gophertunnel-report.json
           if-no-files-found: warn
 
+      - name: Regenerate and verify 1.26.70
+        run: |
+          git -C "$RUNNER_TEMP/protocolgen-mojang" worktree add --detach "$RUNNER_TEMP/protocolgen-mojang-2259" "$(jq -r '.sources[] | select(.id == "mojang") | .revision' generated/1.26.70/source-lock.json)"
+          git -C "$RUNNER_TEMP/protocolgen-endstone" worktree add --detach "$RUNNER_TEMP/protocolgen-endstone-2259" "$(jq -r '.sources[] | select(.id == "endstone") | .revision' generated/1.26.70/source-lock.json)"
+          make verify-1.26.70 \
+            GO_CACHE="$RUNNER_TEMP/protocolgen-go-cache" \
+            MOJANG_DIR="$RUNNER_TEMP/protocolgen-mojang-2259/json" \
+            ENDSTONE_DIR="$RUNNER_TEMP/protocolgen-endstone-2259"
+
       - name: Verify 1.26.60 preview source corrections
         run: |
           git -C "$RUNNER_TEMP/protocolgen-mojang" worktree add --detach "$RUNNER_TEMP/protocolgen-mojang-2211" "$(jq -r '.sources[] | select(.id == "mojang") | .revision' candidates/1.26.60-preview.25/source-lock.json)"
