@@ -9,5 +9,5 @@ var EndPortal = Block{
 }
 
 var endPortalStates = [...]State{
-	{Hash: 3750952799, Block: 1294, Properties: 3513},
+	{Hash: 3750952799, Block: 1294, Properties: 4738},
 }

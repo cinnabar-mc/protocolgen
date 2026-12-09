@@ -9,5 +9,5 @@ var Noteblock = Block{
 }
 
 var noteblockStates = [...]State{
-	{Hash: 166024317, Block: 148, Properties: 629},
+	{Hash: 166024317, Block: 148, Properties: 702},
 }

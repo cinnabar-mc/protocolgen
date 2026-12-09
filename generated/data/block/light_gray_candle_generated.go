@@ -9,12 +9,12 @@ var LightGrayCandle = Block{
 }
 
 var lightGrayCandleStates = [...]State{
-	{Hash: 2060361839, Block: 949, Properties: 2816},
-	{Hash: 758606716, Block: 949, Properties: 2817},
-	{Hash: 1518656177, Block: 949, Properties: 2818},
-	{Hash: 2636335718, Block: 949, Properties: 2819},
-	{Hash: 1005055268, Block: 949, Properties: 2820},
-	{Hash: 1813913287, Block: 949, Properties: 2821},
-	{Hash: 463349606, Block: 949, Properties: 2822},
-	{Hash: 3691642289, Block: 949, Properties: 2823},
+	{Hash: 2060361839, Block: 949, Properties: 3848},
+	{Hash: 758606716, Block: 949, Properties: 3849},
+	{Hash: 1518656177, Block: 949, Properties: 3850},
+	{Hash: 2636335718, Block: 949, Properties: 3851},
+	{Hash: 1005055268, Block: 949, Properties: 3852},
+	{Hash: 1813913287, Block: 949, Properties: 3853},
+	{Hash: 463349606, Block: 949, Properties: 3854},
+	{Hash: 3691642289, Block: 949, Properties: 3855},
 }

@@ -9,7 +9,7 @@ var MangroveLog = Block{
 }
 
 var mangroveLogStates = [...]State{
-	{Hash: 2310636398, Block: 150, Properties: 631},
-	{Hash: 3365942969, Block: 150, Properties: 632},
-	{Hash: 1255329827, Block: 150, Properties: 632},
+	{Hash: 2310636398, Block: 150, Properties: 704},
+	{Hash: 3365942969, Block: 150, Properties: 705},
+	{Hash: 1255329827, Block: 150, Properties: 705},
 }

@@ -9,5 +9,5 @@ var CrimsonFungus = Block{
 }
 
 var crimsonFungusStates = [...]State{
-	{Hash: 3511509775, Block: 1416, Properties: 3580},
+	{Hash: 3511509775, Block: 1416, Properties: 4808},
 }

@@ -9,5 +9,5 @@ var LimeConcretePowder = Block{
 }
 
 var limeConcretePowderStates = [...]State{
-	{Hash: 3491229656, Block: 1447, Properties: 3640},
+	{Hash: 3491229656, Block: 1447, Properties: 4868},
 }

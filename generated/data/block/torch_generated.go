@@ -9,10 +9,10 @@ var Torch = Block{
 }
 
 var torchStates = [...]State{
-	{Hash: 3106938104, Block: 259, Properties: 1027},
-	{Hash: 3604393666, Block: 259, Properties: 1028},
-	{Hash: 1452174040, Block: 259, Properties: 1029},
-	{Hash: 501794947, Block: 259, Properties: 1030},
-	{Hash: 908039153, Block: 259, Properties: 1031},
-	{Hash: 4090812401, Block: 259, Properties: 1027},
+	{Hash: 3106938104, Block: 259, Properties: 1134},
+	{Hash: 3604393666, Block: 259, Properties: 1135},
+	{Hash: 1452174040, Block: 259, Properties: 1136},
+	{Hash: 501794947, Block: 259, Properties: 1137},
+	{Hash: 908039153, Block: 259, Properties: 1138},
+	{Hash: 4090812401, Block: 259, Properties: 1134},
 }

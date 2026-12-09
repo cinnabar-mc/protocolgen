@@ -9,7 +9,7 @@ var Deepslate = Block{
 }
 
 var deepslateStates = [...]State{
-	{Hash: 994207970, Block: 100, Properties: 483},
-	{Hash: 2049514541, Block: 100, Properties: 483},
-	{Hash: 4233868695, Block: 100, Properties: 483},
+	{Hash: 994207970, Block: 100, Properties: 552},
+	{Hash: 2049514541, Block: 100, Properties: 552},
+	{Hash: 4233868695, Block: 100, Properties: 552},
 }

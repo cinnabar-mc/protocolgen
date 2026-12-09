@@ -9,8 +9,8 @@ var DeprecatedAnvil = Block{
 }
 
 var deprecatedAnvilStates = [...]State{
-	{Hash: 2526434488, Block: 725, Properties: 1995},
-	{Hash: 1525764421, Block: 725, Properties: 1996},
-	{Hash: 609415606, Block: 725, Properties: 1995},
-	{Hash: 3502816351, Block: 725, Properties: 1996},
+	{Hash: 2526434488, Block: 725, Properties: 2726},
+	{Hash: 1525764421, Block: 725, Properties: 2727},
+	{Hash: 609415606, Block: 725, Properties: 2726},
+	{Hash: 3502816351, Block: 725, Properties: 2727},
 }

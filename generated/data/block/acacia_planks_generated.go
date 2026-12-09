@@ -9,5 +9,5 @@ var AcaciaPlanks = Block{
 }
 
 var acaciaPlanksStates = [...]State{
-	{Hash: 3297533652, Block: 573, Properties: 1821},
+	{Hash: 3297533652, Block: 573, Properties: 2543},
 }

@@ -9,5 +9,5 @@ var RedMushroom = Block{
 }
 
 var redMushroomStates = [...]State{
-	{Hash: 2302531115, Block: 609, Properties: 1917},
+	{Hash: 2302531115, Block: 609, Properties: 2640},
 }

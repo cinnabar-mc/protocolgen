@@ -9,5 +9,5 @@ var DeadTubeCoral = Block{
 }
 
 var deadTubeCoralStates = [...]State{
-	{Hash: 684972525, Block: 521, Properties: 924},
+	{Hash: 684972525, Block: 521, Properties: 2317},
 }

@@ -9,5 +9,5 @@ var RawIronBlock = Block{
 }
 
 var rawIronBlockStates = [...]State{
-	{Hash: 1077242782, Block: 1492, Properties: 3764},
+	{Hash: 1077242782, Block: 1492, Properties: 5024},
 }

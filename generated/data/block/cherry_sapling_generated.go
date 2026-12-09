@@ -9,6 +9,6 @@ var CherrySapling = Block{
 }
 
 var cherrySaplingStates = [...]State{
-	{Hash: 1571067594, Block: 1182, Properties: 3342},
-	{Hash: 2626374165, Block: 1182, Properties: 3342},
+	{Hash: 1571067594, Block: 1182, Properties: 4462},
+	{Hash: 2626374165, Block: 1182, Properties: 4462},
 }

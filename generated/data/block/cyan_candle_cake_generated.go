@@ -9,6 +9,6 @@ var CyanCandleCake = Block{
 }
 
 var cyanCandleCakeStates = [...]State{
-	{Hash: 3384235758, Block: 255, Properties: 202},
-	{Hash: 144575033, Block: 255, Properties: 203},
+	{Hash: 3384235758, Block: 255, Properties: 234},
+	{Hash: 144575033, Block: 255, Properties: 235},
 }

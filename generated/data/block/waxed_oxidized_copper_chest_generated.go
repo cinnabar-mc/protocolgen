@@ -9,8 +9,8 @@ var WaxedOxidizedCopperChest = Block{
 }
 
 var waxedOxidizedCopperChestStates = [...]State{
-	{Hash: 951216869, Block: 467, Properties: 1580},
-	{Hash: 3620856750, Block: 467, Properties: 1580},
-	{Hash: 1084588487, Block: 467, Properties: 1580},
-	{Hash: 3803286668, Block: 467, Properties: 1580},
+	{Hash: 951216869, Block: 467, Properties: 2197},
+	{Hash: 3620856750, Block: 467, Properties: 2197},
+	{Hash: 1084588487, Block: 467, Properties: 2197},
+	{Hash: 3803286668, Block: 467, Properties: 2197},
 }

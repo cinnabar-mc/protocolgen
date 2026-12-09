@@ -9,10 +9,10 @@ var SoulTorch = Block{
 }
 
 var soulTorchStates = [...]State{
-	{Hash: 189951137, Block: 631, Properties: 1969},
-	{Hash: 995435893, Block: 631, Properties: 1970},
-	{Hash: 3084847535, Block: 631, Properties: 1971},
-	{Hash: 1060997350, Block: 631, Properties: 1972},
-	{Hash: 2531328968, Block: 631, Properties: 1973},
-	{Hash: 2855573232, Block: 631, Properties: 1969},
+	{Hash: 189951137, Block: 631, Properties: 2696},
+	{Hash: 995435893, Block: 631, Properties: 2697},
+	{Hash: 3084847535, Block: 631, Properties: 2698},
+	{Hash: 1060997350, Block: 631, Properties: 2699},
+	{Hash: 2531328968, Block: 631, Properties: 2700},
+	{Hash: 2855573232, Block: 631, Properties: 2696},
 }

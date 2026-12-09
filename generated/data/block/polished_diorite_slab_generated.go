@@ -9,6 +9,6 @@ var PolishedDioriteSlab = Block{
 }
 
 var polishedDioriteSlabStates = [...]State{
-	{Hash: 2350724179, Block: 616, Properties: 393},
-	{Hash: 2086683724, Block: 616, Properties: 394},
+	{Hash: 2350724179, Block: 616, Properties: 428},
+	{Hash: 2086683724, Block: 616, Properties: 429},
 }

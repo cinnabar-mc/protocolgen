@@ -9,7 +9,7 @@ var SnifferEgg = Block{
 }
 
 var snifferEggStates = [...]State{
-	{Hash: 3657377519, Block: 1109, Properties: 3168},
-	{Hash: 2877523121, Block: 1109, Properties: 3168},
-	{Hash: 4084087620, Block: 1109, Properties: 3168},
+	{Hash: 3657377519, Block: 1109, Properties: 4251},
+	{Hash: 2877523121, Block: 1109, Properties: 4251},
+	{Hash: 4084087620, Block: 1109, Properties: 4251},
 }

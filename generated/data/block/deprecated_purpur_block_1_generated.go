@@ -9,7 +9,7 @@ var DeprecatedPurpurBlock1 = Block{
 }
 
 var deprecatedPurpurBlock1States = [...]State{
-	{Hash: 2460413207, Block: 1145, Properties: 2449},
-	{Hash: 1405106636, Block: 1145, Properties: 2449},
-	{Hash: 3515719778, Block: 1145, Properties: 2449},
+	{Hash: 2460413207, Block: 1145, Properties: 3317},
+	{Hash: 1405106636, Block: 1145, Properties: 3317},
+	{Hash: 3515719778, Block: 1145, Properties: 3317},
 }

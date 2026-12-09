@@ -5,10 +5,10 @@ package block
 // CalciteSlab is the generated definition for minecraft:calcite_slab.
 var CalciteSlab = Block{
 	Name:           "minecraft:calcite_slab",
-	TranslationKey: "",
+	TranslationKey: "tile.calcite_slab.name",
 }
 
 var calciteSlabStates = [...]State{
-	{Hash: 2324749394, Block: 457, Properties: 633},
-	{Hash: 3767185843, Block: 457, Properties: 633},
+	{Hash: 2324749394, Block: 457, Properties: 706},
+	{Hash: 3767185843, Block: 457, Properties: 707},
 }

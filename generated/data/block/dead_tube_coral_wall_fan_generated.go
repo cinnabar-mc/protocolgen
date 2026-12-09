@@ -9,8 +9,8 @@ var DeadTubeCoralWallFan = Block{
 }
 
 var deadTubeCoralWallFanStates = [...]State{
-	{Hash: 4156411826, Block: 1265, Properties: 594},
-	{Hash: 4094937003, Block: 1265, Properties: 595},
-	{Hash: 4279361472, Block: 1265, Properties: 596},
-	{Hash: 4217886649, Block: 1265, Properties: 597},
+	{Hash: 4156411826, Block: 1265, Properties: 665},
+	{Hash: 4094937003, Block: 1265, Properties: 666},
+	{Hash: 4279361472, Block: 1265, Properties: 667},
+	{Hash: 4217886649, Block: 1265, Properties: 668},
 }

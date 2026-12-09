@@ -9,6 +9,6 @@ var ExposedCutCopperSlab = Block{
 }
 
 var exposedCutCopperSlabStates = [...]State{
-	{Hash: 794380717, Block: 1037, Properties: 479},
-	{Hash: 3413410410, Block: 1037, Properties: 480},
+	{Hash: 794380717, Block: 1037, Properties: 548},
+	{Hash: 3413410410, Block: 1037, Properties: 549},
 }

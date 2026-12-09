@@ -9,5 +9,5 @@ var Stonecutter = Block{
 }
 
 var stonecutterStates = [...]State{
-	{Hash: 1910784310, Block: 274, Properties: 922},
+	{Hash: 1910784310, Block: 274, Properties: 996},
 }

@@ -9,12 +9,12 @@ var PurpleCandle = Block{
 }
 
 var purpleCandleStates = [...]State{
-	{Hash: 2173512871, Block: 1128, Properties: 3244},
-	{Hash: 2267809428, Block: 1128, Properties: 3245},
-	{Hash: 4071772553, Block: 1128, Properties: 3246},
-	{Hash: 2633486366, Block: 1128, Properties: 3247},
-	{Hash: 1118206300, Block: 1128, Properties: 3248},
-	{Hash: 3323115999, Block: 1128, Properties: 3249},
-	{Hash: 3016465982, Block: 1128, Properties: 3250},
-	{Hash: 3688792937, Block: 1128, Properties: 3251},
+	{Hash: 2173512871, Block: 1128, Properties: 4359},
+	{Hash: 2267809428, Block: 1128, Properties: 4360},
+	{Hash: 4071772553, Block: 1128, Properties: 4361},
+	{Hash: 2633486366, Block: 1128, Properties: 4362},
+	{Hash: 1118206300, Block: 1128, Properties: 4363},
+	{Hash: 3323115999, Block: 1128, Properties: 4364},
+	{Hash: 3016465982, Block: 1128, Properties: 4365},
+	{Hash: 3688792937, Block: 1128, Properties: 4366},
 }

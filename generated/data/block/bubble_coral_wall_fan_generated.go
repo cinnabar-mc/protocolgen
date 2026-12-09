@@ -9,8 +9,8 @@ var BubbleCoralWallFan = Block{
 }
 
 var bubbleCoralWallFanStates = [...]State{
-	{Hash: 213479178, Block: 1080, Properties: 594},
-	{Hash: 152004355, Block: 1080, Properties: 595},
-	{Hash: 336428824, Block: 1080, Properties: 596},
-	{Hash: 274954001, Block: 1080, Properties: 597},
+	{Hash: 213479178, Block: 1080, Properties: 2190},
+	{Hash: 152004355, Block: 1080, Properties: 2191},
+	{Hash: 336428824, Block: 1080, Properties: 2192},
+	{Hash: 274954001, Block: 1080, Properties: 2193},
 }

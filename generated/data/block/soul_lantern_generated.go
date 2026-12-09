@@ -9,6 +9,6 @@ var SoulLantern = Block{
 }
 
 var soulLanternStates = [...]State{
-	{Hash: 3342854247, Block: 810, Properties: 2475},
-	{Hash: 2287547676, Block: 810, Properties: 2476},
+	{Hash: 3342854247, Block: 810, Properties: 3375},
+	{Hash: 2287547676, Block: 810, Properties: 3376},
 }

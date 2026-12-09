@@ -9,8 +9,8 @@ var FrostedIce = Block{
 }
 
 var frostedIceStates = [...]State{
-	{Hash: 909589632, Block: 650, Properties: 1994},
-	{Hash: 848114809, Block: 650, Properties: 1994},
-	{Hash: 786639986, Block: 650, Properties: 1994},
-	{Hash: 725165163, Block: 650, Properties: 1994},
+	{Hash: 909589632, Block: 650, Properties: 2642},
+	{Hash: 848114809, Block: 650, Properties: 2642},
+	{Hash: 786639986, Block: 650, Properties: 2642},
+	{Hash: 725165163, Block: 650, Properties: 2642},
 }

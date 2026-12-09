@@ -9,5 +9,5 @@ var CartographyTable = Block{
 }
 
 var cartographyTableStates = [...]State{
-	{Hash: 863215907, Block: 1503, Properties: 1485},
+	{Hash: 863215907, Block: 1503, Properties: 1995},
 }

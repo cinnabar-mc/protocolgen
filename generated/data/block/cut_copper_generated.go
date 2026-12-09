@@ -9,5 +9,5 @@ var CutCopper = Block{
 }
 
 var cutCopperStates = [...]State{
-	{Hash: 1478169831, Block: 645, Properties: 848},
+	{Hash: 1478169831, Block: 645, Properties: 922},
 }

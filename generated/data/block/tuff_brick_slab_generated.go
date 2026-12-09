@@ -9,6 +9,6 @@ var TuffBrickSlab = Block{
 }
 
 var tuffBrickSlabStates = [...]State{
-	{Hash: 390504169, Block: 401, Properties: 204},
-	{Hash: 3789318030, Block: 401, Properties: 205},
+	{Hash: 390504169, Block: 401, Properties: 236},
+	{Hash: 3789318030, Block: 401, Properties: 237},
 }

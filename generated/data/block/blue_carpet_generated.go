@@ -9,5 +9,5 @@ var BlueCarpet = Block{
 }
 
 var blueCarpetStates = [...]State{
-	{Hash: 1037929218, Block: 61, Properties: 310},
+	{Hash: 1037929218, Block: 61, Properties: 343},
 }

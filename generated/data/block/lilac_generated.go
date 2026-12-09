@@ -9,6 +9,6 @@ var Lilac = Block{
 }
 
 var lilacStates = [...]State{
-	{Hash: 346976229, Block: 1212, Properties: 1498},
-	{Hash: 3586636954, Block: 1212, Properties: 1499},
+	{Hash: 346976229, Block: 1212, Properties: 2104},
+	{Hash: 3586636954, Block: 1212, Properties: 2105},
 }

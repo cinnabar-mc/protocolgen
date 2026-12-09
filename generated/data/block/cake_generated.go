@@ -9,11 +9,11 @@ var Cake = Block{
 }
 
 var cakeStates = [...]State{
-	{Hash: 1996091415, Block: 1152, Properties: 202},
-	{Hash: 2057566238, Block: 1152, Properties: 3319},
-	{Hash: 2119041061, Block: 1152, Properties: 3320},
-	{Hash: 2180515884, Block: 1152, Properties: 3321},
-	{Hash: 2241990707, Block: 1152, Properties: 3322},
-	{Hash: 2303465530, Block: 1152, Properties: 3323},
-	{Hash: 2364940353, Block: 1152, Properties: 3324},
+	{Hash: 1996091415, Block: 1152, Properties: 234},
+	{Hash: 2057566238, Block: 1152, Properties: 4434},
+	{Hash: 2119041061, Block: 1152, Properties: 4435},
+	{Hash: 2180515884, Block: 1152, Properties: 4436},
+	{Hash: 2241990707, Block: 1152, Properties: 4437},
+	{Hash: 2303465530, Block: 1152, Properties: 4438},
+	{Hash: 2364940353, Block: 1152, Properties: 4439},
 }

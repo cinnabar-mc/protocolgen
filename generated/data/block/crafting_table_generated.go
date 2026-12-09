@@ -9,5 +9,5 @@ var CraftingTable = Block{
 }
 
 var craftingTableStates = [...]State{
-	{Hash: 1752181952, Block: 842, Properties: 1485},
+	{Hash: 1752181952, Block: 842, Properties: 1995},
 }

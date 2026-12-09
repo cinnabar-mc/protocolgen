@@ -9,5 +9,5 @@ var WaxedWeatheredChiseledCopper = Block{
 }
 
 var waxedWeatheredChiseledCopperStates = [...]State{
-	{Hash: 3806199867, Block: 387, Properties: 602},
+	{Hash: 3806199867, Block: 387, Properties: 673},
 }

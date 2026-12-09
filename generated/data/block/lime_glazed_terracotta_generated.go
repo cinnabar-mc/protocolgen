@@ -9,10 +9,10 @@ var LimeGlazedTerracotta = Block{
 }
 
 var limeGlazedTerracottaStates = [...]State{
-	{Hash: 379907727, Block: 87, Properties: 435},
-	{Hash: 441382550, Block: 87, Properties: 435},
-	{Hash: 502857373, Block: 87, Properties: 435},
-	{Hash: 564332196, Block: 87, Properties: 435},
-	{Hash: 625807019, Block: 87, Properties: 435},
-	{Hash: 687281842, Block: 87, Properties: 435},
+	{Hash: 379907727, Block: 87, Properties: 471},
+	{Hash: 441382550, Block: 87, Properties: 471},
+	{Hash: 502857373, Block: 87, Properties: 471},
+	{Hash: 564332196, Block: 87, Properties: 471},
+	{Hash: 625807019, Block: 87, Properties: 471},
+	{Hash: 687281842, Block: 87, Properties: 471},
 }

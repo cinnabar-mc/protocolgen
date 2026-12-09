@@ -9,5 +9,5 @@ var PolishedDeepslate = Block{
 }
 
 var polishedDeepslateStates = [...]State{
-	{Hash: 3242384931, Block: 1418, Properties: 681},
+	{Hash: 3242384931, Block: 1418, Properties: 755},
 }

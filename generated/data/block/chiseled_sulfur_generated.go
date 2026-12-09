@@ -9,5 +9,5 @@ var ChiseledSulfur = Block{
 }
 
 var chiseledSulfurStates = [...]State{
-	{Hash: 2040895447, Block: 687, Properties: 257},
+	{Hash: 2040895447, Block: 687, Properties: 290},
 }

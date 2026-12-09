@@ -9,8 +9,8 @@ var Pumpkin = Block{
 }
 
 var pumpkinStates = [...]State{
-	{Hash: 2970556485, Block: 597, Properties: 1912},
-	{Hash: 2983574414, Block: 597, Properties: 1912},
-	{Hash: 721887527, Block: 597, Properties: 1912},
-	{Hash: 2423673708, Block: 597, Properties: 1912},
+	{Hash: 2970556485, Block: 597, Properties: 2633},
+	{Hash: 2983574414, Block: 597, Properties: 2633},
+	{Hash: 721887527, Block: 597, Properties: 2633},
+	{Hash: 2423673708, Block: 597, Properties: 2633},
 }

@@ -9,5 +9,5 @@ var DriedKelpBlock = Block{
 }
 
 var driedKelpBlockStates = [...]State{
-	{Hash: 4012509200, Block: 1441, Properties: 3622},
+	{Hash: 4012509200, Block: 1441, Properties: 4850},
 }

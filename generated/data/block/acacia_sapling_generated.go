@@ -9,6 +9,6 @@ var AcaciaSapling = Block{
 }
 
 var acaciaSaplingStates = [...]State{
-	{Hash: 720729405, Block: 977, Properties: 737},
-	{Hash: 3960390130, Block: 977, Properties: 737},
+	{Hash: 720729405, Block: 977, Properties: 811},
+	{Hash: 3960390130, Block: 977, Properties: 811},
 }

@@ -9,5 +9,5 @@ var TubeCoralBlock = Block{
 }
 
 var tubeCoralBlockStates = [...]State{
-	{Hash: 2896049167, Block: 1263, Properties: 3490},
+	{Hash: 2896049167, Block: 1263, Properties: 4683},
 }

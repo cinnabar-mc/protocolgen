@@ -9,8 +9,8 @@ var JungleLeaves = Block{
 }
 
 var jungleLeavesStates = [...]State{
-	{Hash: 4104512640, Block: 728, Properties: 987},
-	{Hash: 864851915, Block: 728, Properties: 987},
-	{Hash: 1367212627, Block: 728, Properties: 987},
-	{Hash: 311906056, Block: 728, Properties: 987},
+	{Hash: 4104512640, Block: 728, Properties: 1094},
+	{Hash: 864851915, Block: 728, Properties: 1094},
+	{Hash: 1367212627, Block: 728, Properties: 1094},
+	{Hash: 311906056, Block: 728, Properties: 1094},
 }

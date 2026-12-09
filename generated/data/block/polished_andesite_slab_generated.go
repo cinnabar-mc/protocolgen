@@ -9,6 +9,6 @@ var PolishedAndesiteSlab = Block{
 }
 
 var polishedAndesiteSlabStates = [...]State{
-	{Hash: 1169142593, Block: 1240, Properties: 685},
-	{Hash: 3850410614, Block: 1240, Properties: 686},
+	{Hash: 1169142593, Block: 1240, Properties: 759},
+	{Hash: 3850410614, Block: 1240, Properties: 760},
 }

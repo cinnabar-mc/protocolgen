@@ -9,5 +9,5 @@ var PaleOakPlanks = Block{
 }
 
 var paleOakPlanksStates = [...]State{
-	{Hash: 3941092442, Block: 385, Properties: 1418},
+	{Hash: 3941092442, Block: 385, Properties: 1864},
 }

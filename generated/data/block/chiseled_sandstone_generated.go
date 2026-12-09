@@ -9,5 +9,5 @@ var ChiseledSandstone = Block{
 }
 
 var chiseledSandstoneStates = [...]State{
-	{Hash: 506739042, Block: 894, Properties: 1405},
+	{Hash: 506739042, Block: 894, Properties: 1819},
 }

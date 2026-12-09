@@ -9,5 +9,5 @@ var UndyedShulkerBox = Block{
 }
 
 var undyedShulkerBoxStates = [...]State{
-	{Hash: 2647010207, Block: 379, Properties: 1413},
+	{Hash: 2647010207, Block: 379, Properties: 1859},
 }

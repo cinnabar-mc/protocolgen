@@ -9,5 +9,5 @@ var WeatheredCopperGrate = Block{
 }
 
 var weatheredCopperGrateStates = [...]State{
-	{Hash: 1315604322, Block: 397, Properties: 1486},
+	{Hash: 1315604322, Block: 397, Properties: 2028},
 }

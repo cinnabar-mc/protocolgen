@@ -9,5 +9,5 @@ var WitherRose = Block{
 }
 
 var witherRoseStates = [...]State{
-	{Hash: 1070281985, Block: 934, Properties: 220},
+	{Hash: 1070281985, Block: 934, Properties: 253},
 }

@@ -5,9 +5,9 @@ package block
 // PackedIceBricks is the generated definition for minecraft:packed_ice_bricks.
 var PackedIceBricks = Block{
 	Name:           "minecraft:packed_ice_bricks",
-	TranslationKey: "",
+	TranslationKey: "tile.packed_ice_bricks.name",
 }
 
 var packedIceBricksStates = [...]State{
-	{Hash: 36199663, Block: 1467, Properties: 684},
+	{Hash: 36199663, Block: 1467, Properties: 758},
 }

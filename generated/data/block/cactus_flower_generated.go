@@ -9,5 +9,5 @@ var CactusFlower = Block{
 }
 
 var cactusFlowerStates = [...]State{
-	{Hash: 1885884239, Block: 89, Properties: 442},
+	{Hash: 1885884239, Block: 89, Properties: 478},
 }

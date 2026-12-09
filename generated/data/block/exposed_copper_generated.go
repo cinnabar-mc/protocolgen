@@ -9,5 +9,5 @@ var ExposedCopper = Block{
 }
 
 var exposedCopperStates = [...]State{
-	{Hash: 600140015, Block: 192, Properties: 497},
+	{Hash: 600140015, Block: 192, Properties: 566},
 }

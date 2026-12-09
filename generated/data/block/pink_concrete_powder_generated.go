@@ -9,5 +9,5 @@ var PinkConcretePowder = Block{
 }
 
 var pinkConcretePowderStates = [...]State{
-	{Hash: 3206702011, Block: 518, Properties: 1659},
+	{Hash: 3206702011, Block: 518, Properties: 2312},
 }

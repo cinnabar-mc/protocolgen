@@ -9,6 +9,6 @@ var BlackstoneDoubleSlab = Block{
 }
 
 var blackstoneDoubleSlabStates = [...]State{
-	{Hash: 2119315155, Block: 30, Properties: 141},
-	{Hash: 3175621580, Block: 30, Properties: 141},
+	{Hash: 2119315155, Block: 30, Properties: 142},
+	{Hash: 3175621580, Block: 30, Properties: 142},
 }

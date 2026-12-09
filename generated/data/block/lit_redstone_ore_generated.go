@@ -9,5 +9,5 @@ var LitRedstoneOre = Block{
 }
 
 var litRedstoneOreStates = [...]State{
-	{Hash: 3046639986, Block: 635, Properties: 1975},
+	{Hash: 3046639986, Block: 635, Properties: 2702},
 }

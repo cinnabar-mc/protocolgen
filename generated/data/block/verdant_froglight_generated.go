@@ -9,7 +9,7 @@ var VerdantFroglight = Block{
 }
 
 var verdantFroglightStates = [...]State{
-	{Hash: 2976351500, Block: 1007, Properties: 2925},
-	{Hash: 4031658071, Block: 1007, Properties: 2925},
-	{Hash: 1847303917, Block: 1007, Properties: 2925},
+	{Hash: 2976351500, Block: 1007, Properties: 3997},
+	{Hash: 4031658071, Block: 1007, Properties: 3997},
+	{Hash: 1847303917, Block: 1007, Properties: 3997},
 }

@@ -9,5 +9,5 @@ var CrackedDeepslateBricks = Block{
 }
 
 var crackedDeepslateBricksStates = [...]State{
-	{Hash: 339494639, Block: 732, Properties: 681},
+	{Hash: 339494639, Block: 732, Properties: 755},
 }

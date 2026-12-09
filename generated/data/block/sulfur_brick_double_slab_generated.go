@@ -9,6 +9,6 @@ var SulfurBrickDoubleSlab = Block{
 }
 
 var sulfurBrickDoubleSlabStates = [...]State{
-	{Hash: 2659707408, Block: 346, Properties: 257},
-	{Hash: 3731269485, Block: 346, Properties: 257},
+	{Hash: 2659707408, Block: 346, Properties: 290},
+	{Hash: 3731269485, Block: 346, Properties: 290},
 }

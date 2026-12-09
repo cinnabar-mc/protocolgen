@@ -9,5 +9,5 @@ var GrayShulkerBox = Block{
 }
 
 var grayShulkerBoxStates = [...]State{
-	{Hash: 382425271, Block: 729, Properties: 2191},
+	{Hash: 382425271, Block: 729, Properties: 2995},
 }

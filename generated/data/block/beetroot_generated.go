@@ -9,12 +9,12 @@ var Beetroot = Block{
 }
 
 var beetrootStates = [...]State{
-	{Hash: 999460327, Block: 717, Properties: 617},
-	{Hash: 1060935150, Block: 717, Properties: 618},
-	{Hash: 1122409973, Block: 717, Properties: 619},
-	{Hash: 1183884796, Block: 717, Properties: 620},
-	{Hash: 1245359619, Block: 717, Properties: 621},
-	{Hash: 1306834442, Block: 717, Properties: 622},
-	{Hash: 1368309265, Block: 717, Properties: 623},
-	{Hash: 1429784088, Block: 717, Properties: 624},
+	{Hash: 999460327, Block: 717, Properties: 688},
+	{Hash: 1060935150, Block: 717, Properties: 689},
+	{Hash: 1122409973, Block: 717, Properties: 690},
+	{Hash: 1183884796, Block: 717, Properties: 691},
+	{Hash: 1245359619, Block: 717, Properties: 692},
+	{Hash: 1306834442, Block: 717, Properties: 693},
+	{Hash: 1368309265, Block: 717, Properties: 694},
+	{Hash: 1429784088, Block: 717, Properties: 695},
 }

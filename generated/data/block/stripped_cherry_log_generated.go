@@ -9,7 +9,7 @@ var StrippedCherryLog = Block{
 }
 
 var strippedCherryLogStates = [...]State{
-	{Hash: 629722723, Block: 571, Properties: 1819},
-	{Hash: 3869383448, Block: 571, Properties: 1820},
-	{Hash: 1685029294, Block: 571, Properties: 1820},
+	{Hash: 629722723, Block: 571, Properties: 2542},
+	{Hash: 3869383448, Block: 571, Properties: 2542},
+	{Hash: 1685029294, Block: 571, Properties: 2542},
 }

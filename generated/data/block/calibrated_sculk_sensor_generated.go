@@ -9,16 +9,16 @@ var CalibratedSculkSensor = Block{
 }
 
 var calibratedSculkSensorStates = [...]State{
-	{Hash: 1098378432, Block: 834, Properties: 1774},
-	{Hash: 1036903609, Block: 834, Properties: 1775},
-	{Hash: 975428786, Block: 834, Properties: 1774},
-	{Hash: 3647576451, Block: 834, Properties: 1774},
-	{Hash: 3709051274, Block: 834, Properties: 1775},
-	{Hash: 3770526097, Block: 834, Properties: 1774},
-	{Hash: 538527806, Block: 834, Properties: 1774},
-	{Hash: 477052983, Block: 834, Properties: 1775},
-	{Hash: 661477452, Block: 834, Properties: 1774},
-	{Hash: 2239628029, Block: 834, Properties: 1774},
-	{Hash: 2301102852, Block: 834, Properties: 1775},
-	{Hash: 2116678383, Block: 834, Properties: 1774},
+	{Hash: 1098378432, Block: 834, Properties: 2497},
+	{Hash: 1036903609, Block: 834, Properties: 2498},
+	{Hash: 975428786, Block: 834, Properties: 2497},
+	{Hash: 3647576451, Block: 834, Properties: 2497},
+	{Hash: 3709051274, Block: 834, Properties: 2498},
+	{Hash: 3770526097, Block: 834, Properties: 2497},
+	{Hash: 538527806, Block: 834, Properties: 2497},
+	{Hash: 477052983, Block: 834, Properties: 2498},
+	{Hash: 661477452, Block: 834, Properties: 2497},
+	{Hash: 2239628029, Block: 834, Properties: 2497},
+	{Hash: 2301102852, Block: 834, Properties: 2498},
+	{Hash: 2116678383, Block: 834, Properties: 2497},
 }

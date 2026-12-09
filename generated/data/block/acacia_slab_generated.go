@@ -9,6 +9,6 @@ var AcaciaSlab = Block{
 }
 
 var acaciaSlabStates = [...]State{
-	{Hash: 1549458206, Block: 1284, Properties: 3504},
-	{Hash: 2924851063, Block: 1284, Properties: 3505},
+	{Hash: 1549458206, Block: 1284, Properties: 4729},
+	{Hash: 2924851063, Block: 1284, Properties: 4730},
 }

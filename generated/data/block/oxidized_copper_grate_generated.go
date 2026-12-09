@@ -9,5 +9,5 @@ var OxidizedCopperGrate = Block{
 }
 
 var oxidizedCopperGrateStates = [...]State{
-	{Hash: 1903310502, Block: 1044, Properties: 3010},
+	{Hash: 1903310502, Block: 1044, Properties: 4082},
 }

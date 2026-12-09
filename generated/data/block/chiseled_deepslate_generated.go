@@ -9,5 +9,5 @@ var ChiseledDeepslate = Block{
 }
 
 var chiseledDeepslateStates = [...]State{
-	{Hash: 1092855370, Block: 699, Properties: 681},
+	{Hash: 1092855370, Block: 699, Properties: 755},
 }

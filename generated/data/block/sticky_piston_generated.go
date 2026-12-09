@@ -9,10 +9,10 @@ var StickyPiston = Block{
 }
 
 var stickyPistonStates = [...]State{
-	{Hash: 2363112454, Block: 555, Properties: 1089},
-	{Hash: 2301637631, Block: 555, Properties: 1089},
-	{Hash: 2486062100, Block: 555, Properties: 1089},
-	{Hash: 2424587277, Block: 555, Properties: 1089},
-	{Hash: 2609011746, Block: 555, Properties: 1089},
-	{Hash: 2547536923, Block: 555, Properties: 1089},
+	{Hash: 2363112454, Block: 555, Properties: 1201},
+	{Hash: 2301637631, Block: 555, Properties: 1201},
+	{Hash: 2486062100, Block: 555, Properties: 1201},
+	{Hash: 2424587277, Block: 555, Properties: 1201},
+	{Hash: 2609011746, Block: 555, Properties: 1201},
+	{Hash: 2547536923, Block: 555, Properties: 1201},
 }

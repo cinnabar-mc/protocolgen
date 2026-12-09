@@ -9,16 +9,16 @@ var Hopper = Block{
 }
 
 var hopperStates = [...]State{
-	{Hash: 3036911681, Block: 1095, Properties: 3112},
-	{Hash: 3179813464, Block: 1095, Properties: 3112},
-	{Hash: 2016338511, Block: 1095, Properties: 3113},
-	{Hash: 226815470, Block: 1095, Properties: 3114},
-	{Hash: 2961012117, Block: 1095, Properties: 3115},
-	{Hash: 4222171788, Block: 1095, Properties: 3116},
-	{Hash: 1981605110, Block: 1095, Properties: 3112},
-	{Hash: 4235120035, Block: 1095, Properties: 3112},
-	{Hash: 961031940, Block: 1095, Properties: 3113},
-	{Hash: 1282122041, Block: 1095, Properties: 3114},
-	{Hash: 1905705546, Block: 1095, Properties: 3115},
-	{Hash: 982511063, Block: 1095, Properties: 3116},
+	{Hash: 3036911681, Block: 1095, Properties: 4192},
+	{Hash: 3179813464, Block: 1095, Properties: 4192},
+	{Hash: 2016338511, Block: 1095, Properties: 4193},
+	{Hash: 226815470, Block: 1095, Properties: 4194},
+	{Hash: 2961012117, Block: 1095, Properties: 4195},
+	{Hash: 4222171788, Block: 1095, Properties: 4196},
+	{Hash: 1981605110, Block: 1095, Properties: 4192},
+	{Hash: 4235120035, Block: 1095, Properties: 4192},
+	{Hash: 961031940, Block: 1095, Properties: 4193},
+	{Hash: 1282122041, Block: 1095, Properties: 4194},
+	{Hash: 1905705546, Block: 1095, Properties: 4195},
+	{Hash: 982511063, Block: 1095, Properties: 4196},
 }

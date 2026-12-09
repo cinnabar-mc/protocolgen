@@ -9,12 +9,12 @@ var LimeCandle = Block{
 }
 
 var limeCandleStates = [...]State{
-	{Hash: 3912107296, Block: 982, Properties: 2863},
-	{Hash: 1293713139, Block: 982, Properties: 2864},
-	{Hash: 3144957370, Block: 982, Properties: 2865},
-	{Hash: 2384070901, Block: 982, Properties: 2866},
-	{Hash: 672446571, Block: 982, Properties: 2867},
-	{Hash: 238406568, Block: 982, Properties: 2868},
-	{Hash: 4200263941, Block: 982, Properties: 2869},
-	{Hash: 1328764330, Block: 982, Properties: 2870},
+	{Hash: 3912107296, Block: 982, Properties: 3932},
+	{Hash: 1293713139, Block: 982, Properties: 3933},
+	{Hash: 3144957370, Block: 982, Properties: 3934},
+	{Hash: 2384070901, Block: 982, Properties: 3935},
+	{Hash: 672446571, Block: 982, Properties: 3936},
+	{Hash: 238406568, Block: 982, Properties: 3937},
+	{Hash: 4200263941, Block: 982, Properties: 3938},
+	{Hash: 1328764330, Block: 982, Properties: 3939},
 }

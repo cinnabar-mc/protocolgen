@@ -9,5 +9,5 @@ var SprucePlanks = Block{
 }
 
 var sprucePlanksStates = [...]State{
-	{Hash: 1613885864, Block: 1431, Properties: 1243},
+	{Hash: 1613885864, Block: 1431, Properties: 1492},
 }

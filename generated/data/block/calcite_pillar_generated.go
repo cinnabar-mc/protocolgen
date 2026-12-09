@@ -5,11 +5,11 @@ package block
 // CalcitePillar is the generated definition for minecraft:calcite_pillar.
 var CalcitePillar = Block{
 	Name:           "minecraft:calcite_pillar",
-	TranslationKey: "",
+	TranslationKey: "tile.calcite_pillar.name",
 }
 
 var calcitePillarStates = [...]State{
-	{Hash: 3621921766, Block: 1482, Properties: 2153},
-	{Hash: 382261041, Block: 1482, Properties: 2153},
-	{Hash: 2566615195, Block: 1482, Properties: 2153},
+	{Hash: 3621921766, Block: 1482, Properties: 427},
+	{Hash: 382261041, Block: 1482, Properties: 427},
+	{Hash: 2566615195, Block: 1482, Properties: 427},
 }

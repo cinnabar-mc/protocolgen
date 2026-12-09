@@ -9,5 +9,5 @@ var HornCoral = Block{
 }
 
 var hornCoralStates = [...]State{
-	{Hash: 2087327870, Block: 362, Properties: 924},
+	{Hash: 2087327870, Block: 362, Properties: 998},
 }

@@ -9,5 +9,5 @@ var Cobblestone = Block{
 }
 
 var cobblestoneStates = [...]State{
-	{Hash: 1741778478, Block: 360, Properties: 482},
+	{Hash: 1741778478, Block: 360, Properties: 551},
 }

@@ -9,6 +9,6 @@ var DoubleCutCopperSlab = Block{
 }
 
 var doubleCutCopperSlabStates = [...]State{
-	{Hash: 1447908841, Block: 370, Properties: 848},
-	{Hash: 273099918, Block: 370, Properties: 848},
+	{Hash: 1447908841, Block: 370, Properties: 922},
+	{Hash: 273099918, Block: 370, Properties: 922},
 }

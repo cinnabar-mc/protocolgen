@@ -9,5 +9,5 @@ var LimeTerracotta = Block{
 }
 
 var limeTerracottaStates = [...]State{
-	{Hash: 3361633435, Block: 1485, Properties: 3759},
+	{Hash: 3361633435, Block: 1485, Properties: 5019},
 }

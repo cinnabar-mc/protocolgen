@@ -9,10 +9,10 @@ var JungleWallSign = Block{
 }
 
 var jungleWallSignStates = [...]State{
-	{Hash: 270529816, Block: 560, Properties: 1769},
-	{Hash: 209054993, Block: 560, Properties: 1769},
-	{Hash: 147580170, Block: 560, Properties: 1770},
-	{Hash: 86105347, Block: 560, Properties: 1771},
-	{Hash: 24630524, Block: 560, Properties: 1772},
-	{Hash: 4258122997, Block: 560, Properties: 1773},
+	{Hash: 270529816, Block: 560, Properties: 2492},
+	{Hash: 209054993, Block: 560, Properties: 2492},
+	{Hash: 147580170, Block: 560, Properties: 2493},
+	{Hash: 86105347, Block: 560, Properties: 2494},
+	{Hash: 24630524, Block: 560, Properties: 2495},
+	{Hash: 4258122997, Block: 560, Properties: 2496},
 }

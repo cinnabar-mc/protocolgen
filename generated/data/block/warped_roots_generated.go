@@ -9,5 +9,5 @@ var WarpedRoots = Block{
 }
 
 var warpedRootsStates = [...]State{
-	{Hash: 1880023250, Block: 552, Properties: 1758},
+	{Hash: 1880023250, Block: 552, Properties: 2481},
 }

@@ -9,5 +9,5 @@ var Element32 = Block{
 }
 
 var element32States = [...]State{
-	{Hash: 2262300211, Block: 1319, Properties: 3382},
+	{Hash: 2262300211, Block: 1319, Properties: 4502},
 }

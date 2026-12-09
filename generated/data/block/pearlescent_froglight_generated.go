@@ -9,7 +9,7 @@ var PearlescentFroglight = Block{
 }
 
 var pearlescentFroglightStates = [...]State{
-	{Hash: 1080727706, Block: 994, Properties: 2915},
-	{Hash: 2136034277, Block: 994, Properties: 2915},
-	{Hash: 25421135, Block: 994, Properties: 2915},
+	{Hash: 1080727706, Block: 994, Properties: 3987},
+	{Hash: 2136034277, Block: 994, Properties: 3987},
+	{Hash: 25421135, Block: 994, Properties: 3987},
 }

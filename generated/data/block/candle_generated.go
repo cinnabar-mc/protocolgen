@@ -9,12 +9,12 @@ var Candle = Block{
 }
 
 var candleStates = [...]State{
-	{Hash: 221249915, Block: 1239, Properties: 3455},
-	{Hash: 3214462088, Block: 1239, Properties: 3456},
-	{Hash: 197956445, Block: 1239, Properties: 3457},
-	{Hash: 194546498, Block: 1239, Properties: 3458},
-	{Hash: 3460910640, Block: 1239, Properties: 3459},
-	{Hash: 4269768659, Block: 1239, Properties: 3460},
-	{Hash: 3437617170, Block: 1239, Properties: 3461},
-	{Hash: 1249853069, Block: 1239, Properties: 3462},
+	{Hash: 221249915, Block: 1239, Properties: 4643},
+	{Hash: 3214462088, Block: 1239, Properties: 4644},
+	{Hash: 197956445, Block: 1239, Properties: 4645},
+	{Hash: 194546498, Block: 1239, Properties: 4646},
+	{Hash: 3460910640, Block: 1239, Properties: 4647},
+	{Hash: 4269768659, Block: 1239, Properties: 4648},
+	{Hash: 3437617170, Block: 1239, Properties: 4649},
+	{Hash: 1249853069, Block: 1239, Properties: 4650},
 }

@@ -9,6 +9,6 @@ var LimeWoolSlab = Block{
 }
 
 var limeWoolSlabStates = [...]State{
-	{Hash: 3511571948, Block: 504, Properties: 964},
-	{Hash: 374984369, Block: 504, Properties: 965},
+	{Hash: 3511571948, Block: 504, Properties: 2258},
+	{Hash: 374984369, Block: 504, Properties: 2259},
 }

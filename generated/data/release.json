@@ -1,7 +1,7 @@
 {
   "minecraft_version": "1.26.70",
   "protocol_version": 2259,
-  "source_lock_sha256": "f51f577d60a20c246f8ce88138872cc1936f241562dcd8929b5c037960373601",
+  "source_lock_sha256": "40ed49821902dd2c8112c293f139e9f2aefa351f1d37daa8076d1a15fc418e16",
   "source_lock": {
     "schema_version": 2,
     "release": "1.26.70",
@@ -12,7 +12,7 @@
       },
       "cloudburst": {
         "repository": "CloudburstMC/Data",
-        "revision": "dd2130a5f71c598cd6ce59e15bf4af29fdfe5be0"
+        "revision": "9a8789872e1d6137a301b190b453cb3b358eff6d"
       },
       "mojang_samples": {
         "repository": "Mojang/bedrock-samples",
@@ -130,8 +130,8 @@
       "cloudburst": "cloudburst",
       "bds_version": "1.26.32.2",
       "cloudburst_files": {
-        "blocks.json": "559c723407303f4adc03dc76048a5a02000a26feed787623ba6112b94c986064",
-        "stripped_biome_definitions.json": "f233acdd43a296f6e51235de59b7f3debcd895cc73a3dc3ea190fac82a33950a",
+        "blocks.json": "5a01dda09216f11e84b6ea5596153f3477bf728bed456ea5e655a25fbe9683d4",
+        "stripped_biome_definitions.json": "c4d1e02979731b130909458ff14e5138fac2248605ca07d726610a8fd3eddf6d",
         "voxel_shapes.json": "dddaa4f673305b63e3d1ad03858260307b9853b999c931b291627453a4f8ddb1"
       },
       "bds_files": {

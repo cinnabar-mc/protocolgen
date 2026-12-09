@@ -9,14 +9,14 @@ var MangrovePropagule = Block{
 }
 
 var mangrovePropaguleStates = [...]State{
-	{Hash: 2529044738, Block: 1106, Properties: 3162},
-	{Hash: 2467569915, Block: 1106, Properties: 3162},
-	{Hash: 2651994384, Block: 1106, Properties: 3162},
-	{Hash: 2590519561, Block: 1106, Properties: 3162},
-	{Hash: 2283145446, Block: 1106, Properties: 3162},
-	{Hash: 2388552713, Block: 1106, Properties: 3163},
-	{Hash: 2450027536, Block: 1106, Properties: 3164},
-	{Hash: 2265603067, Block: 1106, Properties: 3165},
-	{Hash: 2327077890, Block: 1106, Properties: 3166},
-	{Hash: 2142653421, Block: 1106, Properties: 3162},
+	{Hash: 2529044738, Block: 1106, Properties: 4245},
+	{Hash: 2467569915, Block: 1106, Properties: 4245},
+	{Hash: 2651994384, Block: 1106, Properties: 4245},
+	{Hash: 2590519561, Block: 1106, Properties: 4245},
+	{Hash: 2283145446, Block: 1106, Properties: 4245},
+	{Hash: 2388552713, Block: 1106, Properties: 4246},
+	{Hash: 2450027536, Block: 1106, Properties: 4247},
+	{Hash: 2265603067, Block: 1106, Properties: 4248},
+	{Hash: 2327077890, Block: 1106, Properties: 4249},
+	{Hash: 2142653421, Block: 1106, Properties: 4245},
 }

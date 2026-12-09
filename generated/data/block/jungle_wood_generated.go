@@ -9,7 +9,7 @@ var JungleWood = Block{
 }
 
 var jungleWoodStates = [...]State{
-	{Hash: 764042440, Block: 248, Properties: 428},
-	{Hash: 1819349011, Block: 248, Properties: 428},
-	{Hash: 3929962153, Block: 248, Properties: 428},
+	{Hash: 764042440, Block: 248, Properties: 463},
+	{Hash: 1819349011, Block: 248, Properties: 463},
+	{Hash: 3929962153, Block: 248, Properties: 463},
 }

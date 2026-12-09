@@ -9,5 +9,5 @@ var DeepslateTiles = Block{
 }
 
 var deepslateTilesStates = [...]State{
-	{Hash: 385861263, Block: 599, Properties: 681},
+	{Hash: 385861263, Block: 599, Properties: 755},
 }

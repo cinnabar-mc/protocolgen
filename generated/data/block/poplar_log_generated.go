@@ -9,7 +9,7 @@ var PoplarLog = Block{
 }
 
 var poplarLogStates = [...]State{
-	{Hash: 391599337, Block: 1442, Properties: 2764},
-	{Hash: 3631260062, Block: 1442, Properties: 2764},
-	{Hash: 1520646920, Block: 1442, Properties: 2764},
+	{Hash: 391599337, Block: 1442, Properties: 3795},
+	{Hash: 3631260062, Block: 1442, Properties: 3795},
+	{Hash: 1520646920, Block: 1442, Properties: 3795},
 }

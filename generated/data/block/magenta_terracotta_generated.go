@@ -9,5 +9,5 @@ var MagentaTerracotta = Block{
 }
 
 var magentaTerracottaStates = [...]State{
-	{Hash: 2845922014, Block: 613, Properties: 1921},
+	{Hash: 2845922014, Block: 613, Properties: 2644},
 }

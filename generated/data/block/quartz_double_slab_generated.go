@@ -9,6 +9,6 @@ var QuartzDoubleSlab = Block{
 }
 
 var quartzDoubleSlabStates = [...]State{
-	{Hash: 1343844126, Block: 297, Properties: 792},
-	{Hash: 1189145463, Block: 297, Properties: 792},
+	{Hash: 1343844126, Block: 297, Properties: 866},
+	{Hash: 1189145463, Block: 297, Properties: 866},
 }

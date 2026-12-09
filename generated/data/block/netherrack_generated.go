@@ -9,5 +9,5 @@ var Netherrack = Block{
 }
 
 var netherrackStates = [...]State{
-	{Hash: 2150861248, Block: 1127, Properties: 3243},
+	{Hash: 2150861248, Block: 1127, Properties: 4358},
 }

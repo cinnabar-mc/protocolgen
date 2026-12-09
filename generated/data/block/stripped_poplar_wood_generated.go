@@ -9,7 +9,7 @@ var StrippedPoplarWood = Block{
 }
 
 var strippedPoplarWoodStates = [...]State{
-	{Hash: 303175278, Block: 936, Properties: 2764},
-	{Hash: 1358481849, Block: 936, Properties: 2764},
-	{Hash: 3542836003, Block: 936, Properties: 2764},
+	{Hash: 303175278, Block: 936, Properties: 3795},
+	{Hash: 1358481849, Block: 936, Properties: 3795},
+	{Hash: 3542836003, Block: 936, Properties: 3795},
 }

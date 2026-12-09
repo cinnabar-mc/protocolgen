@@ -9,7 +9,7 @@ var JungleLog = Block{
 }
 
 var jungleLogStates = [...]State{
-	{Hash: 1059442202, Block: 77, Properties: 428},
-	{Hash: 2114748773, Block: 77, Properties: 429},
-	{Hash: 4135631, Block: 77, Properties: 429},
+	{Hash: 1059442202, Block: 77, Properties: 463},
+	{Hash: 2114748773, Block: 77, Properties: 464},
+	{Hash: 4135631, Block: 77, Properties: 464},
 }

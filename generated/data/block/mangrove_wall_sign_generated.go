@@ -9,10 +9,10 @@ var MangroveWallSign = Block{
 }
 
 var mangroveWallSignStates = [...]State{
-	{Hash: 1356487180, Block: 711, Properties: 2163},
-	{Hash: 1295012357, Block: 711, Properties: 2163},
-	{Hash: 1233537534, Block: 711, Properties: 2164},
-	{Hash: 1172062711, Block: 711, Properties: 2165},
-	{Hash: 1602386472, Block: 711, Properties: 2166},
-	{Hash: 1540911649, Block: 711, Properties: 2167},
+	{Hash: 1356487180, Block: 711, Properties: 2967},
+	{Hash: 1295012357, Block: 711, Properties: 2967},
+	{Hash: 1233537534, Block: 711, Properties: 2968},
+	{Hash: 1172062711, Block: 711, Properties: 2969},
+	{Hash: 1602386472, Block: 711, Properties: 2970},
+	{Hash: 1540911649, Block: 711, Properties: 2971},
 }

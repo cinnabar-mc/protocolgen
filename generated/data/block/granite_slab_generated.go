@@ -9,6 +9,6 @@ var GraniteSlab = Block{
 }
 
 var graniteSlabStates = [...]State{
-	{Hash: 3480553607, Block: 604, Properties: 1914},
-	{Hash: 51082424, Block: 604, Properties: 1915},
+	{Hash: 3480553607, Block: 604, Properties: 2635},
+	{Hash: 51082424, Block: 604, Properties: 2636},
 }

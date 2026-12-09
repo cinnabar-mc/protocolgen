@@ -9,6 +9,6 @@ var TuffDoubleSlab = Block{
 }
 
 var tuffDoubleSlabStates = [...]State{
-	{Hash: 3920422624, Block: 1419, Properties: 630},
-	{Hash: 3799694557, Block: 1419, Properties: 630},
+	{Hash: 3920422624, Block: 1419, Properties: 703},
+	{Hash: 3799694557, Block: 1419, Properties: 703},
 }

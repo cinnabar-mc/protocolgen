@@ -9,5 +9,5 @@ var GrassPath = Block{
 }
 
 var grassPathStates = [...]State{
-	{Hash: 1942424059, Block: 1473, Properties: 3719},
+	{Hash: 1942424059, Block: 1473, Properties: 4979},
 }

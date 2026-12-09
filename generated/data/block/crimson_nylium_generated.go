@@ -9,5 +9,5 @@ var CrimsonNylium = Block{
 }
 
 var crimsonNyliumStates = [...]State{
-	{Hash: 240216761, Block: 473, Properties: 1588},
+	{Hash: 240216761, Block: 473, Properties: 2205},
 }

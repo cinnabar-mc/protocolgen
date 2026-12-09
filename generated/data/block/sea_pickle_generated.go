@@ -9,12 +9,12 @@ var SeaPickle = Block{
 }
 
 var seaPickleStates = [...]State{
-	{Hash: 845428104, Block: 843, Properties: 2553},
-	{Hash: 2891842849, Block: 843, Properties: 2554},
-	{Hash: 570293998, Block: 843, Properties: 2555},
-	{Hash: 3111906463, Block: 843, Properties: 2556},
-	{Hash: 1900734675, Block: 843, Properties: 2557},
-	{Hash: 1836536278, Block: 843, Properties: 2557},
-	{Hash: 1625600569, Block: 843, Properties: 2557},
-	{Hash: 2056599892, Block: 843, Properties: 2557},
+	{Hash: 845428104, Block: 843, Properties: 3453},
+	{Hash: 2891842849, Block: 843, Properties: 3454},
+	{Hash: 570293998, Block: 843, Properties: 3455},
+	{Hash: 3111906463, Block: 843, Properties: 3456},
+	{Hash: 1900734675, Block: 843, Properties: 3457},
+	{Hash: 1836536278, Block: 843, Properties: 3457},
+	{Hash: 1625600569, Block: 843, Properties: 3457},
+	{Hash: 2056599892, Block: 843, Properties: 3457},
 }

@@ -9,5 +9,5 @@ var Tuff = Block{
 }
 
 var tuffStates = [...]State{
-	{Hash: 4100538480, Block: 149, Properties: 630},
+	{Hash: 4100538480, Block: 149, Properties: 703},
 }

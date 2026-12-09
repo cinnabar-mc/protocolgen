@@ -9,6 +9,6 @@ var HornCoralFan = Block{
 }
 
 var hornCoralFanStates = [...]State{
-	{Hash: 923220603, Block: 1012, Properties: 427},
-	{Hash: 984695426, Block: 1012, Properties: 427},
+	{Hash: 923220603, Block: 1012, Properties: 465},
+	{Hash: 984695426, Block: 1012, Properties: 465},
 }

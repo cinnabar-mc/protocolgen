@@ -5,9 +5,9 @@ package block
 // ChiseledSoulshale is the generated definition for minecraft:chiseled_soulshale.
 var ChiseledSoulshale = Block{
 	Name:           "minecraft:chiseled_soulshale",
-	TranslationKey: "",
+	TranslationKey: "tile.chiseled_soulshale.name",
 }
 
 var chiseledSoulshaleStates = [...]State{
-	{Hash: 2477663883, Block: 82, Properties: 433},
+	{Hash: 2477663883, Block: 82, Properties: 469},
 }

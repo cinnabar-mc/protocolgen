@@ -9,6 +9,6 @@ var MossyCobblestoneDoubleSlab = Block{
 }
 
 var mossyCobblestoneDoubleSlabStates = [...]State{
-	{Hash: 138173706, Block: 1432, Properties: 482},
-	{Hash: 1340569883, Block: 1432, Properties: 482},
+	{Hash: 138173706, Block: 1432, Properties: 551},
+	{Hash: 1340569883, Block: 1432, Properties: 551},
 }

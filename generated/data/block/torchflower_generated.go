@@ -9,5 +9,5 @@ var Torchflower = Block{
 }
 
 var torchflowerStates = [...]State{
-	{Hash: 4161699363, Block: 912, Properties: 220},
+	{Hash: 4161699363, Block: 912, Properties: 253},
 }

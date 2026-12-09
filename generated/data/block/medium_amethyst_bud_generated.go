@@ -9,10 +9,10 @@ var MediumAmethystBud = Block{
 }
 
 var mediumAmethystBudStates = [...]State{
-	{Hash: 2286694015, Block: 557, Properties: 1761},
-	{Hash: 553552024, Block: 557, Properties: 1762},
-	{Hash: 2315681205, Block: 557, Properties: 1763},
-	{Hash: 3740365823, Block: 557, Properties: 1764},
-	{Hash: 4176966732, Block: 557, Properties: 1765},
-	{Hash: 1739255014, Block: 557, Properties: 1766},
+	{Hash: 2286694015, Block: 557, Properties: 2484},
+	{Hash: 553552024, Block: 557, Properties: 2485},
+	{Hash: 2315681205, Block: 557, Properties: 2486},
+	{Hash: 3740365823, Block: 557, Properties: 2487},
+	{Hash: 4176966732, Block: 557, Properties: 2488},
+	{Hash: 1739255014, Block: 557, Properties: 2489},
 }

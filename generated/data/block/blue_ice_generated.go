@@ -9,5 +9,5 @@ var BlueIce = Block{
 }
 
 var blueIceStates = [...]State{
-	{Hash: 4060150725, Block: 1119, Properties: 3240},
+	{Hash: 4060150725, Block: 1119, Properties: 4355},
 }

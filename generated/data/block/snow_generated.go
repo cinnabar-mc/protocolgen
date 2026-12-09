@@ -9,5 +9,5 @@ var Snow = Block{
 }
 
 var snowStates = [...]State{
-	{Hash: 2267532340, Block: 485, Properties: 1625},
+	{Hash: 2267532340, Block: 485, Properties: 2244},
 }

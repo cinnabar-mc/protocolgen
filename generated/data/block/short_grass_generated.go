@@ -9,5 +9,5 @@ var ShortGrass = Block{
 }
 
 var shortGrassStates = [...]State{
-	{Hash: 2827903781, Block: 1028, Properties: 2679},
+	{Hash: 2827903781, Block: 1028, Properties: 3710},
 }

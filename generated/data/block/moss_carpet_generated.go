@@ -9,5 +9,5 @@ var MossCarpet = Block{
 }
 
 var mossCarpetStates = [...]State{
-	{Hash: 1136091496, Block: 124, Properties: 582},
+	{Hash: 1136091496, Block: 124, Properties: 653},
 }

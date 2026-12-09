@@ -9,5 +9,5 @@ var MagentaShulkerBox = Block{
 }
 
 var magentaShulkerBoxStates = [...]State{
-	{Hash: 1407699698, Block: 119, Properties: 579},
+	{Hash: 1407699698, Block: 119, Properties: 648},
 }

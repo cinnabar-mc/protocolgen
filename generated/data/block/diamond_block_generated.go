@@ -9,5 +9,5 @@ var DiamondBlock = Block{
 }
 
 var diamondBlockStates = [...]State{
-	{Hash: 1460042000, Block: 111, Properties: 536},
+	{Hash: 1460042000, Block: 111, Properties: 605},
 }

@@ -9,5 +9,5 @@ var Calcite = Block{
 }
 
 var calciteStates = [...]State{
-	{Hash: 1135757605, Block: 71, Properties: 392},
+	{Hash: 1135757605, Block: 71, Properties: 427},
 }

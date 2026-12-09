@@ -9,5 +9,5 @@ var Glowstone = Block{
 }
 
 var glowstoneStates = [...]State{
-	{Hash: 2254044004, Block: 435, Properties: 1251},
+	{Hash: 2254044004, Block: 435, Properties: 1500},
 }

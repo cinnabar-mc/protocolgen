@@ -9,6 +9,6 @@ var PetrifiedOakDoubleSlab = Block{
 }
 
 var petrifiedOakDoubleSlabStates = [...]State{
-	{Hash: 456082508, Block: 724, Properties: 2184},
-	{Hash: 2827107985, Block: 724, Properties: 2184},
+	{Hash: 456082508, Block: 724, Properties: 2988},
+	{Hash: 2827107985, Block: 724, Properties: 2988},
 }

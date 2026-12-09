@@ -9,5 +9,5 @@ var PinkCarpet = Block{
 }
 
 var pinkCarpetStates = [...]State{
-	{Hash: 257454254, Block: 1398, Properties: 3523},
+	{Hash: 257454254, Block: 1398, Properties: 4749},
 }

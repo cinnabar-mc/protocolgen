@@ -9,6 +9,6 @@ var PoplarSlab = Block{
 }
 
 var poplarSlabStates = [...]State{
-	{Hash: 681695894, Block: 180, Properties: 780},
-	{Hash: 2334941375, Block: 180, Properties: 781},
+	{Hash: 681695894, Block: 180, Properties: 854},
+	{Hash: 2334941375, Block: 180, Properties: 855},
 }

@@ -9,12 +9,12 @@ var Campfire = Block{
 }
 
 var campfireStates = [...]State{
-	{Hash: 2722749277, Block: 817, Properties: 2489},
-	{Hash: 623877046, Block: 817, Properties: 2489},
-	{Hash: 2608271407, Block: 817, Properties: 2489},
-	{Hash: 1821389588, Block: 817, Properties: 2489},
-	{Hash: 3523748762, Block: 817, Properties: 2490},
-	{Hash: 2992575859, Block: 817, Properties: 2490},
-	{Hash: 348338836, Block: 817, Properties: 2490},
-	{Hash: 1395162017, Block: 817, Properties: 2490},
+	{Hash: 2722749277, Block: 817, Properties: 3389},
+	{Hash: 623877046, Block: 817, Properties: 3389},
+	{Hash: 2608271407, Block: 817, Properties: 3389},
+	{Hash: 1821389588, Block: 817, Properties: 3389},
+	{Hash: 3523748762, Block: 817, Properties: 3390},
+	{Hash: 2992575859, Block: 817, Properties: 3390},
+	{Hash: 348338836, Block: 817, Properties: 3390},
+	{Hash: 1395162017, Block: 817, Properties: 3390},
 }

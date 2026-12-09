@@ -9,10 +9,10 @@ var UnderwaterTorch = Block{
 }
 
 var underwaterTorchStates = [...]State{
-	{Hash: 3816711773, Block: 319, Properties: 1238},
-	{Hash: 2995373697, Block: 319, Properties: 1239},
-	{Hash: 410179955, Block: 319, Properties: 1240},
-	{Hash: 3794757418, Block: 319, Properties: 1241},
-	{Hash: 1938573548, Block: 319, Properties: 1242},
-	{Hash: 2838823732, Block: 319, Properties: 1238},
+	{Hash: 3816711773, Block: 319, Properties: 1487},
+	{Hash: 2995373697, Block: 319, Properties: 1488},
+	{Hash: 410179955, Block: 319, Properties: 1489},
+	{Hash: 3794757418, Block: 319, Properties: 1490},
+	{Hash: 1938573548, Block: 319, Properties: 1491},
+	{Hash: 2838823732, Block: 319, Properties: 1487},
 }

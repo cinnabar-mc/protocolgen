@@ -9,5 +9,5 @@ var RedstoneLamp = Block{
 }
 
 var redstoneLampStates = [...]State{
-	{Hash: 670839919, Block: 98, Properties: 481},
+	{Hash: 670839919, Block: 98, Properties: 550},
 }

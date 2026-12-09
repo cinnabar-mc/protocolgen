@@ -9,6 +9,6 @@ var SculkCatalyst = Block{
 }
 
 var sculkCatalystStates = [...]State{
-	{Hash: 4289174832, Block: 359, Properties: 1361},
-	{Hash: 1049514107, Block: 359, Properties: 1361},
+	{Hash: 4289174832, Block: 359, Properties: 1740},
+	{Hash: 1049514107, Block: 359, Properties: 1740},
 }

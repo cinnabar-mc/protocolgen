@@ -9,6 +9,6 @@ var MangroveSlab = Block{
 }
 
 var mangroveSlabStates = [...]State{
-	{Hash: 1917708593, Block: 299, Properties: 1189},
-	{Hash: 3740994694, Block: 299, Properties: 1190},
+	{Hash: 1917708593, Block: 299, Properties: 1370},
+	{Hash: 3740994694, Block: 299, Properties: 1371},
 }

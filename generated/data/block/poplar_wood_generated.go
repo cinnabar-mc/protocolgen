@@ -9,7 +9,7 @@ var PoplarWood = Block{
 }
 
 var poplarWoodStates = [...]State{
-	{Hash: 1689899121, Block: 1493, Properties: 429},
-	{Hash: 634592550, Block: 1493, Properties: 429},
-	{Hash: 2818946704, Block: 1493, Properties: 429},
+	{Hash: 1689899121, Block: 1493, Properties: 464},
+	{Hash: 634592550, Block: 1493, Properties: 464},
+	{Hash: 2818946704, Block: 1493, Properties: 464},
 }

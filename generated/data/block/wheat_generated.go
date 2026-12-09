@@ -9,12 +9,12 @@ var Wheat = Block{
 }
 
 var wheatStates = [...]State{
-	{Hash: 1485804093, Block: 1205, Properties: 3385},
-	{Hash: 1547278916, Block: 1205, Properties: 3386},
-	{Hash: 1362854447, Block: 1205, Properties: 3387},
-	{Hash: 1424329270, Block: 1205, Properties: 3388},
-	{Hash: 1731703385, Block: 1205, Properties: 3389},
-	{Hash: 1793178208, Block: 1205, Properties: 3390},
-	{Hash: 1608753739, Block: 1205, Properties: 3391},
-	{Hash: 1670228562, Block: 1205, Properties: 3392},
+	{Hash: 1485804093, Block: 1205, Properties: 4505},
+	{Hash: 1547278916, Block: 1205, Properties: 4506},
+	{Hash: 1362854447, Block: 1205, Properties: 4507},
+	{Hash: 1424329270, Block: 1205, Properties: 4508},
+	{Hash: 1731703385, Block: 1205, Properties: 4509},
+	{Hash: 1793178208, Block: 1205, Properties: 4510},
+	{Hash: 1608753739, Block: 1205, Properties: 4511},
+	{Hash: 1670228562, Block: 1205, Properties: 4512},
 }

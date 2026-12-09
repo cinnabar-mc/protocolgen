@@ -9,6 +9,6 @@ var BambooMosaicDoubleSlab = Block{
 }
 
 var bambooMosaicDoubleSlabStates = [...]State{
-	{Hash: 1083706317, Block: 471, Properties: 1587},
-	{Hash: 2797796874, Block: 471, Properties: 1587},
+	{Hash: 1083706317, Block: 471, Properties: 2204},
+	{Hash: 2797796874, Block: 471, Properties: 2204},
 }

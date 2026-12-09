@@ -9,5 +9,5 @@ var CrimsonRoots = Block{
 }
 
 var crimsonRootsStates = [...]State{
-	{Hash: 3616573259, Block: 1283, Properties: 3503},
+	{Hash: 3616573259, Block: 1283, Properties: 4728},
 }

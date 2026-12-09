@@ -5,10 +5,10 @@ package block
 // PackedIceBrickDoubleSlab is the generated definition for minecraft:packed_ice_brick_double_slab.
 var PackedIceBrickDoubleSlab = Block{
 	Name:           "minecraft:packed_ice_brick_double_slab",
-	TranslationKey: "",
+	TranslationKey: "tile.packed_ice_brick_double_slab.name",
 }
 
 var packedIceBrickDoubleSlabStates = [...]State{
-	{Hash: 2008216071, Block: 960, Properties: 684},
-	{Hash: 902414648, Block: 960, Properties: 684},
+	{Hash: 2008216071, Block: 960, Properties: 758},
+	{Hash: 902414648, Block: 960, Properties: 758},
 }

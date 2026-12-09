@@ -9,5 +9,5 @@ var CoalBlock = Block{
 }
 
 var coalBlockStates = [...]State{
-	{Hash: 2126838376, Block: 740, Properties: 2233},
+	{Hash: 2126838376, Block: 740, Properties: 3037},
 }

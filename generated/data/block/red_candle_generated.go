@@ -9,12 +9,12 @@ var RedCandle = Block{
 }
 
 var redCandleStates = [...]State{
-	{Hash: 114257755, Block: 643, Properties: 1981},
-	{Hash: 919016808, Block: 643, Properties: 1982},
-	{Hash: 3685947709, Block: 643, Properties: 1983},
-	{Hash: 1451737890, Block: 643, Properties: 1984},
-	{Hash: 3353918480, Block: 643, Properties: 1985},
-	{Hash: 1974323379, Block: 643, Properties: 1986},
-	{Hash: 2630641138, Block: 643, Properties: 1987},
-	{Hash: 2507044461, Block: 643, Properties: 1988},
+	{Hash: 114257755, Block: 643, Properties: 2711},
+	{Hash: 919016808, Block: 643, Properties: 2712},
+	{Hash: 3685947709, Block: 643, Properties: 2713},
+	{Hash: 1451737890, Block: 643, Properties: 2714},
+	{Hash: 3353918480, Block: 643, Properties: 2715},
+	{Hash: 1974323379, Block: 643, Properties: 2716},
+	{Hash: 2630641138, Block: 643, Properties: 2717},
+	{Hash: 2507044461, Block: 643, Properties: 2718},
 }

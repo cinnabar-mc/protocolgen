@@ -9,5 +9,5 @@ var ResinBricks = Block{
 }
 
 var resinBricksStates = [...]State{
-	{Hash: 2086713373, Block: 864, Properties: 1310},
+	{Hash: 2086713373, Block: 864, Properties: 1559},
 }

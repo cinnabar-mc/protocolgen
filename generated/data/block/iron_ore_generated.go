@@ -9,5 +9,5 @@ var IronOre = Block{
 }
 
 var ironOreStates = [...]State{
-	{Hash: 2032622302, Block: 647, Properties: 1084},
+	{Hash: 2032622302, Block: 647, Properties: 1195},
 }

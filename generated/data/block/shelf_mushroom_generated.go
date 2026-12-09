@@ -9,12 +9,12 @@ var ShelfMushroom = Block{
 }
 
 var shelfMushroomStates = [...]State{
-	{Hash: 274999335, Block: 815, Properties: 2480},
-	{Hash: 997300324, Block: 815, Properties: 2481},
-	{Hash: 1593583661, Block: 815, Properties: 2482},
-	{Hash: 2854555902, Block: 815, Properties: 2483},
-	{Hash: 1620645878, Block: 815, Properties: 2484},
-	{Hash: 379914871, Block: 815, Properties: 2485},
-	{Hash: 1268718704, Block: 815, Properties: 2486},
-	{Hash: 1871968381, Block: 815, Properties: 2487},
+	{Hash: 274999335, Block: 815, Properties: 3380},
+	{Hash: 997300324, Block: 815, Properties: 3381},
+	{Hash: 1593583661, Block: 815, Properties: 3382},
+	{Hash: 2854555902, Block: 815, Properties: 3383},
+	{Hash: 1620645878, Block: 815, Properties: 3384},
+	{Hash: 379914871, Block: 815, Properties: 3385},
+	{Hash: 1268718704, Block: 815, Properties: 3386},
+	{Hash: 1871968381, Block: 815, Properties: 3387},
 }

@@ -9,6 +9,6 @@ var MudBrickDoubleSlab = Block{
 }
 
 var mudBrickDoubleSlabStates = [...]State{
-	{Hash: 2700066266, Block: 63, Properties: 323},
-	{Hash: 2837835659, Block: 63, Properties: 323},
+	{Hash: 2700066266, Block: 63, Properties: 356},
+	{Hash: 2837835659, Block: 63, Properties: 356},
 }

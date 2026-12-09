@@ -9,16 +9,16 @@ var ActivatorRail = Block{
 }
 
 var activatorRailStates = [...]State{
-	{Hash: 2602891109, Block: 139, Properties: 609},
-	{Hash: 2664365932, Block: 139, Properties: 609},
-	{Hash: 2479941463, Block: 139, Properties: 610},
-	{Hash: 2541416286, Block: 139, Properties: 610},
-	{Hash: 2848790401, Block: 139, Properties: 610},
-	{Hash: 2910265224, Block: 139, Properties: 610},
-	{Hash: 849474876, Block: 139, Properties: 609},
-	{Hash: 788000053, Block: 139, Properties: 609},
-	{Hash: 726525230, Block: 139, Properties: 610},
-	{Hash: 665050407, Block: 139, Properties: 610},
-	{Hash: 1095374168, Block: 139, Properties: 610},
-	{Hash: 1033899345, Block: 139, Properties: 610},
+	{Hash: 2602891109, Block: 139, Properties: 680},
+	{Hash: 2664365932, Block: 139, Properties: 680},
+	{Hash: 2479941463, Block: 139, Properties: 681},
+	{Hash: 2541416286, Block: 139, Properties: 681},
+	{Hash: 2848790401, Block: 139, Properties: 681},
+	{Hash: 2910265224, Block: 139, Properties: 681},
+	{Hash: 849474876, Block: 139, Properties: 680},
+	{Hash: 788000053, Block: 139, Properties: 680},
+	{Hash: 726525230, Block: 139, Properties: 681},
+	{Hash: 665050407, Block: 139, Properties: 681},
+	{Hash: 1095374168, Block: 139, Properties: 681},
+	{Hash: 1033899345, Block: 139, Properties: 681},
 }

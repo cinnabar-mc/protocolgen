@@ -9,7 +9,7 @@ var OakLog = Block{
 }
 
 var oakLogStates = [...]State{
-	{Hash: 825916963, Block: 115, Properties: 571},
-	{Hash: 4065577688, Block: 115, Properties: 429},
-	{Hash: 1881223534, Block: 115, Properties: 429},
+	{Hash: 825916963, Block: 115, Properties: 640},
+	{Hash: 4065577688, Block: 115, Properties: 464},
+	{Hash: 1881223534, Block: 115, Properties: 464},
 }

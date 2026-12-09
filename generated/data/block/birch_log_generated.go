@@ -9,7 +9,7 @@ var BirchLog = Block{
 }
 
 var birchLogStates = [...]State{
-	{Hash: 1423805714, Block: 228, Properties: 925},
-	{Hash: 2479112285, Block: 228, Properties: 926},
-	{Hash: 368499143, Block: 228, Properties: 926},
+	{Hash: 1423805714, Block: 228, Properties: 999},
+	{Hash: 2479112285, Block: 228, Properties: 1000},
+	{Hash: 368499143, Block: 228, Properties: 1000},
 }

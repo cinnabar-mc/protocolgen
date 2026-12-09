@@ -9,8 +9,8 @@ var BrainCoralWallFan = Block{
 }
 
 var brainCoralWallFanStates = [...]State{
-	{Hash: 3600918923, Block: 463, Properties: 594},
-	{Hash: 3662393746, Block: 463, Properties: 595},
-	{Hash: 3723868569, Block: 463, Properties: 596},
-	{Hash: 3785343392, Block: 463, Properties: 597},
+	{Hash: 3600918923, Block: 463, Properties: 2190},
+	{Hash: 3662393746, Block: 463, Properties: 2191},
+	{Hash: 3723868569, Block: 463, Properties: 2192},
+	{Hash: 3785343392, Block: 463, Properties: 2193},
 }

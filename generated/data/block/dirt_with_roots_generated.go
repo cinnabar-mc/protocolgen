@@ -9,5 +9,5 @@ var DirtWithRoots = Block{
 }
 
 var dirtWithRootsStates = [...]State{
-	{Hash: 985900240, Block: 739, Properties: 1866},
+	{Hash: 985900240, Block: 739, Properties: 2588},
 }

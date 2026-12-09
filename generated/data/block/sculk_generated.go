@@ -9,5 +9,5 @@ var Sculk = Block{
 }
 
 var sculkStates = [...]State{
-	{Hash: 1041212874, Block: 1125, Properties: 3242},
+	{Hash: 1041212874, Block: 1125, Properties: 4357},
 }

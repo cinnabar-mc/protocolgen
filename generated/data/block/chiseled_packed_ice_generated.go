@@ -5,9 +5,9 @@ package block
 // ChiseledPackedIce is the generated definition for minecraft:chiseled_packed_ice.
 var ChiseledPackedIce = Block{
 	Name:           "minecraft:chiseled_packed_ice",
-	TranslationKey: "",
+	TranslationKey: "tile.chiseled_packed_ice.name",
 }
 
 var chiseledPackedIceStates = [...]State{
-	{Hash: 2171731284, Block: 157, Properties: 684},
+	{Hash: 2171731284, Block: 157, Properties: 758},
 }

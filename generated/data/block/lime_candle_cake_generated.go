@@ -9,6 +9,6 @@ var LimeCandleCake = Block{
 }
 
 var limeCandleCakeStates = [...]State{
-	{Hash: 1114532836, Block: 1463, Properties: 202},
-	{Hash: 2169839407, Block: 1463, Properties: 203},
+	{Hash: 1114532836, Block: 1463, Properties: 234},
+	{Hash: 2169839407, Block: 1463, Properties: 235},
 }

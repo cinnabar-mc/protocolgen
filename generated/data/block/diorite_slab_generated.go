@@ -9,6 +9,6 @@ var DioriteSlab = Block{
 }
 
 var dioriteSlabStates = [...]State{
-	{Hash: 3669987103, Block: 72, Properties: 393},
-	{Hash: 2370060800, Block: 72, Properties: 394},
+	{Hash: 3669987103, Block: 72, Properties: 428},
+	{Hash: 2370060800, Block: 72, Properties: 429},
 }

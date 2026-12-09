@@ -9,14 +9,14 @@ var PointedDripstone = Block{
 }
 
 var pointedDripstoneStates = [...]State{
-	{Hash: 604419874, Block: 1242, Properties: 572},
-	{Hash: 3995324587, Block: 1242, Properties: 573},
-	{Hash: 575507503, Block: 1242, Properties: 574},
-	{Hash: 3693325889, Block: 1242, Properties: 575},
-	{Hash: 3023418371, Block: 1242, Properties: 576},
-	{Hash: 1659726445, Block: 1242, Properties: 577},
-	{Hash: 2940018016, Block: 1242, Properties: 573},
-	{Hash: 3815168228, Block: 1242, Properties: 574},
-	{Hash: 2638019318, Block: 1242, Properties: 575},
-	{Hash: 1968111800, Block: 1242, Properties: 576},
+	{Hash: 604419874, Block: 1242, Properties: 641},
+	{Hash: 3995324587, Block: 1242, Properties: 642},
+	{Hash: 575507503, Block: 1242, Properties: 643},
+	{Hash: 3693325889, Block: 1242, Properties: 644},
+	{Hash: 3023418371, Block: 1242, Properties: 645},
+	{Hash: 1659726445, Block: 1242, Properties: 646},
+	{Hash: 2940018016, Block: 1242, Properties: 642},
+	{Hash: 3815168228, Block: 1242, Properties: 643},
+	{Hash: 2638019318, Block: 1242, Properties: 644},
+	{Hash: 1968111800, Block: 1242, Properties: 645},
 }

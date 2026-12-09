@@ -9,10 +9,10 @@ var AmethystCluster = Block{
 }
 
 var amethystClusterStates = [...]State{
-	{Hash: 326255689, Block: 1435, Properties: 3616},
-	{Hash: 3334683778, Block: 1435, Properties: 3617},
-	{Hash: 839180963, Block: 1435, Properties: 3618},
-	{Hash: 3430070289, Block: 1435, Properties: 3619},
-	{Hash: 2581329506, Block: 1435, Properties: 3620},
-	{Hash: 429109880, Block: 1435, Properties: 3621},
+	{Hash: 326255689, Block: 1435, Properties: 4844},
+	{Hash: 3334683778, Block: 1435, Properties: 4845},
+	{Hash: 839180963, Block: 1435, Properties: 4846},
+	{Hash: 3430070289, Block: 1435, Properties: 4847},
+	{Hash: 2581329506, Block: 1435, Properties: 4848},
+	{Hash: 429109880, Block: 1435, Properties: 4849},
 }

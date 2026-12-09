@@ -9,16 +9,16 @@ var LightningRod = Block{
 }
 
 var lightningRodStates = [...]State{
-	{Hash: 1504023697, Block: 314, Properties: 584},
-	{Hash: 3722924742, Block: 314, Properties: 584},
-	{Hash: 223958755, Block: 314, Properties: 585},
-	{Hash: 1664151456, Block: 314, Properties: 585},
-	{Hash: 2260178709, Block: 314, Properties: 586},
-	{Hash: 3292344602, Block: 314, Properties: 586},
-	{Hash: 448717126, Block: 314, Properties: 584},
-	{Hash: 483264017, Block: 314, Properties: 584},
-	{Hash: 3463619480, Block: 314, Properties: 585},
-	{Hash: 2719458027, Block: 314, Properties: 585},
-	{Hash: 1204872138, Block: 314, Properties: 586},
-	{Hash: 52683877, Block: 314, Properties: 586},
+	{Hash: 1504023697, Block: 314, Properties: 1452},
+	{Hash: 3722924742, Block: 314, Properties: 1452},
+	{Hash: 223958755, Block: 314, Properties: 1453},
+	{Hash: 1664151456, Block: 314, Properties: 1453},
+	{Hash: 2260178709, Block: 314, Properties: 1454},
+	{Hash: 3292344602, Block: 314, Properties: 1454},
+	{Hash: 448717126, Block: 314, Properties: 1452},
+	{Hash: 483264017, Block: 314, Properties: 1452},
+	{Hash: 3463619480, Block: 314, Properties: 1453},
+	{Hash: 2719458027, Block: 314, Properties: 1453},
+	{Hash: 1204872138, Block: 314, Properties: 1454},
+	{Hash: 52683877, Block: 314, Properties: 1454},
 }

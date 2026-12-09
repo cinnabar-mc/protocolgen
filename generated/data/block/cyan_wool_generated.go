@@ -9,5 +9,5 @@ var CyanWool = Block{
 }
 
 var cyanWoolStates = [...]State{
-	{Hash: 3087081901, Block: 723, Properties: 2183},
+	{Hash: 3087081901, Block: 723, Properties: 2987},
 }

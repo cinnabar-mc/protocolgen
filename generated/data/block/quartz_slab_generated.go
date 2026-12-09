@@ -9,6 +9,6 @@ var QuartzSlab = Block{
 }
 
 var quartzSlabStates = [...]State{
-	{Hash: 1412851871, Block: 1052, Properties: 3018},
-	{Hash: 2603048576, Block: 1052, Properties: 3019},
+	{Hash: 1412851871, Block: 1052, Properties: 4090},
+	{Hash: 2603048576, Block: 1052, Properties: 4091},
 }

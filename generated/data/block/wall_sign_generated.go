@@ -9,10 +9,10 @@ var WallSign = Block{
 }
 
 var wallSignStates = [...]State{
-	{Hash: 171384131, Block: 682, Properties: 2072},
-	{Hash: 232858954, Block: 682, Properties: 2072},
-	{Hash: 294333777, Block: 682, Properties: 2073},
-	{Hash: 355808600, Block: 682, Properties: 2074},
-	{Hash: 4220452135, Block: 682, Properties: 2075},
-	{Hash: 4281926958, Block: 682, Properties: 2076},
+	{Hash: 171384131, Block: 682, Properties: 2871},
+	{Hash: 232858954, Block: 682, Properties: 2871},
+	{Hash: 294333777, Block: 682, Properties: 2872},
+	{Hash: 355808600, Block: 682, Properties: 2873},
+	{Hash: 4220452135, Block: 682, Properties: 2874},
+	{Hash: 4281926958, Block: 682, Properties: 2875},
 }

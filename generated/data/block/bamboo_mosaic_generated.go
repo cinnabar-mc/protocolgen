@@ -9,5 +9,5 @@ var BambooMosaic = Block{
 }
 
 var bambooMosaicStates = [...]State{
-	{Hash: 832568857, Block: 1490, Properties: 1587},
+	{Hash: 832568857, Block: 1490, Properties: 2204},
 }

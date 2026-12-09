@@ -9,7 +9,7 @@ var StrippedSpruceLog = Block{
 }
 
 var strippedSpruceLogStates = [...]State{
-	{Hash: 3074453584, Block: 965, Properties: 429},
-	{Hash: 4129760155, Block: 965, Properties: 429},
-	{Hash: 1945406001, Block: 965, Properties: 429},
+	{Hash: 3074453584, Block: 965, Properties: 464},
+	{Hash: 4129760155, Block: 965, Properties: 464},
+	{Hash: 1945406001, Block: 965, Properties: 464},
 }

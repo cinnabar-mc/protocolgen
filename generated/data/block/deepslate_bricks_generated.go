@@ -9,5 +9,5 @@ var DeepslateBricks = Block{
 }
 
 var deepslateBricksStates = [...]State{
-	{Hash: 3480281223, Block: 753, Properties: 681},
+	{Hash: 3480281223, Block: 753, Properties: 755},
 }

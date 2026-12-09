@@ -9,12 +9,12 @@ var SuspiciousGravel = Block{
 }
 
 var suspiciousGravelStates = [...]State{
-	{Hash: 1055929607, Block: 654, Properties: 2007},
-	{Hash: 623036, Block: 654, Properties: 2007},
-	{Hash: 2137681700, Block: 654, Properties: 2007},
-	{Hash: 3192988271, Block: 654, Properties: 2007},
-	{Hash: 2124375457, Block: 654, Properties: 2007},
-	{Hash: 1069068886, Block: 654, Properties: 2007},
-	{Hash: 826109438, Block: 654, Properties: 2007},
-	{Hash: 1881416009, Block: 654, Properties: 2007},
+	{Hash: 1055929607, Block: 654, Properties: 2738},
+	{Hash: 623036, Block: 654, Properties: 2738},
+	{Hash: 2137681700, Block: 654, Properties: 2738},
+	{Hash: 3192988271, Block: 654, Properties: 2738},
+	{Hash: 2124375457, Block: 654, Properties: 2738},
+	{Hash: 1069068886, Block: 654, Properties: 2738},
+	{Hash: 826109438, Block: 654, Properties: 2738},
+	{Hash: 1881416009, Block: 654, Properties: 2738},
 }

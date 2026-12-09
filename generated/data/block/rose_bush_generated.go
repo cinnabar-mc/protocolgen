@@ -9,6 +9,6 @@ var RoseBush = Block{
 }
 
 var roseBushStates = [...]State{
-	{Hash: 2411679686, Block: 756, Properties: 1498},
-	{Hash: 3466986257, Block: 756, Properties: 1499},
+	{Hash: 2411679686, Block: 756, Properties: 2104},
+	{Hash: 3466986257, Block: 756, Properties: 2105},
 }

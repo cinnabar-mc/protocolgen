@@ -9,12 +9,12 @@ var CyanCandle = Block{
 }
 
 var cyanCandleStates = [...]State{
-	{Hash: 957383270, Block: 1406, Properties: 3563},
-	{Hash: 4134671025, Block: 1406, Properties: 3564},
-	{Hash: 3374621564, Block: 1406, Properties: 3565},
-	{Hash: 381409391, Block: 1406, Properties: 3566},
-	{Hash: 2012689841, Block: 1406, Properties: 3567},
-	{Hash: 3079364454, Block: 1406, Properties: 3568},
-	{Hash: 134960839, Block: 1406, Properties: 3569},
-	{Hash: 3621070116, Block: 1406, Properties: 3570},
+	{Hash: 957383270, Block: 1406, Properties: 4790},
+	{Hash: 4134671025, Block: 1406, Properties: 4791},
+	{Hash: 3374621564, Block: 1406, Properties: 4792},
+	{Hash: 381409391, Block: 1406, Properties: 4793},
+	{Hash: 2012689841, Block: 1406, Properties: 4794},
+	{Hash: 3079364454, Block: 1406, Properties: 4795},
+	{Hash: 134960839, Block: 1406, Properties: 4796},
+	{Hash: 3621070116, Block: 1406, Properties: 4797},
 }

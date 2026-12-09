@@ -9,6 +9,6 @@ var PitcherPlant = Block{
 }
 
 var pitcherPlantStates = [...]State{
-	{Hash: 2512282471, Block: 410, Properties: 1498},
-	{Hash: 1456975900, Block: 410, Properties: 1499},
+	{Hash: 2512282471, Block: 410, Properties: 2104},
+	{Hash: 1456975900, Block: 410, Properties: 2105},
 }

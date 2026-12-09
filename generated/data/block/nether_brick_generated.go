@@ -9,5 +9,5 @@ var NetherBrick = Block{
 }
 
 var netherBrickStates = [...]State{
-	{Hash: 1523459785, Block: 1191, Properties: 222},
+	{Hash: 1523459785, Block: 1191, Properties: 255},
 }

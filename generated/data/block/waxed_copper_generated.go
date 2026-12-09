@@ -9,5 +9,5 @@ var WaxedCopper = Block{
 }
 
 var waxedCopperStates = [...]State{
-	{Hash: 4258262408, Block: 1407, Properties: 848},
+	{Hash: 4258262408, Block: 1407, Properties: 922},
 }

@@ -9,5 +9,5 @@ var BambooPlanks = Block{
 }
 
 var bambooPlanksStates = [...]State{
-	{Hash: 2451895266, Block: 799, Properties: 1587},
+	{Hash: 2451895266, Block: 799, Properties: 2204},
 }

@@ -9,5 +9,5 @@ var CrackedDeepslateTiles = Block{
 }
 
 var crackedDeepslateTilesStates = [...]State{
-	{Hash: 976881179, Block: 462, Properties: 681},
+	{Hash: 976881179, Block: 462, Properties: 755},
 }

@@ -9,6 +9,6 @@ var WarpedDoubleSlab = Block{
 }
 
 var warpedDoubleSlabStates = [...]State{
-	{Hash: 2139529366, Block: 559, Properties: 1768},
-	{Hash: 1318646463, Block: 559, Properties: 1768},
+	{Hash: 2139529366, Block: 559, Properties: 2491},
+	{Hash: 1318646463, Block: 559, Properties: 2491},
 }

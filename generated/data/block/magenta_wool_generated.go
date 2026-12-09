@@ -9,5 +9,5 @@ var MagentaWool = Block{
 }
 
 var magentaWoolStates = [...]State{
-	{Hash: 882906254, Block: 294, Properties: 1153},
+	{Hash: 882906254, Block: 294, Properties: 1334},
 }

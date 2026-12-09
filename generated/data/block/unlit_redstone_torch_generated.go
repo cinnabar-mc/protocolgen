@@ -9,10 +9,10 @@ var UnlitRedstoneTorch = Block{
 }
 
 var unlitRedstoneTorchStates = [...]State{
-	{Hash: 711862229, Block: 1481, Properties: 3754},
-	{Hash: 2060267321, Block: 1481, Properties: 3755},
-	{Hash: 4247609259, Block: 1481, Properties: 3756},
-	{Hash: 3084706402, Block: 1481, Properties: 3757},
-	{Hash: 2780919828, Block: 1481, Properties: 3758},
-	{Hash: 4112550380, Block: 1481, Properties: 3754},
+	{Hash: 711862229, Block: 1481, Properties: 5014},
+	{Hash: 2060267321, Block: 1481, Properties: 5015},
+	{Hash: 4247609259, Block: 1481, Properties: 5016},
+	{Hash: 3084706402, Block: 1481, Properties: 5017},
+	{Hash: 2780919828, Block: 1481, Properties: 5018},
+	{Hash: 4112550380, Block: 1481, Properties: 5014},
 }

@@ -9,14 +9,14 @@ var SulfurSpike = Block{
 }
 
 var sulfurSpikeStates = [...]State{
-	{Hash: 4015984009, Block: 117, Properties: 572},
-	{Hash: 1626242352, Block: 117, Properties: 573},
-	{Hash: 3762622550, Block: 117, Properties: 574},
-	{Hash: 1160092092, Block: 117, Properties: 575},
-	{Hash: 3305434036, Block: 117, Properties: 576},
-	{Hash: 2960677438, Block: 117, Properties: 577},
-	{Hash: 2681548923, Block: 117, Properties: 573},
-	{Hash: 522961825, Block: 117, Properties: 574},
-	{Hash: 2215398663, Block: 117, Properties: 575},
-	{Hash: 65773311, Block: 117, Properties: 576},
+	{Hash: 4015984009, Block: 117, Properties: 641},
+	{Hash: 1626242352, Block: 117, Properties: 642},
+	{Hash: 3762622550, Block: 117, Properties: 643},
+	{Hash: 1160092092, Block: 117, Properties: 644},
+	{Hash: 3305434036, Block: 117, Properties: 645},
+	{Hash: 2960677438, Block: 117, Properties: 646},
+	{Hash: 2681548923, Block: 117, Properties: 642},
+	{Hash: 522961825, Block: 117, Properties: 643},
+	{Hash: 2215398663, Block: 117, Properties: 644},
+	{Hash: 65773311, Block: 117, Properties: 645},
 }

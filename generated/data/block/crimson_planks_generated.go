@@ -9,5 +9,5 @@ var CrimsonPlanks = Block{
 }
 
 var crimsonPlanksStates = [...]State{
-	{Hash: 1967379138, Block: 672, Properties: 2070},
+	{Hash: 1967379138, Block: 672, Properties: 2835},
 }

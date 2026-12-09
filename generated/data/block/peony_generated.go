@@ -9,6 +9,6 @@ var Peony = Block{
 }
 
 var peonyStates = [...]State{
-	{Hash: 1203451821, Block: 1427, Properties: 1498},
-	{Hash: 148145250, Block: 1427, Properties: 1499},
+	{Hash: 1203451821, Block: 1427, Properties: 2104},
+	{Hash: 148145250, Block: 1427, Properties: 2105},
 }

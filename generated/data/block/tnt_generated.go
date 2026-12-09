@@ -9,6 +9,6 @@ var Tnt = Block{
 }
 
 var tntStates = [...]State{
-	{Hash: 622850821, Block: 1060, Properties: 1067},
-	{Hash: 3862511546, Block: 1060, Properties: 1067},
+	{Hash: 622850821, Block: 1060, Properties: 1176},
+	{Hash: 3862511546, Block: 1060, Properties: 1176},
 }

@@ -9,8 +9,8 @@ var NetherWart = Block{
 }
 
 var netherWartStates = [...]State{
-	{Hash: 2265171062, Block: 1410, Properties: 3572},
-	{Hash: 2203696239, Block: 1410, Properties: 3573},
-	{Hash: 2388120708, Block: 1410, Properties: 3574},
-	{Hash: 2326645885, Block: 1410, Properties: 3575},
+	{Hash: 2265171062, Block: 1410, Properties: 4799},
+	{Hash: 2203696239, Block: 1410, Properties: 4800},
+	{Hash: 2388120708, Block: 1410, Properties: 4801},
+	{Hash: 2326645885, Block: 1410, Properties: 4802},
 }

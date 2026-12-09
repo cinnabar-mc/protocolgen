@@ -9,6 +9,6 @@ var DeepslateTileDoubleSlab = Block{
 }
 
 var deepslateTileDoubleSlabStates = [...]State{
-	{Hash: 3735836607, Block: 155, Properties: 681},
-	{Hash: 1991538976, Block: 155, Properties: 681},
+	{Hash: 3735836607, Block: 155, Properties: 755},
+	{Hash: 1991538976, Block: 155, Properties: 755},
 }
