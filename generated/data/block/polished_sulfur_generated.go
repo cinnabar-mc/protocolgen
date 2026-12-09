@@ -9,5 +9,5 @@ var PolishedSulfur = Block{
 }
 
 var polishedSulfurStates = [...]State{
-	{Hash: 3357535140, Block: 54, Properties: 257},
+	{Hash: 3357535140, Block: 54, Properties: 290},
 }

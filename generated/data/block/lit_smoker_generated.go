@@ -9,8 +9,8 @@ var LitSmoker = Block{
 }
 
 var litSmokerStates = [...]State{
-	{Hash: 2080399355, Block: 1395, Properties: 3260},
-	{Hash: 859357296, Block: 1395, Properties: 3260},
-	{Hash: 4033512929, Block: 1395, Properties: 3260},
-	{Hash: 3231615138, Block: 1395, Properties: 3260},
+	{Hash: 2080399355, Block: 1395, Properties: 4375},
+	{Hash: 859357296, Block: 1395, Properties: 4375},
+	{Hash: 4033512929, Block: 1395, Properties: 4375},
+	{Hash: 3231615138, Block: 1395, Properties: 4375},
 }

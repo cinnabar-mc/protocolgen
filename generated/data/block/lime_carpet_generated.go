@@ -9,5 +9,5 @@ var LimeCarpet = Block{
 }
 
 var limeCarpetStates = [...]State{
-	{Hash: 3822248015, Block: 1072, Properties: 3031},
+	{Hash: 3822248015, Block: 1072, Properties: 4105},
 }

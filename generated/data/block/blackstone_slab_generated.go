@@ -9,6 +9,6 @@ var BlackstoneSlab = Block{
 }
 
 var blackstoneSlabStates = [...]State{
-	{Hash: 1007596908, Block: 270, Properties: 1082},
-	{Hash: 589282609, Block: 270, Properties: 1083},
+	{Hash: 1007596908, Block: 270, Properties: 1193},
+	{Hash: 589282609, Block: 270, Properties: 1194},
 }

@@ -9,5 +9,5 @@ var Reserved6 = Block{
 }
 
 var reserved6States = [...]State{
-	{Hash: 4184241260, Block: 617, Properties: 1954},
+	{Hash: 4184241260, Block: 617, Properties: 2677},
 }

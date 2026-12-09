@@ -9,5 +9,5 @@ var MelonBlock = Block{
 }
 
 var melonBlockStates = [...]State{
-	{Hash: 3404388875, Block: 171, Properties: 738},
+	{Hash: 3404388875, Block: 171, Properties: 812},
 }

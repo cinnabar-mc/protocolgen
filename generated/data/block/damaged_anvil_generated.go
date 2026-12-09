@@ -9,8 +9,8 @@ var DamagedAnvil = Block{
 }
 
 var damagedAnvilStates = [...]State{
-	{Hash: 3827426657, Block: 1465, Properties: 1995},
-	{Hash: 6657298, Block: 1465, Properties: 1996},
-	{Hash: 2712994899, Block: 1465, Properties: 1995},
-	{Hash: 2261764680, Block: 1465, Properties: 1996},
+	{Hash: 3827426657, Block: 1465, Properties: 2726},
+	{Hash: 6657298, Block: 1465, Properties: 2727},
+	{Hash: 2712994899, Block: 1465, Properties: 2726},
+	{Hash: 2261764680, Block: 1465, Properties: 2727},
 }

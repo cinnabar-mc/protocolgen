@@ -9,7 +9,7 @@ var OakWood = Block{
 }
 
 var oakWoodStates = [...]State{
-	{Hash: 1622499771, Block: 677, Properties: 571},
-	{Hash: 567193200, Block: 677, Properties: 571},
-	{Hash: 2677806342, Block: 677, Properties: 571},
+	{Hash: 1622499771, Block: 677, Properties: 640},
+	{Hash: 567193200, Block: 677, Properties: 640},
+	{Hash: 2677806342, Block: 677, Properties: 640},
 }

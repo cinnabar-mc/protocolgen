@@ -9,5 +9,5 @@ var HoneycombBlock = Block{
 }
 
 var honeycombBlockStates = [...]State{
-	{Hash: 2128784556, Block: 577, Properties: 1827},
+	{Hash: 2128784556, Block: 577, Properties: 2549},
 }

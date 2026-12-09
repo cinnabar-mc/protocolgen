@@ -9,6 +9,6 @@ var RedConcreteDoubleSlab = Block{
 }
 
 var redConcreteDoubleSlabStates = [...]State{
-	{Hash: 818345524, Block: 1502, Properties: 476},
-	{Hash: 3095394377, Block: 1502, Properties: 476},
+	{Hash: 818345524, Block: 1502, Properties: 5036},
+	{Hash: 3095394377, Block: 1502, Properties: 5036},
 }

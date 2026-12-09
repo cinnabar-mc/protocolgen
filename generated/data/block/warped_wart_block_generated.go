@@ -9,5 +9,5 @@ var WarpedWartBlock = Block{
 }
 
 var warpedWartBlockStates = [...]State{
-	{Hash: 1820365362, Block: 861, Properties: 2584},
+	{Hash: 1820365362, Block: 861, Properties: 3549},
 }

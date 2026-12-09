@@ -9,6 +9,6 @@ var LimeConcreteDoubleSlab = Block{
 }
 
 var limeConcreteDoubleSlabStates = [...]State{
-	{Hash: 1353252849, Block: 1241, Properties: 476},
-	{Hash: 974373958, Block: 1241, Properties: 476},
+	{Hash: 1353252849, Block: 1241, Properties: 4651},
+	{Hash: 974373958, Block: 1241, Properties: 4651},
 }

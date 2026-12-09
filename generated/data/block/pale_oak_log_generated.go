@@ -9,7 +9,7 @@ var PaleOakLog = Block{
 }
 
 var paleOakLogStates = [...]State{
-	{Hash: 1544644811, Block: 898, Properties: 926},
-	{Hash: 489338240, Block: 898, Properties: 1745},
-	{Hash: 2599951382, Block: 898, Properties: 1745},
+	{Hash: 1544644811, Block: 898, Properties: 1000},
+	{Hash: 489338240, Block: 898, Properties: 2402},
+	{Hash: 2599951382, Block: 898, Properties: 2402},
 }

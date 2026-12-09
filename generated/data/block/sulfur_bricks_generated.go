@@ -9,5 +9,5 @@ var SulfurBricks = Block{
 }
 
 var sulfurBricksStates = [...]State{
-	{Hash: 2099693770, Block: 260, Properties: 257},
+	{Hash: 2099693770, Block: 260, Properties: 290},
 }

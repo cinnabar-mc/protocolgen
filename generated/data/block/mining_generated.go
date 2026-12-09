@@ -15,7 +15,7 @@ const MiningSpecialRevision = "6ec59288287e4045331eaa47ee8fb104278f6b98"
 const MiningSpecialSHA256 = "12ff90b5094006b42d87ca7c296ed1bef0e1c2d6d67498aea85b6ece9408b494"
 
 // MiningSourceLockSHA256 identifies every input used for these facts.
-const MiningSourceLockSHA256 = "f51f577d60a20c246f8ce88138872cc1936f241562dcd8929b5c037960373601"
+const MiningSourceLockSHA256 = "40ed49821902dd2c8112c293f139e9f2aefa351f1d37daa8076d1a15fc418e16"
 
 var miningRows = [...]miningRow{
 	{Name: "minecraft:acacia_button", Facts: MiningFacts{EffectiveTools: ToolAxe, HarvestTools: 0, HarvestLevel: -1}},

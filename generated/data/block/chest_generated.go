@@ -9,8 +9,8 @@ var Chest = Block{
 }
 
 var chestStates = [...]State{
-	{Hash: 741882976, Block: 1148, Properties: 2433},
-	{Hash: 1429214429, Block: 1148, Properties: 2433},
-	{Hash: 3162850062, Block: 1148, Properties: 2433},
-	{Hash: 2001328343, Block: 1148, Properties: 2433},
+	{Hash: 741882976, Block: 1148, Properties: 3301},
+	{Hash: 1429214429, Block: 1148, Properties: 3301},
+	{Hash: 3162850062, Block: 1148, Properties: 3301},
+	{Hash: 2001328343, Block: 1148, Properties: 3301},
 }

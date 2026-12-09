@@ -9,5 +9,5 @@ var Glowingobsidian = Block{
 }
 
 var glowingobsidianStates = [...]State{
-	{Hash: 3873213302, Block: 333, Properties: 1296},
+	{Hash: 3873213302, Block: 333, Properties: 1545},
 }

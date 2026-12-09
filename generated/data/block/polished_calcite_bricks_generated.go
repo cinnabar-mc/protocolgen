@@ -5,9 +5,9 @@ package block
 // PolishedCalciteBricks is the generated definition for minecraft:polished_calcite_bricks.
 var PolishedCalciteBricks = Block{
 	Name:           "minecraft:polished_calcite_bricks",
-	TranslationKey: "",
+	TranslationKey: "tile.polished_calcite_bricks.name",
 }
 
 var polishedCalciteBricksStates = [...]State{
-	{Hash: 302230589, Block: 1225, Properties: 2153},
+	{Hash: 302230589, Block: 1225, Properties: 427},
 }

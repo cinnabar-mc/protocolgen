@@ -9,5 +9,5 @@ var RedNetherBrick = Block{
 }
 
 var redNetherBrickStates = [...]State{
-	{Hash: 408777833, Block: 52, Properties: 222},
+	{Hash: 408777833, Block: 52, Properties: 255},
 }

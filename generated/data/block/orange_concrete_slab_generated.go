@@ -9,6 +9,6 @@ var OrangeConcreteSlab = Block{
 }
 
 var orangeConcreteSlabStates = [...]State{
-	{Hash: 16004757, Block: 989, Properties: 308},
-	{Hash: 1278024770, Block: 989, Properties: 309},
+	{Hash: 16004757, Block: 989, Properties: 3978},
+	{Hash: 1278024770, Block: 989, Properties: 3979},
 }

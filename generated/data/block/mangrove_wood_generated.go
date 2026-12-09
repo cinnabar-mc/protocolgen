@@ -9,7 +9,7 @@ var MangroveWood = Block{
 }
 
 var mangroveWoodStates = [...]State{
-	{Hash: 480159908, Block: 464, Properties: 1577},
-	{Hash: 1535466479, Block: 464, Properties: 1577},
-	{Hash: 3646079621, Block: 464, Properties: 1577},
+	{Hash: 480159908, Block: 464, Properties: 2194},
+	{Hash: 1535466479, Block: 464, Properties: 2194},
+	{Hash: 3646079621, Block: 464, Properties: 2194},
 }

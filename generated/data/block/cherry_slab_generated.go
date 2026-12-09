@@ -9,6 +9,6 @@ var CherrySlab = Block{
 }
 
 var cherrySlabStates = [...]State{
-	{Hash: 1701598681, Block: 945, Properties: 2813},
-	{Hash: 675238238, Block: 945, Properties: 2814},
+	{Hash: 1701598681, Block: 945, Properties: 3845},
+	{Hash: 675238238, Block: 945, Properties: 3846},
 }

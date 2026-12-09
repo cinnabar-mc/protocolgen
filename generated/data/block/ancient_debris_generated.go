@@ -9,5 +9,5 @@ var AncientDebris = Block{
 }
 
 var ancientDebrisStates = [...]State{
-	{Hash: 274932653, Block: 927, Properties: 2760},
+	{Hash: 274932653, Block: 927, Properties: 3791},
 }

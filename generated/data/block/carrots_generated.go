@@ -9,12 +9,12 @@ var Carrots = Block{
 }
 
 var carrotsStates = [...]State{
-	{Hash: 3132048452, Block: 865, Properties: 2588},
-	{Hash: 3070573629, Block: 865, Properties: 2589},
-	{Hash: 3009098806, Block: 865, Properties: 2590},
-	{Hash: 2947623983, Block: 865, Properties: 2591},
-	{Hash: 3377947744, Block: 865, Properties: 2592},
-	{Hash: 3316472921, Block: 865, Properties: 623},
-	{Hash: 3254998098, Block: 865, Properties: 2593},
-	{Hash: 3193523275, Block: 865, Properties: 2594},
+	{Hash: 3132048452, Block: 865, Properties: 3553},
+	{Hash: 3070573629, Block: 865, Properties: 3554},
+	{Hash: 3009098806, Block: 865, Properties: 3555},
+	{Hash: 2947623983, Block: 865, Properties: 3556},
+	{Hash: 3377947744, Block: 865, Properties: 3557},
+	{Hash: 3316472921, Block: 865, Properties: 694},
+	{Hash: 3254998098, Block: 865, Properties: 3558},
+	{Hash: 3193523275, Block: 865, Properties: 3559},
 }

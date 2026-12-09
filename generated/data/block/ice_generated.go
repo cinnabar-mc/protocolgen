@@ -9,5 +9,5 @@ var Ice = Block{
 }
 
 var iceStates = [...]State{
-	{Hash: 107547877, Block: 1056, Properties: 1994},
+	{Hash: 107547877, Block: 1056, Properties: 2642},
 }

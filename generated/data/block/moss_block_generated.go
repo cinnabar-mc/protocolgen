@@ -9,5 +9,5 @@ var MossBlock = Block{
 }
 
 var mossBlockStates = [...]State{
-	{Hash: 3743819255, Block: 1025, Properties: 2982},
+	{Hash: 3743819255, Block: 1025, Properties: 4054},
 }

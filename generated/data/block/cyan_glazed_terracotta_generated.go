@@ -9,10 +9,10 @@ var CyanGlazedTerracotta = Block{
 }
 
 var cyanGlazedTerracottaStates = [...]State{
-	{Hash: 769879805, Block: 731, Properties: 2224},
-	{Hash: 831354628, Block: 731, Properties: 2224},
-	{Hash: 646930159, Block: 731, Properties: 2224},
-	{Hash: 708404982, Block: 731, Properties: 2224},
-	{Hash: 1015779097, Block: 731, Properties: 2224},
-	{Hash: 1077253920, Block: 731, Properties: 2224},
+	{Hash: 769879805, Block: 731, Properties: 3028},
+	{Hash: 831354628, Block: 731, Properties: 3028},
+	{Hash: 646930159, Block: 731, Properties: 3028},
+	{Hash: 708404982, Block: 731, Properties: 3028},
+	{Hash: 1015779097, Block: 731, Properties: 3028},
+	{Hash: 1077253920, Block: 731, Properties: 3028},
 }

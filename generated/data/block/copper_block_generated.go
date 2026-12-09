@@ -9,5 +9,5 @@ var CopperBlock = Block{
 }
 
 var copperBlockStates = [...]State{
-	{Hash: 3701576840, Block: 633, Properties: 848},
+	{Hash: 3701576840, Block: 633, Properties: 922},
 }

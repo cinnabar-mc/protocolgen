@@ -9,5 +9,5 @@ var CyanCarpet = Block{
 }
 
 var cyanCarpetStates = [...]State{
-	{Hash: 778656297, Block: 365, Properties: 1363},
+	{Hash: 778656297, Block: 365, Properties: 1745},
 }

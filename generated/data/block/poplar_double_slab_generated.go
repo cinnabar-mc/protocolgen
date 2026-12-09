@@ -9,6 +9,6 @@ var PoplarDoubleSlab = Block{
 }
 
 var poplarDoubleSlabStates = [...]State{
-	{Hash: 3979407077, Block: 1051, Properties: 2860},
-	{Hash: 431215410, Block: 1051, Properties: 2860},
+	{Hash: 3979407077, Block: 1051, Properties: 3894},
+	{Hash: 431215410, Block: 1051, Properties: 3894},
 }

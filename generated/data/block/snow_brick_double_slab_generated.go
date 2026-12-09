@@ -5,10 +5,10 @@ package block
 // SnowBrickDoubleSlab is the generated definition for minecraft:snow_brick_double_slab.
 var SnowBrickDoubleSlab = Block{
 	Name:           "minecraft:snow_brick_double_slab",
-	TranslationKey: "",
+	TranslationKey: "tile.snow_brick_double_slab.name",
 }
 
 var snowBrickDoubleSlabStates = [...]State{
-	{Hash: 4147760640, Block: 1290, Properties: 626},
-	{Hash: 1874807421, Block: 1290, Properties: 626},
+	{Hash: 4147760640, Block: 1290, Properties: 698},
+	{Hash: 1874807421, Block: 1290, Properties: 698},
 }

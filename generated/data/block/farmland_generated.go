@@ -9,12 +9,12 @@ var Farmland = Block{
 }
 
 var farmlandStates = [...]State{
-	{Hash: 360492383, Block: 442, Properties: 1571},
-	{Hash: 421967206, Block: 442, Properties: 1571},
-	{Hash: 483442029, Block: 442, Properties: 1571},
-	{Hash: 544916852, Block: 442, Properties: 1571},
-	{Hash: 606391675, Block: 442, Properties: 1571},
-	{Hash: 667866498, Block: 442, Properties: 1571},
-	{Hash: 729341321, Block: 442, Properties: 1571},
-	{Hash: 790816144, Block: 442, Properties: 1571},
+	{Hash: 360492383, Block: 442, Properties: 2181},
+	{Hash: 421967206, Block: 442, Properties: 2181},
+	{Hash: 483442029, Block: 442, Properties: 2181},
+	{Hash: 544916852, Block: 442, Properties: 2181},
+	{Hash: 606391675, Block: 442, Properties: 2181},
+	{Hash: 667866498, Block: 442, Properties: 2181},
+	{Hash: 729341321, Block: 442, Properties: 2181},
+	{Hash: 790816144, Block: 442, Properties: 2181},
 }

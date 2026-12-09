@@ -9,7 +9,7 @@ var StrippedPaleOakLog = Block{
 }
 
 var strippedPaleOakLogStates = [...]State{
-	{Hash: 1627143190, Block: 516, Properties: 926},
-	{Hash: 2682449761, Block: 516, Properties: 926},
-	{Hash: 571836619, Block: 516, Properties: 926},
+	{Hash: 1627143190, Block: 516, Properties: 1000},
+	{Hash: 2682449761, Block: 516, Properties: 1000},
+	{Hash: 571836619, Block: 516, Properties: 1000},
 }

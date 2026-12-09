@@ -9,7 +9,7 @@ var Seagrass = Block{
 }
 
 var seagrassStates = [...]State{
-	{Hash: 274823543, Block: 95, Properties: 478},
-	{Hash: 518857582, Block: 95, Properties: 478},
-	{Hash: 3466686788, Block: 95, Properties: 478},
+	{Hash: 274823543, Block: 95, Properties: 547},
+	{Hash: 518857582, Block: 95, Properties: 547},
+	{Hash: 3466686788, Block: 95, Properties: 547},
 }

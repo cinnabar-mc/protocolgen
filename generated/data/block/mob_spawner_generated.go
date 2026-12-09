@@ -9,5 +9,5 @@ var MobSpawner = Block{
 }
 
 var mobSpawnerStates = [...]State{
-	{Hash: 2584960051, Block: 176, Properties: 773},
+	{Hash: 2584960051, Block: 176, Properties: 847},
 }

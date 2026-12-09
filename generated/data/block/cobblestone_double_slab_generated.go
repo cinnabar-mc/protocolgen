@@ -9,6 +9,6 @@ var CobblestoneDoubleSlab = Block{
 }
 
 var cobblestoneDoubleSlabStates = [...]State{
-	{Hash: 162768466, Block: 1452, Properties: 482},
-	{Hash: 1324011443, Block: 1452, Properties: 482},
+	{Hash: 162768466, Block: 1452, Properties: 551},
+	{Hash: 1324011443, Block: 1452, Properties: 551},
 }

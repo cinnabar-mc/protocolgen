@@ -9,5 +9,5 @@ var DeadBrainCoralBlock = Block{
 }
 
 var deadBrainCoralBlockStates = [...]State{
-	{Hash: 2585849648, Block: 1042, Properties: 1091},
+	{Hash: 2585849648, Block: 1042, Properties: 1237},
 }

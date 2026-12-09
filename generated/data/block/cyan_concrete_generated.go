@@ -9,5 +9,5 @@ var CyanConcrete = Block{
 }
 
 var cyanConcreteStates = [...]State{
-	{Hash: 4237724443, Block: 1187, Properties: 3376},
+	{Hash: 4237724443, Block: 1187, Properties: 4496},
 }

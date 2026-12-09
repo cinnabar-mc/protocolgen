@@ -9,6 +9,6 @@ var PoplarSapling = Block{
 }
 
 var poplarSaplingStates = [...]State{
-	{Hash: 4227199909, Block: 1260, Properties: 774},
-	{Hash: 3171893338, Block: 1260, Properties: 774},
+	{Hash: 4227199909, Block: 1260, Properties: 848},
+	{Hash: 3171893338, Block: 1260, Properties: 848},
 }

@@ -9,6 +9,6 @@ var LightGrayCandleCake = Block{
 }
 
 var lightGrayCandleCakeStates = [...]State{
-	{Hash: 3199431521, Block: 718, Properties: 202},
-	{Hash: 2144124950, Block: 718, Properties: 203},
+	{Hash: 3199431521, Block: 718, Properties: 234},
+	{Hash: 2144124950, Block: 718, Properties: 235},
 }

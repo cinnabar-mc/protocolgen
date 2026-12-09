@@ -9,5 +9,5 @@ var Bush = Block{
 }
 
 var bushStates = [...]State{
-	{Hash: 2961272235, Block: 1099, Properties: 3128},
+	{Hash: 2961272235, Block: 1099, Properties: 4208},
 }

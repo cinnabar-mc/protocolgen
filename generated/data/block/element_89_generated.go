@@ -9,5 +9,5 @@ var Element89 = Block{
 }
 
 var element89States = [...]State{
-	{Hash: 2355910937, Block: 1385, Properties: 2425},
+	{Hash: 2355910937, Block: 1385, Properties: 3261},
 }

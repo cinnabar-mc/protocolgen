@@ -9,6 +9,6 @@ var OrangeWoolDoubleSlab = Block{
 }
 
 var orangeWoolDoubleSlabStates = [...]State{
-	{Hash: 1608083206, Block: 304, Properties: 68},
-	{Hash: 3461510543, Block: 304, Properties: 68},
+	{Hash: 1608083206, Block: 304, Properties: 1374},
+	{Hash: 3461510543, Block: 304, Properties: 1374},
 }

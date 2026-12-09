@@ -9,5 +9,5 @@ var HardGlass = Block{
 }
 
 var hardGlassStates = [...]State{
-	{Hash: 3520074809, Block: 658, Properties: 2015},
+	{Hash: 3520074809, Block: 658, Properties: 2746},
 }

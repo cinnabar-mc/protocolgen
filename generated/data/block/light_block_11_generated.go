@@ -9,5 +9,5 @@ var LightBlock11 = Block{
 }
 
 var lightBlock11States = [...]State{
-	{Hash: 3103774540, Block: 1001, Properties: 2921},
+	{Hash: 3103774540, Block: 1001, Properties: 3993},
 }

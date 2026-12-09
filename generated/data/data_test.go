@@ -107,24 +107,19 @@ func TestModulePath(t *testing.T) {
 	}
 }
 
-// TestNativePaletteCoverage keeps unmatched states distinct from known empty shapes.
+// TestNativePaletteCoverage requires measured geometry for every vanilla state.
 func TestNativePaletteCoverage(t *testing.T) {
-	unavailable := 0
 	for i := range block.StateCount() {
 		state, _ := block.StateAt(i)
 		properties, _ := block.PropertiesAt(state.Properties)
-		if properties.SupplementalPropertiesAvailable {
-			continue
+		if !properties.SupplementalPropertiesAvailable {
+			t.Errorf("native state %d has no supplemental properties", i)
 		}
-		unavailable++
-		if _, ok := block.Shape(properties.CollisionShape); ok {
-			t.Fatalf("unmatched native state %d has guessed supplemental collision", i)
+		if _, ok := block.Shape(properties.CollisionShape); !ok {
+			t.Errorf("native state %d has no collision shape", i)
 		}
-		if _, ok := block.Shape(properties.OutlineShape); ok {
-			t.Fatalf("unmatched native state %d has guessed supplemental outline", i)
+		if _, ok := block.Shape(properties.OutlineShape); !ok {
+			t.Errorf("native state %d has no outline shape", i)
 		}
-	}
-	if block.StateCount() != 25047 || unavailable != 1139 {
-		t.Fatalf("native state coverage = %d total, %d unavailable", block.StateCount(), unavailable)
 	}
 }

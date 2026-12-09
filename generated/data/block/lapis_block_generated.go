@@ -9,5 +9,5 @@ var LapisBlock = Block{
 }
 
 var lapisBlockStates = [...]State{
-	{Hash: 78929077, Block: 496, Properties: 1632},
+	{Hash: 78929077, Block: 496, Properties: 2251},
 }

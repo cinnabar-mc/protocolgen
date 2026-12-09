@@ -9,16 +9,16 @@ var DetectorRail = Block{
 }
 
 var detectorRailStates = [...]State{
-	{Hash: 2297846613, Block: 451, Properties: 609},
-	{Hash: 2359321436, Block: 451, Properties: 609},
-	{Hash: 2174896967, Block: 451, Properties: 610},
-	{Hash: 2236371790, Block: 451, Properties: 610},
-	{Hash: 2543745905, Block: 451, Properties: 610},
-	{Hash: 2605220728, Block: 451, Properties: 610},
-	{Hash: 3070142316, Block: 451, Properties: 609},
-	{Hash: 3008667493, Block: 451, Properties: 609},
-	{Hash: 2947192670, Block: 451, Properties: 610},
-	{Hash: 2885717847, Block: 451, Properties: 610},
-	{Hash: 3316041608, Block: 451, Properties: 610},
-	{Hash: 3254566785, Block: 451, Properties: 610},
+	{Hash: 2297846613, Block: 451, Properties: 680},
+	{Hash: 2359321436, Block: 451, Properties: 680},
+	{Hash: 2174896967, Block: 451, Properties: 681},
+	{Hash: 2236371790, Block: 451, Properties: 681},
+	{Hash: 2543745905, Block: 451, Properties: 681},
+	{Hash: 2605220728, Block: 451, Properties: 681},
+	{Hash: 3070142316, Block: 451, Properties: 680},
+	{Hash: 3008667493, Block: 451, Properties: 680},
+	{Hash: 2947192670, Block: 451, Properties: 681},
+	{Hash: 2885717847, Block: 451, Properties: 681},
+	{Hash: 3316041608, Block: 451, Properties: 681},
+	{Hash: 3254566785, Block: 451, Properties: 681},
 }

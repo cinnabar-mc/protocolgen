@@ -9,10 +9,10 @@ var GreenGlazedTerracotta = Block{
 }
 
 var greenGlazedTerracottaStates = [...]State{
-	{Hash: 2457165216, Block: 1039, Properties: 2994},
-	{Hash: 2395690393, Block: 1039, Properties: 2994},
-	{Hash: 2334215570, Block: 1039, Properties: 2994},
-	{Hash: 2272740747, Block: 1039, Properties: 2994},
-	{Hash: 2211265924, Block: 1039, Properties: 2994},
-	{Hash: 2149791101, Block: 1039, Properties: 2994},
+	{Hash: 2457165216, Block: 1039, Properties: 4066},
+	{Hash: 2395690393, Block: 1039, Properties: 4066},
+	{Hash: 2334215570, Block: 1039, Properties: 4066},
+	{Hash: 2272740747, Block: 1039, Properties: 4066},
+	{Hash: 2211265924, Block: 1039, Properties: 4066},
+	{Hash: 2149791101, Block: 1039, Properties: 4066},
 }

@@ -9,8 +9,8 @@ var CompoundCreator = Block{
 }
 
 var compoundCreatorStates = [...]State{
-	{Hash: 869977194, Block: 411, Properties: 1500},
-	{Hash: 808502371, Block: 411, Properties: 1500},
-	{Hash: 992926840, Block: 411, Properties: 1500},
-	{Hash: 931452017, Block: 411, Properties: 1500},
+	{Hash: 869977194, Block: 411, Properties: 2106},
+	{Hash: 808502371, Block: 411, Properties: 2106},
+	{Hash: 992926840, Block: 411, Properties: 2106},
+	{Hash: 931452017, Block: 411, Properties: 2106},
 }

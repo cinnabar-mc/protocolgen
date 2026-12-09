@@ -9,5 +9,5 @@ var RedConcretePowder = Block{
 }
 
 var redConcretePowderStates = [...]State{
-	{Hash: 409760431, Block: 1178, Properties: 3340},
+	{Hash: 409760431, Block: 1178, Properties: 4460},
 }

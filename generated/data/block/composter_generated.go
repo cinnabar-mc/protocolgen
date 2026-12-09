@@ -9,13 +9,13 @@ var Composter = Block{
 }
 
 var composterStates = [...]State{
-	{Hash: 787090290, Block: 748, Properties: 2239},
-	{Hash: 725615467, Block: 748, Properties: 2240},
-	{Hash: 910039936, Block: 748, Properties: 2241},
-	{Hash: 848565113, Block: 748, Properties: 2242},
-	{Hash: 541190998, Block: 748, Properties: 2243},
-	{Hash: 479716175, Block: 748, Properties: 2244},
-	{Hash: 664140644, Block: 748, Properties: 2245},
-	{Hash: 602665821, Block: 748, Properties: 2246},
-	{Hash: 295291706, Block: 748, Properties: 2246},
+	{Hash: 787090290, Block: 748, Properties: 3075},
+	{Hash: 725615467, Block: 748, Properties: 3076},
+	{Hash: 910039936, Block: 748, Properties: 3077},
+	{Hash: 848565113, Block: 748, Properties: 3078},
+	{Hash: 541190998, Block: 748, Properties: 3079},
+	{Hash: 479716175, Block: 748, Properties: 3080},
+	{Hash: 664140644, Block: 748, Properties: 3081},
+	{Hash: 602665821, Block: 748, Properties: 3082},
+	{Hash: 295291706, Block: 748, Properties: 3082},
 }

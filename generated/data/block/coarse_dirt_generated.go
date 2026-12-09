@@ -9,5 +9,5 @@ var CoarseDirt = Block{
 }
 
 var coarseDirtStates = [...]State{
-	{Hash: 1884368513, Block: 584, Properties: 1866},
+	{Hash: 1884368513, Block: 584, Properties: 2588},
 }

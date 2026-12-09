@@ -9,10 +9,10 @@ var BirchWallSign = Block{
 }
 
 var birchWallSignStates = [...]State{
-	{Hash: 1314747092, Block: 1088, Properties: 3102},
-	{Hash: 1253272269, Block: 1088, Properties: 3102},
-	{Hash: 1191797446, Block: 1088, Properties: 3103},
-	{Hash: 1130322623, Block: 1088, Properties: 3104},
-	{Hash: 1560646384, Block: 1088, Properties: 3105},
-	{Hash: 1499171561, Block: 1088, Properties: 3106},
+	{Hash: 1314747092, Block: 1088, Properties: 4179},
+	{Hash: 1253272269, Block: 1088, Properties: 4179},
+	{Hash: 1191797446, Block: 1088, Properties: 4180},
+	{Hash: 1130322623, Block: 1088, Properties: 4181},
+	{Hash: 1560646384, Block: 1088, Properties: 4182},
+	{Hash: 1499171561, Block: 1088, Properties: 4183},
 }

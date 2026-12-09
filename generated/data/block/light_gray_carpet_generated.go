@@ -9,5 +9,5 @@ var LightGrayCarpet = Block{
 }
 
 var lightGrayCarpetStates = [...]State{
-	{Hash: 1344176194, Block: 1494, Properties: 3765},
+	{Hash: 1344176194, Block: 1494, Properties: 5025},
 }

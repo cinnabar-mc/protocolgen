@@ -9,5 +9,5 @@ var FireflyBush = Block{
 }
 
 var fireflyBushStates = [...]State{
-	{Hash: 329484357, Block: 110, Properties: 535},
+	{Hash: 329484357, Block: 110, Properties: 604},
 }

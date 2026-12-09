@@ -5,12 +5,12 @@ package block
 // BrittleIce is the generated definition for minecraft:brittle_ice.
 var BrittleIce = Block{
 	Name:           "minecraft:brittle_ice",
-	TranslationKey: "",
+	TranslationKey: "tile.brittle_ice.name",
 }
 
 var brittleIceStates = [...]State{
-	{Hash: 3818012801, Block: 611, Properties: 1919},
-	{Hash: 3879487624, Block: 611, Properties: 1919},
-	{Hash: 3695063155, Block: 611, Properties: 1919},
-	{Hash: 3756537978, Block: 611, Properties: 1919},
+	{Hash: 3818012801, Block: 611, Properties: 2642},
+	{Hash: 3879487624, Block: 611, Properties: 2642},
+	{Hash: 3695063155, Block: 611, Properties: 2642},
+	{Hash: 3756537978, Block: 611, Properties: 2642},
 }

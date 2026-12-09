@@ -9,5 +9,5 @@ var ChiseledNetherBricks = Block{
 }
 
 var chiseledNetherBricksStates = [...]State{
-	{Hash: 2476690620, Block: 1175, Properties: 222},
+	{Hash: 2476690620, Block: 1175, Properties: 255},
 }

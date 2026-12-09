@@ -9,5 +9,5 @@ var DarkPrismarine = Block{
 }
 
 var darkPrismarineStates = [...]State{
-	{Hash: 2379235463, Block: 554, Properties: 537},
+	{Hash: 2379235463, Block: 554, Properties: 606},
 }

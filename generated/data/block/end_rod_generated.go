@@ -9,10 +9,10 @@ var EndRod = Block{
 }
 
 var endRodStates = [...]State{
-	{Hash: 617576502, Block: 854, Properties: 2577},
-	{Hash: 556101679, Block: 854, Properties: 2577},
-	{Hash: 740526148, Block: 854, Properties: 2578},
-	{Hash: 679051325, Block: 854, Properties: 2578},
-	{Hash: 863475794, Block: 854, Properties: 2579},
-	{Hash: 802000971, Block: 854, Properties: 2579},
+	{Hash: 617576502, Block: 854, Properties: 3510},
+	{Hash: 556101679, Block: 854, Properties: 3510},
+	{Hash: 740526148, Block: 854, Properties: 3511},
+	{Hash: 679051325, Block: 854, Properties: 3511},
+	{Hash: 863475794, Block: 854, Properties: 3512},
+	{Hash: 802000971, Block: 854, Properties: 3512},
 }

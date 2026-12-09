@@ -9,7 +9,7 @@ var CherryLog = Block{
 }
 
 var cherryLogStates = [...]State{
-	{Hash: 3302338998, Block: 1183, Properties: 1819},
-	{Hash: 62678273, Block: 1183, Properties: 3285},
-	{Hash: 2247032427, Block: 1183, Properties: 3285},
+	{Hash: 3302338998, Block: 1183, Properties: 2542},
+	{Hash: 62678273, Block: 1183, Properties: 4400},
+	{Hash: 2247032427, Block: 1183, Properties: 4400},
 }

@@ -9,5 +9,5 @@ var ClosedEyeblossom = Block{
 }
 
 var closedEyeblossomStates = [...]State{
-	{Hash: 2018094267, Block: 1073, Properties: 3032},
+	{Hash: 2018094267, Block: 1073, Properties: 4106},
 }

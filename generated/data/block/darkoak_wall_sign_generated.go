@@ -9,10 +9,10 @@ var DarkoakWallSign = Block{
 }
 
 var darkoakWallSignStates = [...]State{
-	{Hash: 2271800461, Block: 727, Properties: 2186},
-	{Hash: 2333275284, Block: 727, Properties: 2186},
-	{Hash: 2148850815, Block: 727, Properties: 2187},
-	{Hash: 2210325638, Block: 727, Properties: 2188},
-	{Hash: 2517699753, Block: 727, Properties: 2189},
-	{Hash: 2579174576, Block: 727, Properties: 2190},
+	{Hash: 2271800461, Block: 727, Properties: 2990},
+	{Hash: 2333275284, Block: 727, Properties: 2990},
+	{Hash: 2148850815, Block: 727, Properties: 2991},
+	{Hash: 2210325638, Block: 727, Properties: 2992},
+	{Hash: 2517699753, Block: 727, Properties: 2993},
+	{Hash: 2579174576, Block: 727, Properties: 2994},
 }

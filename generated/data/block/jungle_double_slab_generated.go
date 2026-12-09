@@ -9,6 +9,6 @@ var JungleDoubleSlab = Block{
 }
 
 var jungleDoubleSlabStates = [...]State{
-	{Hash: 68646848, Block: 1298, Properties: 2995},
-	{Hash: 310626877, Block: 1298, Properties: 2995},
+	{Hash: 68646848, Block: 1298, Properties: 4067},
+	{Hash: 310626877, Block: 1298, Properties: 4067},
 }

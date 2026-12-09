@@ -9,5 +9,5 @@ var WhiteWool = Block{
 }
 
 var whiteWoolStates = [...]State{
-	{Hash: 2425811598, Block: 741, Properties: 2234},
+	{Hash: 2425811598, Block: 741, Properties: 3038},
 }

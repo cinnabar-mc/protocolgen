@@ -9,5 +9,5 @@ var AzureBluet = Block{
 }
 
 var azureBluetStates = [...]State{
-	{Hash: 2667808960, Block: 50, Properties: 220},
+	{Hash: 2667808960, Block: 50, Properties: 253},
 }

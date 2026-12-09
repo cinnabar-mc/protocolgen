@@ -9,5 +9,5 @@ var CryingObsidian = Block{
 }
 
 var cryingObsidianStates = [...]State{
-	{Hash: 1581112104, Block: 1071, Properties: 3030},
+	{Hash: 1581112104, Block: 1071, Properties: 4104},
 }

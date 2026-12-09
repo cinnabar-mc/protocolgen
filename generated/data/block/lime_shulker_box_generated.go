@@ -9,5 +9,5 @@ var LimeShulkerBox = Block{
 }
 
 var limeShulkerBoxStates = [...]State{
-	{Hash: 2863298633, Block: 135, Properties: 601},
+	{Hash: 2863298633, Block: 135, Properties: 672},
 }

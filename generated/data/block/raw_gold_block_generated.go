@@ -9,5 +9,5 @@ var RawGoldBlock = Block{
 }
 
 var rawGoldBlockStates = [...]State{
-	{Hash: 2168005678, Block: 159, Properties: 687},
+	{Hash: 2168005678, Block: 159, Properties: 761},
 }

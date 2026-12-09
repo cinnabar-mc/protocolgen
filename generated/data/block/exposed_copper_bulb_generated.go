@@ -9,8 +9,8 @@ var ExposedCopperBulb = Block{
 }
 
 var exposedCopperBulbStates = [...]State{
-	{Hash: 2261349451, Block: 957, Properties: 497},
-	{Hash: 4283054986, Block: 957, Properties: 1591},
-	{Hash: 1206042880, Block: 957, Properties: 497},
-	{Hash: 1043394261, Block: 957, Properties: 1591},
+	{Hash: 2261349451, Block: 957, Properties: 566},
+	{Hash: 4283054986, Block: 957, Properties: 2208},
+	{Hash: 1206042880, Block: 957, Properties: 566},
+	{Hash: 1043394261, Block: 957, Properties: 2208},
 }

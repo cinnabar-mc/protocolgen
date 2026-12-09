@@ -9,12 +9,12 @@ var SuspiciousSand = Block{
 }
 
 var suspiciousSandStates = [...]State{
-	{Hash: 1099051358, Block: 308, Properties: 1195},
-	{Hash: 2154357929, Block: 308, Properties: 1195},
-	{Hash: 1176712705, Block: 308, Properties: 1195},
-	{Hash: 121406134, Block: 308, Properties: 1195},
-	{Hash: 447688324, Block: 308, Properties: 1195},
-	{Hash: 1502994895, Block: 308, Properties: 1195},
-	{Hash: 2395835495, Block: 308, Properties: 1195},
-	{Hash: 1340528924, Block: 308, Properties: 1195},
+	{Hash: 1099051358, Block: 308, Properties: 1377},
+	{Hash: 2154357929, Block: 308, Properties: 1377},
+	{Hash: 1176712705, Block: 308, Properties: 1377},
+	{Hash: 121406134, Block: 308, Properties: 1377},
+	{Hash: 447688324, Block: 308, Properties: 1377},
+	{Hash: 1502994895, Block: 308, Properties: 1377},
+	{Hash: 2395835495, Block: 308, Properties: 1377},
+	{Hash: 1340528924, Block: 308, Properties: 1377},
 }

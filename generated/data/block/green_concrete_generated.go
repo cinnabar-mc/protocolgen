@@ -9,5 +9,5 @@ var GreenConcrete = Block{
 }
 
 var greenConcreteStates = [...]State{
-	{Hash: 1381373594, Block: 856, Properties: 2581},
+	{Hash: 1381373594, Block: 856, Properties: 3514},
 }

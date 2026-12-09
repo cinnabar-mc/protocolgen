@@ -9,5 +9,5 @@ var NetherSprouts = Block{
 }
 
 var netherSproutsStates = [...]State{
-	{Hash: 3713025338, Block: 1004, Properties: 2924},
+	{Hash: 3713025338, Block: 1004, Properties: 3996},
 }

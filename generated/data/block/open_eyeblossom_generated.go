@@ -9,5 +9,5 @@ var OpenEyeblossom = Block{
 }
 
 var openEyeblossomStates = [...]State{
-	{Hash: 2251250685, Block: 175, Properties: 772},
+	{Hash: 2251250685, Block: 175, Properties: 846},
 }

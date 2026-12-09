@@ -9,6 +9,6 @@ var SmoothQuartzSlab = Block{
 }
 
 var smoothQuartzSlabStates = [...]State{
-	{Hash: 2616992851, Block: 1287, Properties: 3018},
-	{Hash: 3317109836, Block: 1287, Properties: 3019},
+	{Hash: 2616992851, Block: 1287, Properties: 4090},
+	{Hash: 3317109836, Block: 1287, Properties: 4091},
 }

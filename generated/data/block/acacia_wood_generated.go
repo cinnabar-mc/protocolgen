@@ -9,7 +9,7 @@ var AcaciaWood = Block{
 }
 
 var acaciaWoodStates = [...]State{
-	{Hash: 1923429817, Block: 1091, Properties: 534},
-	{Hash: 868123246, Block: 1091, Properties: 534},
-	{Hash: 3052477400, Block: 1091, Properties: 534},
+	{Hash: 1923429817, Block: 1091, Properties: 603},
+	{Hash: 868123246, Block: 1091, Properties: 603},
+	{Hash: 3052477400, Block: 1091, Properties: 603},
 }

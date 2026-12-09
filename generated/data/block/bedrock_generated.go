@@ -9,6 +9,6 @@ var Bedrock = Block{
 }
 
 var bedrockStates = [...]State{
-	{Hash: 4121722107, Block: 1115, Properties: 3237},
-	{Hash: 3066415536, Block: 1115, Properties: 3237},
+	{Hash: 4121722107, Block: 1115, Properties: 4320},
+	{Hash: 3066415536, Block: 1115, Properties: 4320},
 }

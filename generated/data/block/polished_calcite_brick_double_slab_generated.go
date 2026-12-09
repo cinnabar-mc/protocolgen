@@ -5,10 +5,10 @@ package block
 // PolishedCalciteBrickDoubleSlab is the generated definition for minecraft:polished_calcite_brick_double_slab.
 var PolishedCalciteBrickDoubleSlab = Block{
 	Name:           "minecraft:polished_calcite_brick_double_slab",
-	TranslationKey: "",
+	TranslationKey: "tile.polished_calcite_brick_double_slab.name",
 }
 
 var polishedCalciteBrickDoubleSlabStates = [...]State{
-	{Hash: 411729865, Block: 1177, Properties: 2153},
-	{Hash: 3955569134, Block: 1177, Properties: 2153},
+	{Hash: 411729865, Block: 1177, Properties: 427},
+	{Hash: 3955569134, Block: 1177, Properties: 427},
 }

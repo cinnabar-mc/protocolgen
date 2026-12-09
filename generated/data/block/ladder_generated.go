@@ -9,10 +9,10 @@ var Ladder = Block{
 }
 
 var ladderStates = [...]State{
-	{Hash: 1540239144, Block: 1497, Properties: 3768},
-	{Hash: 1478764321, Block: 1497, Properties: 3768},
-	{Hash: 1417289498, Block: 1497, Properties: 3769},
-	{Hash: 1355814675, Block: 1497, Properties: 3770},
-	{Hash: 1294339852, Block: 1497, Properties: 3771},
-	{Hash: 1232865029, Block: 1497, Properties: 3772},
+	{Hash: 1540239144, Block: 1497, Properties: 5028},
+	{Hash: 1478764321, Block: 1497, Properties: 5028},
+	{Hash: 1417289498, Block: 1497, Properties: 5029},
+	{Hash: 1355814675, Block: 1497, Properties: 5030},
+	{Hash: 1294339852, Block: 1497, Properties: 5031},
+	{Hash: 1232865029, Block: 1497, Properties: 5032},
 }

@@ -9,6 +9,6 @@ var WaxedWeatheredDoubleCutCopperSlab = Block{
 }
 
 var waxedWeatheredDoubleCutCopperSlabStates = [...]State{
-	{Hash: 991864649, Block: 641, Properties: 602},
-	{Hash: 635533422, Block: 641, Properties: 602},
+	{Hash: 991864649, Block: 641, Properties: 673},
+	{Hash: 635533422, Block: 641, Properties: 673},
 }

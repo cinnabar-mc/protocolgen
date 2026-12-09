@@ -9,5 +9,5 @@ var Gravel = Block{
 }
 
 var gravelStates = [...]State{
-	{Hash: 1529044762, Block: 1501, Properties: 3775},
+	{Hash: 1529044762, Block: 1501, Properties: 5035},
 }

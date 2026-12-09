@@ -9,16 +9,16 @@ var Cocoa = Block{
 }
 
 var cocoaStates = [...]State{
-	{Hash: 3691586283, Block: 1016, Properties: 2931},
-	{Hash: 3753061106, Block: 1016, Properties: 2932},
-	{Hash: 3814535929, Block: 1016, Properties: 2933},
-	{Hash: 3876010752, Block: 1016, Properties: 2934},
-	{Hash: 4012506762, Block: 1016, Properties: 2935},
-	{Hash: 3951031939, Block: 1016, Properties: 2936},
-	{Hash: 4135456408, Block: 1016, Properties: 2937},
-	{Hash: 4073981585, Block: 1016, Properties: 2938},
-	{Hash: 1338622589, Block: 1016, Properties: 2939},
-	{Hash: 1400097412, Block: 1016, Properties: 2940},
-	{Hash: 1215672943, Block: 1016, Properties: 2941},
-	{Hash: 1277147766, Block: 1016, Properties: 2942},
+	{Hash: 3691586283, Block: 1016, Properties: 4003},
+	{Hash: 3753061106, Block: 1016, Properties: 4004},
+	{Hash: 3814535929, Block: 1016, Properties: 4005},
+	{Hash: 3876010752, Block: 1016, Properties: 4006},
+	{Hash: 4012506762, Block: 1016, Properties: 4007},
+	{Hash: 3951031939, Block: 1016, Properties: 4008},
+	{Hash: 4135456408, Block: 1016, Properties: 4009},
+	{Hash: 4073981585, Block: 1016, Properties: 4010},
+	{Hash: 1338622589, Block: 1016, Properties: 4011},
+	{Hash: 1400097412, Block: 1016, Properties: 4012},
+	{Hash: 1215672943, Block: 1016, Properties: 4013},
+	{Hash: 1277147766, Block: 1016, Properties: 4014},
 }

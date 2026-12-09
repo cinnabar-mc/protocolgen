@@ -9,5 +9,5 @@ var SmithingTable = Block{
 }
 
 var smithingTableStates = [...]State{
-	{Hash: 3439420253, Block: 394, Properties: 1485},
+	{Hash: 3439420253, Block: 394, Properties: 1995},
 }

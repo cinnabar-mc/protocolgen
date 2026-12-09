@@ -9,5 +9,5 @@ var LitDeepslateRedstoneOre = Block{
 }
 
 var litDeepslateRedstoneOreStates = [...]State{
-	{Hash: 3255417052, Block: 1303, Properties: 3519},
+	{Hash: 3255417052, Block: 1303, Properties: 4745},
 }

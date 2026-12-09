@@ -9,5 +9,5 @@ var LimeWool = Block{
 }
 
 var limeWoolStates = [...]State{
-	{Hash: 1776245615, Block: 885, Properties: 2660},
+	{Hash: 1776245615, Block: 885, Properties: 3657},
 }

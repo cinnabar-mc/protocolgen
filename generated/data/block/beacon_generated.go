@@ -9,5 +9,5 @@ var Beacon = Block{
 }
 
 var beaconStates = [...]State{
-	{Hash: 561914719, Block: 51, Properties: 221},
+	{Hash: 561914719, Block: 51, Properties: 254},
 }

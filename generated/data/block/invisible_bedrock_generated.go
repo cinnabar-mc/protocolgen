@@ -9,5 +9,5 @@ var InvisibleBedrock = Block{
 }
 
 var invisibleBedrockStates = [...]State{
-	{Hash: 1699121088, Block: 287, Properties: 1116},
+	{Hash: 1699121088, Block: 287, Properties: 1264},
 }

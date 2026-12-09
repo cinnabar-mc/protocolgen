@@ -9,5 +9,5 @@ var CyanShulkerBox = Block{
 }
 
 var cyanShulkerBoxStates = [...]State{
-	{Hash: 2220391111, Block: 1120, Properties: 3241},
+	{Hash: 2220391111, Block: 1120, Properties: 4356},
 }

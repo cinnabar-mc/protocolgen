@@ -9,5 +9,5 @@ var CutSandstone = Block{
 }
 
 var cutSandstoneStates = [...]State{
-	{Hash: 297338022, Block: 883, Properties: 1405},
+	{Hash: 297338022, Block: 883, Properties: 1819},
 }

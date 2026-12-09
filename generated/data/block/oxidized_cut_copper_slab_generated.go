@@ -9,6 +9,6 @@ var OxidizedCutCopperSlab = Block{
 }
 
 var oxidizedCutCopperSlabStates = [...]State{
-	{Hash: 407487948, Block: 714, Properties: 985},
-	{Hash: 1566528273, Block: 714, Properties: 986},
+	{Hash: 407487948, Block: 714, Properties: 1092},
+	{Hash: 1566528273, Block: 714, Properties: 1093},
 }

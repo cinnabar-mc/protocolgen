@@ -9,7 +9,7 @@ var ChiseledQuartzBlock = Block{
 }
 
 var chiseledQuartzBlockStates = [...]State{
-	{Hash: 3453104732, Block: 1214, Properties: 1417},
-	{Hash: 213444007, Block: 1214, Properties: 1417},
-	{Hash: 2324057149, Block: 1214, Properties: 1417},
+	{Hash: 3453104732, Block: 1214, Properties: 1863},
+	{Hash: 213444007, Block: 1214, Properties: 1863},
+	{Hash: 2324057149, Block: 1214, Properties: 1863},
 }

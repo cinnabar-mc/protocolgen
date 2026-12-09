@@ -9,6 +9,6 @@ var PolishedDeepslateSlab = Block{
 }
 
 var polishedDeepslateSlabStates = [...]State{
-	{Hash: 808632, Block: 127, Properties: 587},
-	{Hash: 1777554853, Block: 127, Properties: 588},
+	{Hash: 808632, Block: 127, Properties: 658},
+	{Hash: 1777554853, Block: 127, Properties: 659},
 }

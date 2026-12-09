@@ -9,6 +9,6 @@ var PinkWoolSlab = Block{
 }
 
 var pinkWoolSlabStates = [...]State{
-	{Hash: 2298748695, Block: 285, Properties: 964},
-	{Hash: 2294677736, Block: 285, Properties: 965},
+	{Hash: 2298748695, Block: 285, Properties: 1262},
+	{Hash: 2294677736, Block: 285, Properties: 1263},
 }

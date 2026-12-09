@@ -9,5 +9,5 @@ var Shroomlight = Block{
 }
 
 var shroomlightStates = [...]State{
-	{Hash: 2341039404, Block: 692, Properties: 2116},
+	{Hash: 2341039404, Block: 692, Properties: 2917},
 }

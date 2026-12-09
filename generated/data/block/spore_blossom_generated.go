@@ -9,5 +9,5 @@ var SporeBlossom = Block{
 }
 
 var sporeBlossomStates = [...]State{
-	{Hash: 481848731, Block: 1215, Properties: 3402},
+	{Hash: 481848731, Block: 1215, Properties: 4522},
 }

@@ -9,7 +9,7 @@ var StrippedAcaciaLog = Block{
 }
 
 var strippedAcaciaLogStates = [...]State{
-	{Hash: 1367858272, Block: 838, Properties: 1744},
-	{Hash: 2423164843, Block: 838, Properties: 1744},
-	{Hash: 238810689, Block: 838, Properties: 1744},
+	{Hash: 1367858272, Block: 838, Properties: 2401},
+	{Hash: 2423164843, Block: 838, Properties: 2401},
+	{Hash: 238810689, Block: 838, Properties: 2401},
 }

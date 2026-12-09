@@ -9,5 +9,5 @@ var MossyCobblestone = Block{
 }
 
 var mossyCobblestoneStates = [...]State{
-	{Hash: 3559692030, Block: 99, Properties: 482},
+	{Hash: 3559692030, Block: 99, Properties: 551},
 }

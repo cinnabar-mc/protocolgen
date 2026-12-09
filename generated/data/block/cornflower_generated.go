@@ -9,5 +9,5 @@ var Cornflower = Block{
 }
 
 var cornflowerStates = [...]State{
-	{Hash: 3233502840, Block: 694, Properties: 220},
+	{Hash: 3233502840, Block: 694, Properties: 253},
 }

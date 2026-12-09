@@ -9,5 +9,5 @@ var EndStone = Block{
 }
 
 var endStoneStates = [...]State{
-	{Hash: 3041101143, Block: 427, Properties: 578},
+	{Hash: 3041101143, Block: 427, Properties: 647},
 }

@@ -9,8 +9,8 @@ var CherryLeaves = Block{
 }
 
 var cherryLeavesStates = [...]State{
-	{Hash: 1895459964, Block: 827, Properties: 2534},
-	{Hash: 2950766535, Block: 827, Properties: 2534},
-	{Hash: 3219983471, Block: 827, Properties: 2534},
-	{Hash: 2164676900, Block: 827, Properties: 2534},
+	{Hash: 1895459964, Block: 827, Properties: 3434},
+	{Hash: 2950766535, Block: 827, Properties: 3434},
+	{Hash: 3219983471, Block: 827, Properties: 3434},
+	{Hash: 2164676900, Block: 827, Properties: 3434},
 }

@@ -9,8 +9,8 @@ var SpruceLeaves = Block{
 }
 
 var spruceLeavesStates = [...]State{
-	{Hash: 1404704691, Block: 566, Properties: 1812},
-	{Hash: 349398120, Block: 566, Properties: 1812},
-	{Hash: 4132709088, Block: 566, Properties: 1812},
-	{Hash: 893048363, Block: 566, Properties: 1812},
+	{Hash: 1404704691, Block: 566, Properties: 2535},
+	{Hash: 349398120, Block: 566, Properties: 2535},
+	{Hash: 4132709088, Block: 566, Properties: 2535},
+	{Hash: 893048363, Block: 566, Properties: 2535},
 }

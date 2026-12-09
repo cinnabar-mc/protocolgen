@@ -9,5 +9,5 @@ var RedTulip = Block{
 }
 
 var redTulipStates = [...]State{
-	{Hash: 3751690758, Block: 1256, Properties: 220},
+	{Hash: 3751690758, Block: 1256, Properties: 253},
 }

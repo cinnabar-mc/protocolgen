@@ -9,5 +9,5 @@ var ChemicalHeat = Block{
 }
 
 var chemicalHeatStates = [...]State{
-	{Hash: 640009779, Block: 1257, Properties: 3484},
+	{Hash: 640009779, Block: 1257, Properties: 4675},
 }

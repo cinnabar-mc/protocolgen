@@ -9,5 +9,5 @@ var FrogSpawn = Block{
 }
 
 var frogSpawnStates = [...]State{
-	{Hash: 2644233285, Block: 567, Properties: 1813},
+	{Hash: 2644233285, Block: 567, Properties: 2536},
 }

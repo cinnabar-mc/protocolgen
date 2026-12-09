@@ -9,6 +9,6 @@ var JungleSapling = Block{
 }
 
 var jungleSaplingStates = [...]State{
-	{Hash: 1950376030, Block: 893, Properties: 737},
-	{Hash: 3005682601, Block: 893, Properties: 737},
+	{Hash: 1950376030, Block: 893, Properties: 811},
+	{Hash: 3005682601, Block: 893, Properties: 811},
 }

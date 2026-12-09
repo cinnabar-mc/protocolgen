@@ -9,5 +9,5 @@ var HardGrayStainedGlass = Block{
 }
 
 var hardGrayStainedGlassStates = [...]State{
-	{Hash: 2905671975, Block: 114, Properties: 570},
+	{Hash: 2905671975, Block: 114, Properties: 639},
 }

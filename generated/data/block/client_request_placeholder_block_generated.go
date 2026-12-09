@@ -9,5 +9,5 @@ var ClientRequestPlaceholderBlock = Block{
 }
 
 var clientRequestPlaceholderBlockStates = [...]State{
-	{Hash: 2337069118, Block: 501, Properties: 1634},
+	{Hash: 2337069118, Block: 501, Properties: 2253},
 }

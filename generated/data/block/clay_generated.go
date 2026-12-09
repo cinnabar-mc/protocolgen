@@ -9,5 +9,5 @@ var Clay = Block{
 }
 
 var clayStates = [...]State{
-	{Hash: 666874214, Block: 1150, Properties: 3286},
+	{Hash: 666874214, Block: 1150, Properties: 4401},
 }

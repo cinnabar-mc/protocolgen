@@ -9,8 +9,8 @@ var BirchLeaves = Block{
 }
 
 var birchLeavesStates = [...]State{
-	{Hash: 1740500456, Block: 455, Properties: 1574},
-	{Hash: 2795807027, Block: 455, Properties: 1574},
-	{Hash: 3798111803, Block: 455, Properties: 1574},
-	{Hash: 2742805232, Block: 455, Properties: 1574},
+	{Hash: 1740500456, Block: 455, Properties: 2185},
+	{Hash: 2795807027, Block: 455, Properties: 2185},
+	{Hash: 3798111803, Block: 455, Properties: 2185},
+	{Hash: 2742805232, Block: 455, Properties: 2185},
 }

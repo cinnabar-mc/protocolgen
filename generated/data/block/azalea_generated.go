@@ -9,5 +9,5 @@ var Azalea = Block{
 }
 
 var azaleaStates = [...]State{
-	{Hash: 3563509743, Block: 1085, Properties: 2250},
+	{Hash: 3563509743, Block: 1085, Properties: 3086},
 }

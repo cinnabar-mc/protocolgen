@@ -5,9 +5,9 @@ package block
 // SnowBricks is the generated definition for minecraft:snow_bricks.
 var SnowBricks = Block{
 	Name:           "minecraft:snow_bricks",
-	TranslationKey: "",
+	TranslationKey: "tile.snow_bricks.name",
 }
 
 var snowBricksStates = [...]State{
-	{Hash: 750712402, Block: 144, Properties: 626},
+	{Hash: 750712402, Block: 144, Properties: 698},
 }

@@ -9,5 +9,5 @@ var Lodestone = Block{
 }
 
 var lodestoneStates = [...]State{
-	{Hash: 2349326407, Block: 1489, Properties: 3763},
+	{Hash: 2349326407, Block: 1489, Properties: 5023},
 }

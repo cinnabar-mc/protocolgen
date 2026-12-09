@@ -9,10 +9,10 @@ var ChorusFlower = Block{
 }
 
 var chorusFlowerStates = [...]State{
-	{Hash: 1448507239, Block: 585, Properties: 1867},
-	{Hash: 1509982062, Block: 585, Properties: 1867},
-	{Hash: 1571456885, Block: 585, Properties: 1867},
-	{Hash: 1632931708, Block: 585, Properties: 1867},
-	{Hash: 1694406531, Block: 585, Properties: 1867},
-	{Hash: 1755881354, Block: 585, Properties: 1867},
+	{Hash: 1448507239, Block: 585, Properties: 2589},
+	{Hash: 1509982062, Block: 585, Properties: 2589},
+	{Hash: 1571456885, Block: 585, Properties: 2589},
+	{Hash: 1632931708, Block: 585, Properties: 2589},
+	{Hash: 1694406531, Block: 585, Properties: 2589},
+	{Hash: 1755881354, Block: 585, Properties: 2589},
 }

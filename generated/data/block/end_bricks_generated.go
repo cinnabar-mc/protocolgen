@@ -9,5 +9,5 @@ var EndBricks = Block{
 }
 
 var endBricksStates = [...]State{
-	{Hash: 2704849983, Block: 118, Properties: 578},
+	{Hash: 2704849983, Block: 118, Properties: 647},
 }

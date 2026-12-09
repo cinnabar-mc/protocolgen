@@ -9,10 +9,10 @@ var ColoredTorchBlue = Block{
 }
 
 var coloredTorchBlueStates = [...]State{
-	{Hash: 2557377635, Block: 527, Properties: 1027},
-	{Hash: 1340294207, Block: 527, Properties: 1028},
-	{Hash: 3545849861, Block: 527, Properties: 1029},
-	{Hash: 1578666424, Block: 527, Properties: 1030},
-	{Hash: 683867630, Block: 527, Properties: 1031},
-	{Hash: 140798654, Block: 527, Properties: 1027},
+	{Hash: 2557377635, Block: 527, Properties: 1134},
+	{Hash: 1340294207, Block: 527, Properties: 1135},
+	{Hash: 3545849861, Block: 527, Properties: 1136},
+	{Hash: 1578666424, Block: 527, Properties: 1137},
+	{Hash: 683867630, Block: 527, Properties: 1138},
+	{Hash: 140798654, Block: 527, Properties: 1134},
 }

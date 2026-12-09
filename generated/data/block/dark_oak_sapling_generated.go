@@ -9,6 +9,6 @@ var DarkOakSapling = Block{
 }
 
 var darkOakSaplingStates = [...]State{
-	{Hash: 2265506499, Block: 170, Properties: 737},
-	{Hash: 1210199928, Block: 170, Properties: 737},
+	{Hash: 2265506499, Block: 170, Properties: 811},
+	{Hash: 1210199928, Block: 170, Properties: 811},
 }

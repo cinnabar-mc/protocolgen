@@ -9,12 +9,12 @@ var OrangeCandle = Block{
 }
 
 var orangeCandleStates = [...]State{
-	{Hash: 910120863, Block: 164, Properties: 691},
-	{Hash: 4231888236, Block: 164, Properties: 692},
-	{Hash: 2185439649, Block: 164, Properties: 693},
-	{Hash: 3642261078, Block: 164, Properties: 694},
-	{Hash: 4149781588, Block: 164, Properties: 695},
-	{Hash: 992227511, Block: 164, Properties: 696},
-	{Hash: 1130133078, Block: 164, Properties: 697},
-	{Hash: 402600353, Block: 164, Properties: 698},
+	{Hash: 910120863, Block: 164, Properties: 765},
+	{Hash: 4231888236, Block: 164, Properties: 766},
+	{Hash: 2185439649, Block: 164, Properties: 767},
+	{Hash: 3642261078, Block: 164, Properties: 768},
+	{Hash: 4149781588, Block: 164, Properties: 769},
+	{Hash: 992227511, Block: 164, Properties: 770},
+	{Hash: 1130133078, Block: 164, Properties: 771},
+	{Hash: 402600353, Block: 164, Properties: 772},
 }

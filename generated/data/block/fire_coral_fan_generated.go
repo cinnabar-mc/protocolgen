@@ -9,6 +9,6 @@ var FireCoralFan = Block{
 }
 
 var fireCoralFanStates = [...]State{
-	{Hash: 307997716, Block: 1030, Properties: 427},
-	{Hash: 246522893, Block: 1030, Properties: 427},
+	{Hash: 307997716, Block: 1030, Properties: 465},
+	{Hash: 246522893, Block: 1030, Properties: 465},
 }

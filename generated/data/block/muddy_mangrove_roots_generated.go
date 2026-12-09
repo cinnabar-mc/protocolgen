@@ -9,7 +9,7 @@ var MuddyMangroveRoots = Block{
 }
 
 var muddyMangroveRootsStates = [...]State{
-	{Hash: 3818668831, Block: 143, Properties: 625},
-	{Hash: 2763362260, Block: 143, Properties: 625},
-	{Hash: 579008106, Block: 143, Properties: 625},
+	{Hash: 3818668831, Block: 143, Properties: 697},
+	{Hash: 2763362260, Block: 143, Properties: 697},
+	{Hash: 579008106, Block: 143, Properties: 697},
 }

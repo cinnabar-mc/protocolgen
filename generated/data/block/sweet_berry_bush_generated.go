@@ -9,12 +9,12 @@ var SweetBerryBush = Block{
 }
 
 var sweetBerryBushStates = [...]State{
-	{Hash: 1760306289, Block: 887, Properties: 2661},
-	{Hash: 1821781112, Block: 887, Properties: 2662},
-	{Hash: 1637356643, Block: 887, Properties: 2662},
-	{Hash: 1698831466, Block: 887, Properties: 2662},
-	{Hash: 1514406997, Block: 887, Properties: 2662},
-	{Hash: 1575881820, Block: 887, Properties: 2662},
-	{Hash: 1391457351, Block: 887, Properties: 2662},
-	{Hash: 1452932174, Block: 887, Properties: 2662},
+	{Hash: 1760306289, Block: 887, Properties: 3658},
+	{Hash: 1821781112, Block: 887, Properties: 3659},
+	{Hash: 1637356643, Block: 887, Properties: 3659},
+	{Hash: 1698831466, Block: 887, Properties: 3659},
+	{Hash: 1514406997, Block: 887, Properties: 3659},
+	{Hash: 1575881820, Block: 887, Properties: 3659},
+	{Hash: 1391457351, Block: 887, Properties: 3659},
+	{Hash: 1452932174, Block: 887, Properties: 3659},
 }

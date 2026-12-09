@@ -9,8 +9,8 @@ var TrappedChest = Block{
 }
 
 var trappedChestStates = [...]State{
-	{Hash: 1235022161, Block: 793, Properties: 2433},
-	{Hash: 1655451298, Block: 793, Properties: 2433},
-	{Hash: 828777955, Block: 793, Properties: 2433},
-	{Hash: 3798198968, Block: 793, Properties: 2433},
+	{Hash: 1235022161, Block: 793, Properties: 3301},
+	{Hash: 1655451298, Block: 793, Properties: 3301},
+	{Hash: 828777955, Block: 793, Properties: 3301},
+	{Hash: 3798198968, Block: 793, Properties: 3301},
 }

@@ -9,5 +9,5 @@ var DeadBubbleCoralBlock = Block{
 }
 
 var deadBubbleCoralBlockStates = [...]State{
-	{Hash: 1385671143, Block: 282, Properties: 1091},
+	{Hash: 1385671143, Block: 282, Properties: 1237},
 }

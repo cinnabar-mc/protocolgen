@@ -9,12 +9,12 @@ var SmallDripleafBlock = Block{
 }
 
 var smallDripleafBlockStates = [...]State{
-	{Hash: 2324694387, Block: 531, Properties: 1736},
-	{Hash: 1269387816, Block: 531, Properties: 1736},
-	{Hash: 1494828638, Block: 531, Properties: 1736},
-	{Hash: 2550135209, Block: 531, Properties: 1736},
-	{Hash: 2061851969, Block: 531, Properties: 1736},
-	{Hash: 1006545398, Block: 531, Properties: 1736},
-	{Hash: 15631192, Block: 531, Properties: 1736},
-	{Hash: 1070937763, Block: 531, Properties: 1736},
+	{Hash: 2324694387, Block: 531, Properties: 2393},
+	{Hash: 1269387816, Block: 531, Properties: 2393},
+	{Hash: 1494828638, Block: 531, Properties: 2393},
+	{Hash: 2550135209, Block: 531, Properties: 2393},
+	{Hash: 2061851969, Block: 531, Properties: 2393},
+	{Hash: 1006545398, Block: 531, Properties: 2393},
+	{Hash: 15631192, Block: 531, Properties: 2393},
+	{Hash: 1070937763, Block: 531, Properties: 2393},
 }

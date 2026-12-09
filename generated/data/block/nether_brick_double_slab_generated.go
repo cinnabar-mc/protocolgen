@@ -9,6 +9,6 @@ var NetherBrickDoubleSlab = Block{
 }
 
 var netherBrickDoubleSlabStates = [...]State{
-	{Hash: 445450925, Block: 935, Properties: 222},
-	{Hash: 2931172714, Block: 935, Properties: 222},
+	{Hash: 445450925, Block: 935, Properties: 255},
+	{Hash: 2931172714, Block: 935, Properties: 255},
 }

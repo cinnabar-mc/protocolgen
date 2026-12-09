@@ -5,10 +5,10 @@ package block
 // PackedIceBrickSlab is the generated definition for minecraft:packed_ice_brick_slab.
 var PackedIceBrickSlab = Block{
 	Name:           "minecraft:packed_ice_brick_slab",
-	TranslationKey: "",
+	TranslationKey: "tile.packed_ice_brick_slab.name",
 }
 
 var packedIceBrickSlabStates = [...]State{
-	{Hash: 812575032, Block: 1413, Properties: 3578},
-	{Hash: 2236415269, Block: 1413, Properties: 3578},
+	{Hash: 812575032, Block: 1413, Properties: 4805},
+	{Hash: 2236415269, Block: 1413, Properties: 4806},
 }

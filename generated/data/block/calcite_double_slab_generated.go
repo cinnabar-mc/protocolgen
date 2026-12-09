@@ -5,10 +5,10 @@ package block
 // CalciteDoubleSlab is the generated definition for minecraft:calcite_double_slab.
 var CalciteDoubleSlab = Block{
 	Name:           "minecraft:calcite_double_slab",
-	TranslationKey: "",
+	TranslationKey: "tile.calcite_double_slab.name",
 }
 
 var calciteDoubleSlabStates = [...]State{
-	{Hash: 2665363161, Block: 1438, Properties: 2153},
-	{Hash: 155669598, Block: 1438, Properties: 2153},
+	{Hash: 2665363161, Block: 1438, Properties: 427},
+	{Hash: 155669598, Block: 1438, Properties: 427},
 }

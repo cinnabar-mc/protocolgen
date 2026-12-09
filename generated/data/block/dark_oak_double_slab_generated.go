@@ -9,6 +9,6 @@ var DarkOakDoubleSlab = Block{
 }
 
 var darkOakDoubleSlabStates = [...]State{
-	{Hash: 49624827, Block: 458, Properties: 1312},
-	{Hash: 2762120228, Block: 458, Properties: 1312},
+	{Hash: 49624827, Block: 458, Properties: 1595},
+	{Hash: 2762120228, Block: 458, Properties: 1595},
 }

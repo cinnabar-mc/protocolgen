@@ -9,5 +9,5 @@ var Allow = Block{
 }
 
 var allowStates = [...]State{
-	{Hash: 846081725, Block: 1142, Properties: 3262},
+	{Hash: 846081725, Block: 1142, Properties: 4377},
 }

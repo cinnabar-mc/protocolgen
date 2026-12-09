@@ -9,12 +9,12 @@ var EndPortalFrame = Block{
 }
 
 var endPortalFrameStates = [...]State{
-	{Hash: 4235663451, Block: 917, Properties: 2690},
-	{Hash: 3845983056, Block: 917, Properties: 2690},
-	{Hash: 529626177, Block: 917, Properties: 2690},
-	{Hash: 3411742850, Block: 917, Properties: 2690},
-	{Hash: 3128944080, Block: 917, Properties: 2691},
-	{Hash: 2463362157, Block: 917, Properties: 2691},
-	{Hash: 1432452126, Block: 917, Properties: 2691},
-	{Hash: 3583939399, Block: 917, Properties: 2691},
+	{Hash: 4235663451, Block: 917, Properties: 3721},
+	{Hash: 3845983056, Block: 917, Properties: 3721},
+	{Hash: 529626177, Block: 917, Properties: 3721},
+	{Hash: 3411742850, Block: 917, Properties: 3721},
+	{Hash: 3128944080, Block: 917, Properties: 3722},
+	{Hash: 2463362157, Block: 917, Properties: 3722},
+	{Hash: 1432452126, Block: 917, Properties: 3722},
+	{Hash: 3583939399, Block: 917, Properties: 3722},
 }

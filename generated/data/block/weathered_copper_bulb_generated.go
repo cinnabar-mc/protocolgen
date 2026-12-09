@@ -9,8 +9,8 @@ var WeatheredCopperBulb = Block{
 }
 
 var weatheredCopperBulbStates = [...]State{
-	{Hash: 3033823498, Block: 1280, Properties: 602},
-	{Hash: 1012117963, Block: 1280, Properties: 2536},
-	{Hash: 4089130069, Block: 1280, Properties: 602},
-	{Hash: 4251778688, Block: 1280, Properties: 2536},
+	{Hash: 3033823498, Block: 1280, Properties: 673},
+	{Hash: 1012117963, Block: 1280, Properties: 3436},
+	{Hash: 4089130069, Block: 1280, Properties: 673},
+	{Hash: 4251778688, Block: 1280, Properties: 3436},
 }

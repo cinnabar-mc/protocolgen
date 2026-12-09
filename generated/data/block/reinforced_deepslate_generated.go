@@ -9,5 +9,5 @@ var ReinforcedDeepslate = Block{
 }
 
 var reinforcedDeepslateStates = [...]State{
-	{Hash: 1769900828, Block: 825, Properties: 2533},
+	{Hash: 1769900828, Block: 825, Properties: 3433},
 }

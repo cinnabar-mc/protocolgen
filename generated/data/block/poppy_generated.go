@@ -9,5 +9,5 @@ var Poppy = Block{
 }
 
 var poppyStates = [...]State{
-	{Hash: 3417975282, Block: 398, Properties: 220},
+	{Hash: 3417975282, Block: 398, Properties: 253},
 }

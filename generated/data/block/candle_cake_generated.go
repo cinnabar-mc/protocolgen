@@ -9,6 +9,6 @@ var CandleCake = Block{
 }
 
 var candleCakeStates = [...]State{
-	{Hash: 4013828125, Block: 1292, Properties: 202},
-	{Hash: 2958521554, Block: 1292, Properties: 203},
+	{Hash: 4013828125, Block: 1292, Properties: 234},
+	{Hash: 2958521554, Block: 1292, Properties: 235},
 }

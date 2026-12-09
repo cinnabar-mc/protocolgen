@@ -9,5 +9,5 @@ var TintedGlass = Block{
 }
 
 var tintedGlassStates = [...]State{
-	{Hash: 2136584036, Block: 881, Properties: 2647},
+	{Hash: 2136584036, Block: 881, Properties: 3644},
 }

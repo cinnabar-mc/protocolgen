@@ -9,5 +9,5 @@ var OrangeTulip = Block{
 }
 
 var orangeTulipStates = [...]State{
-	{Hash: 3283491574, Block: 1081, Properties: 220},
+	{Hash: 3283491574, Block: 1081, Properties: 253},
 }

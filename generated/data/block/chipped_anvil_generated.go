@@ -9,8 +9,8 @@ var ChippedAnvil = Block{
 }
 
 var chippedAnvilStates = [...]State{
-	{Hash: 2493044553, Block: 651, Properties: 1995},
-	{Hash: 1804948234, Block: 651, Properties: 1996},
-	{Hash: 1907541867, Block: 651, Properties: 1995},
-	{Hash: 242656704, Block: 651, Properties: 1996},
+	{Hash: 2493044553, Block: 651, Properties: 2726},
+	{Hash: 1804948234, Block: 651, Properties: 2727},
+	{Hash: 1907541867, Block: 651, Properties: 2726},
+	{Hash: 242656704, Block: 651, Properties: 2727},
 }

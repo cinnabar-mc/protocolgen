@@ -9,5 +9,5 @@ var InfestedChiseledStoneBricks = Block{
 }
 
 var infestedChiseledStoneBricksStates = [...]State{
-	{Hash: 656057126, Block: 510, Properties: 984},
+	{Hash: 656057126, Block: 510, Properties: 1091},
 }

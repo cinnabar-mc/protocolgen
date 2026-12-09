@@ -9,5 +9,5 @@ var Blackstone = Block{
 }
 
 var blackstoneStates = [...]State{
-	{Hash: 2277266091, Block: 1301, Properties: 1918},
+	{Hash: 2277266091, Block: 1301, Properties: 2641},
 }

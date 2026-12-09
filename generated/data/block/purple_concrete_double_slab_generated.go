@@ -9,6 +9,6 @@ var PurpleConcreteDoubleSlab = Block{
 }
 
 var purpleConcreteDoubleSlabStates = [...]State{
-	{Hash: 57230484, Block: 142, Properties: 476},
-	{Hash: 271922729, Block: 142, Properties: 476},
+	{Hash: 57230484, Block: 142, Properties: 696},
+	{Hash: 271922729, Block: 142, Properties: 696},
 }

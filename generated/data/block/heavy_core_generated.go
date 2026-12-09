@@ -9,5 +9,5 @@ var HeavyCore = Block{
 }
 
 var heavyCoreStates = [...]State{
-	{Hash: 3169785434, Block: 1210, Properties: 3395},
+	{Hash: 3169785434, Block: 1210, Properties: 4515},
 }

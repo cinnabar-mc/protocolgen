@@ -9,7 +9,7 @@ var StrippedJungleLog = Block{
 }
 
 var strippedJungleLogStates = [...]State{
-	{Hash: 516789807, Block: 206, Properties: 428},
-	{Hash: 3756450532, Block: 206, Properties: 428},
-	{Hash: 1572096378, Block: 206, Properties: 428},
+	{Hash: 516789807, Block: 206, Properties: 463},
+	{Hash: 3756450532, Block: 206, Properties: 463},
+	{Hash: 1572096378, Block: 206, Properties: 463},
 }

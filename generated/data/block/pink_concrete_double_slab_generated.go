@@ -9,6 +9,6 @@ var PinkConcreteDoubleSlab = Block{
 }
 
 var pinkConcreteDoubleSlabStates = [...]State{
-	{Hash: 1613966628, Block: 1157, Properties: 476},
-	{Hash: 400800537, Block: 1157, Properties: 476},
+	{Hash: 1613966628, Block: 1157, Properties: 4452},
+	{Hash: 400800537, Block: 1157, Properties: 4452},
 }

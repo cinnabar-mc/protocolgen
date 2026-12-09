@@ -9,5 +9,5 @@ var Mycelium = Block{
 }
 
 var myceliumStates = [...]State{
-	{Hash: 1576129324, Block: 381, Properties: 1414},
+	{Hash: 1576129324, Block: 381, Properties: 1860},
 }

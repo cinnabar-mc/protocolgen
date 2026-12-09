@@ -9,16 +9,16 @@ var Barrel = Block{
 }
 
 var barrelStates = [...]State{
-	{Hash: 198111737, Block: 582, Properties: 1485},
-	{Hash: 501043176, Block: 582, Properties: 1485},
-	{Hash: 1071581843, Block: 582, Properties: 1485},
-	{Hash: 4094588762, Block: 582, Properties: 1485},
-	{Hash: 4152884613, Block: 582, Properties: 1485},
-	{Hash: 1814814452, Block: 582, Properties: 1485},
-	{Hash: 3437772462, Block: 582, Properties: 1485},
-	{Hash: 1556349747, Block: 582, Properties: 1485},
-	{Hash: 16275272, Block: 582, Properties: 1485},
-	{Hash: 854928037, Block: 582, Properties: 1485},
-	{Hash: 3097578042, Block: 582, Properties: 1485},
-	{Hash: 2870121023, Block: 582, Properties: 1485},
+	{Hash: 198111737, Block: 582, Properties: 1995},
+	{Hash: 501043176, Block: 582, Properties: 1995},
+	{Hash: 1071581843, Block: 582, Properties: 1995},
+	{Hash: 4094588762, Block: 582, Properties: 1995},
+	{Hash: 4152884613, Block: 582, Properties: 1995},
+	{Hash: 1814814452, Block: 582, Properties: 1995},
+	{Hash: 3437772462, Block: 582, Properties: 1995},
+	{Hash: 1556349747, Block: 582, Properties: 1995},
+	{Hash: 16275272, Block: 582, Properties: 1995},
+	{Hash: 854928037, Block: 582, Properties: 1995},
+	{Hash: 3097578042, Block: 582, Properties: 1995},
+	{Hash: 2870121023, Block: 582, Properties: 1995},
 }

@@ -9,6 +9,6 @@ var LightGrayWoolDoubleSlab = Block{
 }
 
 var lightGrayWoolDoubleSlabStates = [...]State{
-	{Hash: 614232078, Block: 1083, Properties: 68},
-	{Hash: 2800199111, Block: 1083, Properties: 68},
+	{Hash: 614232078, Block: 1083, Properties: 4144},
+	{Hash: 2800199111, Block: 1083, Properties: 4144},
 }

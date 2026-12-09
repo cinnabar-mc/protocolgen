@@ -9,5 +9,5 @@ var Slime = Block{
 }
 
 var slimeStates = [...]State{
-	{Hash: 3436513150, Block: 491, Properties: 1630},
+	{Hash: 3436513150, Block: 491, Properties: 2249},
 }

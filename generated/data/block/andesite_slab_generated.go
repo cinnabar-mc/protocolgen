@@ -9,6 +9,6 @@ var AndesiteSlab = Block{
 }
 
 var andesiteSlabStates = [...]State{
-	{Hash: 1480285677, Block: 980, Properties: 685},
-	{Hash: 3119241642, Block: 980, Properties: 686},
+	{Hash: 1480285677, Block: 980, Properties: 759},
+	{Hash: 3119241642, Block: 980, Properties: 760},
 }

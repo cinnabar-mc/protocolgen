@@ -9,5 +9,5 @@ var Conduit = Block{
 }
 
 var conduitStates = [...]State{
-	{Hash: 1729458390, Block: 490, Properties: 1629},
+	{Hash: 1729458390, Block: 490, Properties: 2248},
 }

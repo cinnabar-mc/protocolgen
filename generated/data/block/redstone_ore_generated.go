@@ -9,5 +9,5 @@ var RedstoneOre = Block{
 }
 
 var redstoneOreStates = [...]State{
-	{Hash: 180213920, Block: 503, Properties: 1084},
+	{Hash: 180213920, Block: 503, Properties: 1195},
 }

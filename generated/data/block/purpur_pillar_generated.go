@@ -9,7 +9,7 @@ var PurpurPillar = Block{
 }
 
 var purpurPillarStates = [...]State{
-	{Hash: 518574878, Block: 801, Properties: 2449},
-	{Hash: 1573881449, Block: 801, Properties: 2449},
-	{Hash: 3758235603, Block: 801, Properties: 2449},
+	{Hash: 518574878, Block: 801, Properties: 3317},
+	{Hash: 1573881449, Block: 801, Properties: 3317},
+	{Hash: 3758235603, Block: 801, Properties: 3317},
 }

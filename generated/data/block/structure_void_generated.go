@@ -9,5 +9,5 @@ var StructureVoid = Block{
 }
 
 var structureVoidStates = [...]State{
-	{Hash: 1150271535, Block: 474, Properties: 1589},
+	{Hash: 1150271535, Block: 474, Properties: 2206},
 }

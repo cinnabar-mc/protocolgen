@@ -9,12 +9,12 @@ var BrewingStand = Block{
 }
 
 var brewingStandStates = [...]State{
-	{Hash: 1742101107, Block: 1278, Properties: 3501},
-	{Hash: 2192686908, Block: 1278, Properties: 3501},
-	{Hash: 289017916, Block: 1278, Properties: 3501},
-	{Hash: 3645770099, Block: 1278, Properties: 3501},
-	{Hash: 686794536, Block: 1278, Properties: 3501},
-	{Hash: 3247993479, Block: 1278, Properties: 3501},
-	{Hash: 1344324487, Block: 1278, Properties: 3501},
-	{Hash: 2590463528, Block: 1278, Properties: 3501},
+	{Hash: 1742101107, Block: 1278, Properties: 4726},
+	{Hash: 2192686908, Block: 1278, Properties: 4726},
+	{Hash: 289017916, Block: 1278, Properties: 4726},
+	{Hash: 3645770099, Block: 1278, Properties: 4726},
+	{Hash: 686794536, Block: 1278, Properties: 4726},
+	{Hash: 3247993479, Block: 1278, Properties: 4726},
+	{Hash: 1344324487, Block: 1278, Properties: 4726},
+	{Hash: 2590463528, Block: 1278, Properties: 4726},
 }

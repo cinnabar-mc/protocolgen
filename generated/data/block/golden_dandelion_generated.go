@@ -9,5 +9,5 @@ var GoldenDandelion = Block{
 }
 
 var goldenDandelionStates = [...]State{
-	{Hash: 3536154713, Block: 138, Properties: 220},
+	{Hash: 3536154713, Block: 138, Properties: 253},
 }

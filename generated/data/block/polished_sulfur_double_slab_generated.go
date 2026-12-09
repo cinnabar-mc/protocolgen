@@ -9,6 +9,6 @@ var PolishedSulfurDoubleSlab = Block{
 }
 
 var polishedSulfurDoubleSlabStates = [...]State{
-	{Hash: 457464140, Block: 703, Properties: 257},
-	{Hash: 2134859153, Block: 703, Properties: 257},
+	{Hash: 457464140, Block: 703, Properties: 290},
+	{Hash: 2134859153, Block: 703, Properties: 290},
 }

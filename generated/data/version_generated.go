@@ -4,12 +4,12 @@ package data
 
 const (
 	SchemaVersion = 1
-	CloudburstRef = "dd2130a5f71c598cd6ce59e15bf4af29fdfe5be0"
+	CloudburstRef = "9a8789872e1d6137a301b190b453cb3b358eff6d"
 	// NativeRef pins native block, biome and item measurements independently of shapes.
 	NativeRef  = "bfd8f554a6cec60e5bdb150fd26d6da15676183f"
 	BDSVersion = "1.26.32.2"
 	// SemanticSourceLockSHA256 identifies the lock used for semantic generation.
-	SemanticSourceLockSHA256 = "f51f577d60a20c246f8ce88138872cc1936f241562dcd8929b5c037960373601"
+	SemanticSourceLockSHA256 = "40ed49821902dd2c8112c293f139e9f2aefa351f1d37daa8076d1a15fc418e16"
 )
 
 var GeneratedCounts = Counts{

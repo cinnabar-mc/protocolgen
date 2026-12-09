@@ -9,16 +9,16 @@ var RepeatingCommandBlock = Block{
 }
 
 var repeatingCommandBlockStates = [...]State{
-	{Hash: 69024718, Block: 1408, Properties: 3571},
-	{Hash: 7549895, Block: 1408, Properties: 3571},
-	{Hash: 191974364, Block: 1408, Properties: 3571},
-	{Hash: 130499541, Block: 1408, Properties: 3571},
-	{Hash: 314924010, Block: 1408, Properties: 3571},
-	{Hash: 253449187, Block: 1408, Properties: 3571},
-	{Hash: 44558571, Block: 1408, Properties: 3571},
-	{Hash: 106033394, Block: 1408, Properties: 3571},
-	{Hash: 167508217, Block: 1408, Properties: 3571},
-	{Hash: 228983040, Block: 1408, Properties: 3571},
-	{Hash: 4093626575, Block: 1408, Properties: 3571},
-	{Hash: 4155101398, Block: 1408, Properties: 3571},
+	{Hash: 69024718, Block: 1408, Properties: 4798},
+	{Hash: 7549895, Block: 1408, Properties: 4798},
+	{Hash: 191974364, Block: 1408, Properties: 4798},
+	{Hash: 130499541, Block: 1408, Properties: 4798},
+	{Hash: 314924010, Block: 1408, Properties: 4798},
+	{Hash: 253449187, Block: 1408, Properties: 4798},
+	{Hash: 44558571, Block: 1408, Properties: 4798},
+	{Hash: 106033394, Block: 1408, Properties: 4798},
+	{Hash: 167508217, Block: 1408, Properties: 4798},
+	{Hash: 228983040, Block: 1408, Properties: 4798},
+	{Hash: 4093626575, Block: 1408, Properties: 4798},
+	{Hash: 4155101398, Block: 1408, Properties: 4798},
 }

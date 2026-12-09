@@ -9,5 +9,5 @@ var WarpedPlanks = Block{
 }
 
 var warpedPlanksStates = [...]State{
-	{Hash: 1862290605, Block: 277, Properties: 1088},
+	{Hash: 1862290605, Block: 277, Properties: 1200},
 }

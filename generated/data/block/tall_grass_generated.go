@@ -9,6 +9,6 @@ var TallGrass = Block{
 }
 
 var tallGrassStates = [...]State{
-	{Hash: 4175527249, Block: 996, Properties: 2916},
-	{Hash: 3120220678, Block: 996, Properties: 2917},
+	{Hash: 4175527249, Block: 996, Properties: 3988},
+	{Hash: 3120220678, Block: 996, Properties: 3989},
 }

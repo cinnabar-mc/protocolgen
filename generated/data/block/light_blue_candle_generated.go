@@ -9,12 +9,12 @@ var LightBlueCandle = Block{
 }
 
 var lightBlueCandleStates = [...]State{
-	{Hash: 4067585498, Block: 595, Properties: 1904},
-	{Hash: 3306699029, Block: 595, Properties: 1905},
-	{Hash: 539768128, Block: 595, Properties: 1906},
-	{Hash: 2216341267, Block: 595, Properties: 1907},
-	{Hash: 827924773, Block: 595, Properties: 1908},
-	{Hash: 2251392458, Block: 595, Properties: 1909},
-	{Hash: 1595074699, Block: 595, Properties: 1910},
-	{Hash: 1161034696, Block: 595, Properties: 1911},
+	{Hash: 4067585498, Block: 595, Properties: 2625},
+	{Hash: 3306699029, Block: 595, Properties: 2626},
+	{Hash: 539768128, Block: 595, Properties: 2627},
+	{Hash: 2216341267, Block: 595, Properties: 2628},
+	{Hash: 827924773, Block: 595, Properties: 2629},
+	{Hash: 2251392458, Block: 595, Properties: 2630},
+	{Hash: 1595074699, Block: 595, Properties: 2631},
+	{Hash: 1161034696, Block: 595, Properties: 2632},
 }

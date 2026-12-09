@@ -9,6 +9,6 @@ var LightGrayConcreteSlab = Block{
 }
 
 var lightGrayConcreteSlabStates = [...]State{
-	{Hash: 719510501, Block: 1222, Properties: 308},
-	{Hash: 1684568626, Block: 1222, Properties: 309},
+	{Hash: 719510501, Block: 1222, Properties: 4557},
+	{Hash: 1684568626, Block: 1222, Properties: 4558},
 }

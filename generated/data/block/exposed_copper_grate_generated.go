@@ -9,5 +9,5 @@ var ExposedCopperGrate = Block{
 }
 
 var exposedCopperGrateStates = [...]State{
-	{Hash: 3030993633, Block: 735, Properties: 831},
+	{Hash: 3030993633, Block: 735, Properties: 905},
 }

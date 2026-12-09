@@ -9,5 +9,5 @@ var CrackedNetherBricks = Block{
 }
 
 var crackedNetherBricksStates = [...]State{
-	{Hash: 1014633093, Block: 593, Properties: 222},
+	{Hash: 1014633093, Block: 593, Properties: 255},
 }

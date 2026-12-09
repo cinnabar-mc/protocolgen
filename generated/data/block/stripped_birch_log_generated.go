@@ -9,7 +9,7 @@ var StrippedBirchLog = Block{
 }
 
 var strippedBirchLogStates = [...]State{
-	{Hash: 3526887645, Block: 880, Properties: 925},
-	{Hash: 2471581074, Block: 880, Properties: 925},
-	{Hash: 360967932, Block: 880, Properties: 925},
+	{Hash: 3526887645, Block: 880, Properties: 999},
+	{Hash: 2471581074, Block: 880, Properties: 999},
+	{Hash: 360967932, Block: 880, Properties: 999},
 }

@@ -9,16 +9,16 @@ var Dropper = Block{
 }
 
 var dropperStates = [...]State{
-	{Hash: 894753366, Block: 1233, Properties: 922},
-	{Hash: 9946113, Block: 1233, Properties: 922},
-	{Hash: 3700894404, Block: 1233, Properties: 922},
-	{Hash: 3017687071, Block: 1233, Properties: 922},
-	{Hash: 2995873834, Block: 1233, Properties: 922},
-	{Hash: 1843022821, Block: 1233, Properties: 922},
-	{Hash: 1950059937, Block: 1233, Properties: 922},
-	{Hash: 3249606838, Block: 1233, Properties: 922},
-	{Hash: 461233679, Block: 1233, Properties: 922},
-	{Hash: 1962380500, Block: 1233, Properties: 922},
-	{Hash: 4051180405, Block: 1233, Properties: 922},
-	{Hash: 787716250, Block: 1233, Properties: 922},
+	{Hash: 894753366, Block: 1233, Properties: 996},
+	{Hash: 9946113, Block: 1233, Properties: 996},
+	{Hash: 3700894404, Block: 1233, Properties: 996},
+	{Hash: 3017687071, Block: 1233, Properties: 996},
+	{Hash: 2995873834, Block: 1233, Properties: 996},
+	{Hash: 1843022821, Block: 1233, Properties: 996},
+	{Hash: 1950059937, Block: 1233, Properties: 996},
+	{Hash: 3249606838, Block: 1233, Properties: 996},
+	{Hash: 461233679, Block: 1233, Properties: 996},
+	{Hash: 1962380500, Block: 1233, Properties: 996},
+	{Hash: 4051180405, Block: 1233, Properties: 996},
+	{Hash: 787716250, Block: 1233, Properties: 996},
 }

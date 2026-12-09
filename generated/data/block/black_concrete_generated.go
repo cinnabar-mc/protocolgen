@@ -9,5 +9,5 @@ var BlackConcrete = Block{
 }
 
 var blackConcreteStates = [...]State{
-	{Hash: 227928282, Block: 1059, Properties: 3025},
+	{Hash: 227928282, Block: 1059, Properties: 4098},
 }

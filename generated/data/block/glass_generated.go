@@ -9,5 +9,5 @@ var Glass = Block{
 }
 
 var glassStates = [...]State{
-	{Hash: 927668178, Block: 933, Properties: 2770},
+	{Hash: 927668178, Block: 933, Properties: 3801},
 }

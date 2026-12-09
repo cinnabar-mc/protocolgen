@@ -9,5 +9,5 @@ var GoldOre = Block{
 }
 
 var goldOreStates = [...]State{
-	{Hash: 2144082742, Block: 271, Properties: 1084},
+	{Hash: 2144082742, Block: 271, Properties: 1195},
 }

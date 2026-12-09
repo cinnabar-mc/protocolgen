@@ -9,6 +9,6 @@ var MagentaWoolDoubleSlab = Block{
 }
 
 var magentaWoolDoubleSlabStates = [...]State{
-	{Hash: 1460045618, Block: 1104, Properties: 68},
-	{Hash: 3877203987, Block: 1104, Properties: 68},
+	{Hash: 1460045618, Block: 1104, Properties: 4212},
+	{Hash: 3877203987, Block: 1104, Properties: 4212},
 }

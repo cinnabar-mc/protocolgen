@@ -9,7 +9,7 @@ var StrippedPoplarLog = Block{
 }
 
 var strippedPoplarLogStates = [...]State{
-	{Hash: 1192710024, Block: 930, Properties: 2764},
-	{Hash: 2248016595, Block: 930, Properties: 2764},
-	{Hash: 63662441, Block: 930, Properties: 2764},
+	{Hash: 1192710024, Block: 930, Properties: 3795},
+	{Hash: 2248016595, Block: 930, Properties: 3795},
+	{Hash: 63662441, Block: 930, Properties: 3795},
 }

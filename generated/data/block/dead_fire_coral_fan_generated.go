@@ -9,6 +9,6 @@ var DeadFireCoralFan = Block{
 }
 
 var deadFireCoralFanStates = [...]State{
-	{Hash: 194525402, Block: 1074, Properties: 427},
-	{Hash: 133050579, Block: 1074, Properties: 427},
+	{Hash: 194525402, Block: 1074, Properties: 462},
+	{Hash: 133050579, Block: 1074, Properties: 462},
 }

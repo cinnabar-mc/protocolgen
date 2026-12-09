@@ -5,10 +5,10 @@ package block
 // SnowBrickSlab is the generated definition for minecraft:snow_brick_slab.
 var SnowBrickSlab = Block{
 	Name:           "minecraft:snow_brick_slab",
-	TranslationKey: "",
+	TranslationKey: "tile.snow_brick_slab.name",
 }
 
 var snowBrickSlabStates = [...]State{
-	{Hash: 2003876729, Block: 525, Properties: 1666},
-	{Hash: 4121162878, Block: 525, Properties: 1666},
+	{Hash: 2003876729, Block: 525, Properties: 2322},
+	{Hash: 4121162878, Block: 525, Properties: 2323},
 }
