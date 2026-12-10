@@ -101,5 +101,9 @@ See [NOTICE.md](NOTICE.md) for attribution.
 The `registry` package contains normalized NBT payloads for block states, data-driven
 blocks and complete item registry entries. Accessors return fresh byte slices.
 Consumers decode them with their own NBT library; this module remains dependency-free.
+`registry.DefinitionOnly` reports which data-driven blocks a remote client's palette
+contains only when the server advertises their definitions. It comes from the
+official sample behavior pack: a definition without a menu category only adds
+components to a natively registered block, which every remote palette contains.
 `ProtocolSnapshot` and `ReleaseChannel` connect the active catalog to its codec
 snapshot without confusing preview and retail labels.

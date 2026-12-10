@@ -16,7 +16,8 @@ inputs. `Sources.Read` also supports bundled local inputs and is for generators.
   registry/correction inputs. External packs remain outside the repository.
 - `internal/generator` and `cmd/generate` produce semantic values.
 - `internal/registrygen` and `cmd/registrygen` normalize block palettes, data-driven
-  block components and complete item component payloads.
+  block components and complete item component payloads, and classify data-driven
+  blocks from the locked sample pack's behavior definitions.
 - `internal/runtimegen` and `cmd/runtimegen` produce runtime item values and
   release metadata.
 - `internal/mininggen` and `cmd/mininggen` produce native block tool facts with provisional special-tool speed evidence.

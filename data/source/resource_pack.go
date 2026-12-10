@@ -217,3 +217,55 @@ func verifyResourcePack(dir string, expected map[string]resourcePackEntry) error
 	}
 	return nil
 }
+
+// BehaviorBlocks returns the block definitions in the locked official sample pack's
+// behavior_pack/blocks directory, keyed by file name, after authenticating the archive.
+func (s *Sources) BehaviorBlocks(ctx context.Context, cache string) (map[string][]byte, error) {
+	archive, err := s.Read(ctx, "resource_pack", cache)
+	if err != nil {
+		return nil, err
+	}
+	return behaviorBlocks(bytes.NewReader(archive))
+}
+
+// behaviorBlocks reads the JSON files directly inside behavior_pack/blocks.
+func behaviorBlocks(input io.Reader) (map[string][]byte, error) {
+	gz, err := gzip.NewReader(input)
+	if err != nil {
+		return nil, err
+	}
+	defer gz.Close()
+	reader := tar.NewReader(gz)
+	blocks := make(map[string][]byte)
+	var total int64
+	for {
+		header, err := reader.Next()
+		if err == io.EOF {
+			break
+		}
+		if err != nil {
+			return nil, err
+		}
+		_, relative, _ := strings.Cut(header.Name, "/")
+		name, found := strings.CutPrefix(relative, "behavior_pack/blocks/")
+		if !found || header.Typeflag != tar.TypeReg || strings.Contains(name, "/") || filepath.Ext(name) != ".json" {
+			continue
+		}
+		if header.Size < 0 || header.Size > (64<<20)-total {
+			return nil, fmt.Errorf("behavior block definitions exceed the size limit")
+		}
+		if _, exists := blocks[name]; exists {
+			return nil, fmt.Errorf("duplicate behavior block definition %q", header.Name)
+		}
+		total += header.Size
+		data, err := io.ReadAll(reader)
+		if err != nil {
+			return nil, err
+		}
+		blocks[name] = data
+	}
+	if len(blocks) == 0 {
+		return nil, fmt.Errorf("locked pack has no behavior_pack/blocks definitions")
+	}
+	return blocks, nil
+}

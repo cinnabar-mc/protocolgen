@@ -186,3 +186,28 @@ func resourcePackFixture(t *testing.T) (*Sources, string) {
 		"resource_pack": {Path: "pack.tar.gz", SHA256: fmt.Sprintf("%x", sha256.Sum256(archive))},
 	}}}, t.TempDir()
 }
+
+func TestBehaviorBlocksReadsOnlyBlockDefinitions(t *testing.T) {
+	archive := sampleArchive(t, []tar.Header{
+		{Name: "samples/behavior_pack/blocks/", Typeflag: tar.TypeDir},
+		{Name: "samples/behavior_pack/blocks/wall.block.json", Typeflag: tar.TypeReg},
+		{Name: "samples/behavior_pack/blocks/nested/other.block.json", Typeflag: tar.TypeReg},
+		{Name: "samples/behavior_pack/blocks/readme.txt", Typeflag: tar.TypeReg},
+		{Name: "samples/behavior_pack/items/item.json", Typeflag: tar.TypeReg},
+		{Name: "samples/resource_pack/blocks/wall.json", Typeflag: tar.TypeReg},
+	})
+	blocks, err := behaviorBlocks(bytes.NewReader(archive))
+	if err != nil {
+		t.Fatal(err)
+	}
+	if len(blocks) != 1 || string(blocks["wall.block.json"]) != "{}" {
+		t.Fatalf("behavior blocks = %v", blocks)
+	}
+	duplicate := sampleArchive(t, []tar.Header{
+		{Name: "samples/behavior_pack/blocks/wall.block.json", Typeflag: tar.TypeReg},
+		{Name: "samples/behavior_pack/blocks/wall.block.json", Typeflag: tar.TypeReg},
+	})
+	if _, err := behaviorBlocks(bytes.NewReader(duplicate)); err == nil || !strings.Contains(err.Error(), "duplicate") {
+		t.Fatalf("duplicate definition error = %v", err)
+	}
+}

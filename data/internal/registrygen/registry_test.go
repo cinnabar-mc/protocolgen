@@ -5,6 +5,7 @@ import (
 	"compress/gzip"
 	"context"
 	"encoding/json"
+	"fmt"
 	"github.com/bedrock-mc/protocolgen/data/source"
 	"os"
 	"path/filepath"
@@ -62,6 +63,23 @@ func TestGeneratePreservesRegistryContracts(t *testing.T) {
 	}
 }
 
+// TestComponentOnlyDefinitionsStayNative checks that only definitions with a menu category
+// are definition-only.
+func TestComponentOnlyDefinitionsStayNative(t *testing.T) {
+	driven := map[string]map[string]any{"minecraft:stairs": {}, "minecraft:wall": {}, "minecraft:null_wall": {}}
+	names, err := definitionOnlyBlocks(map[string][]byte{
+		"stairs.block.json":    definitionJSON("minecraft:stairs", `,"menu_category":{"category":"construction"}`),
+		"wall.block.json":      definitionJSON("minecraft:wall", ""),
+		"null_wall.block.json": definitionJSON("minecraft:null_wall", `,"menu_category":null`),
+	}, driven)
+	if err != nil {
+		t.Fatal(err)
+	}
+	if !reflect.DeepEqual(names, []string{"minecraft:stairs"}) {
+		t.Fatalf("definition-only blocks = %v", names)
+	}
+}
+
 // TestGenerateRejectsRegistryDrift checks incomplete joins and invalid source data.
 func TestGenerateRejectsRegistryDrift(t *testing.T) {
 	for _, test := range []struct {
@@ -90,6 +108,13 @@ func TestGenerateRejectsRegistryDrift(t *testing.T) {
 			states[1].Name = states[0].Name
 			in.BlockPalette = paletteNBT(t, states)
 		}, "duplicate block state"},
+		{"missing_behavior_definition", func(in *Inputs) { in.BlockDefinitions = map[string][]byte{} }, "no behavior definition"},
+		{"extra_behavior_definition", func(in *Inputs) {
+			in.BlockDefinitions["extra.block.json"] = definitionJSON("minecraft:extra", "")
+		}, "no data-driven components"},
+		{"duplicate_behavior_definition", func(in *Inputs) {
+			in.BlockDefinitions["copy.block.json"] = in.BlockDefinitions["z.block.json"]
+		}, "duplicate behavior definition"},
 		{"invalid_property_type", func(in *Inputs) {
 			states := fixtureStates()
 			states[0].States["invalid"] = float32(1)
@@ -132,6 +157,14 @@ func TestLockedRegistryOutput(t *testing.T) {
 		}
 		*file.out = data
 	}
+	cache, err := os.UserCacheDir()
+	if err != nil {
+		t.Fatal(err)
+	}
+	input.BlockDefinitions, err = inputs.BehaviorBlocks(context.Background(), filepath.Join(cache, "protocolgen-data"))
+	if err != nil {
+		t.Fatal(err)
+	}
 	files, err := Generate(input, "ignored-metadata")
 	if err != nil {
 		t.Fatal(err)
@@ -165,7 +198,13 @@ func registryFixture(t *testing.T) Inputs {
 		DataDrivenBlocks: sourceNBT(t, map[string]any{"minecraft:z": fixtureComponents()}),
 		ItemRegistry:     registry,
 		ItemComponents:   sourceNBT(t, map[string]any{"minecraft:z": fixtureComponents(), "minecraft:a": map[string]any{}}),
+		BlockDefinitions: map[string][]byte{"z.block.json": definitionJSON("minecraft:z", `,"menu_category":{"category":"nature"}`)},
 	}
+}
+
+// definitionJSON builds a behavior block definition with extra description fields.
+func definitionJSON(name, description string) []byte {
+	return fmt.Appendf(nil, `{"minecraft:block":{"description":{"identifier":%q%s}}}`, name, description)
 }
 
 // fixtureStates returns a non-lexical source palette with multiple NBT property types.
