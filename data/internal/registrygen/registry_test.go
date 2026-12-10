@@ -132,11 +132,12 @@ func TestGenerateRejectsRegistryDrift(t *testing.T) {
 }
 
 // TestLockedRegistryOutput checks the committed projection when authenticated
-// Cloudburst inputs are available locally for the release regeneration check.
+// Cloudburst inputs are available locally for the release regeneration check. It
+// reads the locked Mojang sample archive from the user cache, downloading it once.
 func TestLockedRegistryOutput(t *testing.T) {
 	dir := os.Getenv("PROTOCOLGEN_REGISTRY_DIR")
 	if dir == "" {
-		t.Skip("set PROTOCOLGEN_REGISTRY_DIR to the locked Cloudburst input directory")
+		t.Skip("set PROTOCOLGEN_REGISTRY_DIR to the locked Cloudburst input directory; the Mojang sample archive comes from the user cache or GitHub")
 	}
 	var input Inputs
 	inputs, err := source.Open("")
