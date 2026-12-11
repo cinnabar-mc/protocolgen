@@ -162,18 +162,23 @@ func TestLockedRegistryOutput(t *testing.T) {
 	if err != nil {
 		t.Fatal(err)
 	}
-	input.BlockDefinitions, err = inputs.BehaviorBlocks(context.Background(), filepath.Join(cache, "protocolgen-data"))
+	samplePack, err := inputs.Read(context.Background(), "resource_pack", filepath.Join(cache, "protocolgen-data"))
 	if err != nil {
 		t.Fatal(err)
 	}
-	files, err := Generate(input, "ignored-metadata")
+	input.BlockDefinitions, err = source.BehaviorBlocks(samplePack)
+	if err != nil {
+		t.Fatal(err)
+	}
+	digest, err := inputs.Lock.SHA256()
+	if err != nil {
+		t.Fatal(err)
+	}
+	files, err := Generate(input, digest)
 	if err != nil {
 		t.Fatal(err)
 	}
 	for name, data := range files {
-		if !strings.HasSuffix(name, ".nbt") {
-			continue
-		}
 		committed, err := os.ReadFile(filepath.Join("..", "..", "..", "generated", "data", filepath.FromSlash(name)))
 		if err != nil {
 			t.Fatal(err)

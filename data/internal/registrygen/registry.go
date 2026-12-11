@@ -55,6 +55,7 @@ func FromSources(ctx context.Context, sources *source.Sources, cache string) (ma
 		return nil, err
 	}
 	var input Inputs
+	var samplePack []byte
 	for _, field := range []struct {
 		name string
 		out  *[]byte
@@ -63,6 +64,7 @@ func FromSources(ctx context.Context, sources *source.Sources, cache string) (ma
 		{"data_driven_blocks", &input.DataDrivenBlocks},
 		{"item_registry", &input.ItemRegistry},
 		{"item_components", &input.ItemComponents},
+		{"resource_pack", &samplePack},
 	} {
 		data, err := sources.Read(ctx, field.name, cache)
 		if err != nil {
@@ -70,7 +72,7 @@ func FromSources(ctx context.Context, sources *source.Sources, cache string) (ma
 		}
 		*field.out = data
 	}
-	definitions, err := sources.BehaviorBlocks(ctx, cache)
+	definitions, err := source.BehaviorBlocks(samplePack)
 	if err != nil {
 		return nil, err
 	}
@@ -240,8 +242,8 @@ func definitionOnlyBlocks(definitions map[string][]byte, driven map[string]map[s
 		var definition struct {
 			Block struct {
 				Description struct {
-					Identifier   string          `json:"identifier"`
-					MenuCategory json.RawMessage `json:"menu_category"`
+					Identifier   string `json:"identifier"`
+					MenuCategory any    `json:"menu_category"`
 				} `json:"description"`
 			} `json:"minecraft:block"`
 		}
@@ -256,7 +258,7 @@ func definitionOnlyBlocks(definitions map[string][]byte, driven map[string]map[s
 			return nil, fmt.Errorf("duplicate behavior definition for %q", name)
 		}
 		seen[name] = true
-		if category := definition.Block.Description.MenuCategory; len(category) != 0 && string(category) != "null" {
+		if definition.Block.Description.MenuCategory != nil {
 			names = append(names, name)
 		}
 	}

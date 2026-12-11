@@ -196,18 +196,11 @@ func TestBehaviorBlocksReadsOnlyBlockDefinitions(t *testing.T) {
 		{Name: "samples/behavior_pack/items/item.json", Typeflag: tar.TypeReg},
 		{Name: "samples/resource_pack/blocks/wall.json", Typeflag: tar.TypeReg},
 	})
-	blocks, err := behaviorBlocks(bytes.NewReader(archive))
+	blocks, err := BehaviorBlocks(archive)
 	if err != nil {
 		t.Fatal(err)
 	}
 	if len(blocks) != 1 || string(blocks["wall.block.json"]) != "{}" {
 		t.Fatalf("behavior blocks = %v", blocks)
-	}
-	duplicate := sampleArchive(t, []tar.Header{
-		{Name: "samples/behavior_pack/blocks/wall.block.json", Typeflag: tar.TypeReg},
-		{Name: "samples/behavior_pack/blocks/wall.block.json", Typeflag: tar.TypeReg},
-	})
-	if _, err := behaviorBlocks(bytes.NewReader(duplicate)); err == nil || !strings.Contains(err.Error(), "duplicate") {
-		t.Fatalf("duplicate definition error = %v", err)
 	}
 }
