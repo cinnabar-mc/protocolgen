@@ -57,4 +57,5 @@ CI checks every Rust snapshot from the committed manifests. The source-based
 
 The `regen` targets need `MOJANG_DIR` and `ENDSTONE_DIR` checked out at the
 snapshot's `source-lock.json` revisions. CI checks `generated/data` by rerunning
-only the runtime, mining and registry generators, which need no external inputs.
+only the runtime, mining and registry generators, which download only their locked
+upstream inputs, including the Mojang sample archive.

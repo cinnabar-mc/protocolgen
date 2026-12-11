@@ -217,3 +217,32 @@ func verifyResourcePack(dir string, expected map[string]resourcePackEntry) error
 	}
 	return nil
 }
+
+// BehaviorBlocks returns the JSON files directly inside the sample archive's
+// behavior_pack/blocks directory, keyed by file name.
+func BehaviorBlocks(archive []byte) (map[string][]byte, error) {
+	gz, err := gzip.NewReader(bytes.NewReader(archive))
+	if err != nil {
+		return nil, err
+	}
+	defer gz.Close()
+	reader := tar.NewReader(gz)
+	blocks := make(map[string][]byte)
+	for {
+		header, err := reader.Next()
+		if err == io.EOF {
+			return blocks, nil
+		}
+		if err != nil {
+			return nil, err
+		}
+		_, relative, _ := strings.Cut(header.Name, "/")
+		name, found := strings.CutPrefix(relative, "behavior_pack/blocks/")
+		if !found || header.Typeflag != tar.TypeReg || strings.Contains(name, "/") || filepath.Ext(name) != ".json" {
+			continue
+		}
+		if blocks[name], err = io.ReadAll(reader); err != nil {
+			return nil, err
+		}
+	}
+}
