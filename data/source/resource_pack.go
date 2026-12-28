@@ -71,6 +71,9 @@ func (s *Sources) ResourcePack(ctx context.Context, cache string) (string, error
 			if _, err := extractResourcePack(bytes.NewReader(archive), staging); err != nil {
 				return "", err
 			}
+			if err := verifyResourcePack(staging, expected); err != nil {
+				return "", fmt.Errorf("verify extracted resource pack: %w", err)
+			}
 		}
 		// The rename fails when a concurrent caller installed this name first.
 		err := os.Rename(staging, dir)

@@ -52,8 +52,39 @@ func TestReadRemoteAuthenticatesCache(t *testing.T) {
 	}
 }
 
+func TestReadRemoteRepairsUnreadableCache(t *testing.T) {
+	inputs, err := Open("")
+	if err != nil {
+		t.Fatal(err)
+	}
+	payload := []byte("synthetic remote archive")
+	input := inputs.Lock.Inputs["resource_pack"]
+	input.SHA256 = fmt.Sprintf("%x", sha256.Sum256(payload))
+	inputs.Lock.Inputs["resource_pack"] = input
+	cache := t.TempDir()
+	path := filepath.Join(cache, input.SHA256)
+	if err := os.WriteFile(path, payload, 0o000); err != nil {
+		t.Fatal(err)
+	}
+	if _, err := os.ReadFile(path); err == nil {
+		t.Skip("test user can read files without read permission")
+	} else if !os.IsPermission(err) {
+		t.Fatal(err)
+	}
+	requests := serveDownloads(t, func(*http.Request) io.Reader { return bytes.NewReader(payload) })
+	if got, err := inputs.Read(t.Context(), "resource_pack", cache); err != nil || !bytes.Equal(got, payload) || *requests != 1 {
+		t.Fatalf("unreadable cache = %q, %v after %d requests", got, err, *requests)
+	}
+	if got, err := os.ReadFile(path); err != nil || !bytes.Equal(got, payload) {
+		t.Fatalf("cache was not repaired: %q, %v", got, err)
+	}
+}
+
 // TestReadRemoteSurvivesBadDownloads runs slow and stalled transfers on a fake clock.
 func TestReadRemoteSurvivesBadDownloads(t *testing.T) {
+	original := http.DefaultClient
+	http.DefaultClient = &http.Client{Timeout: 2 * time.Minute}
+	t.Cleanup(func() { http.DefaultClient = original })
 	payload := []byte("synthetic remote metadata")
 	complete := func(*http.Request) io.Reader { return bytes.NewReader(payload) }
 	stalled := func(request *http.Request) io.Reader {
@@ -79,7 +110,7 @@ func TestReadRemoteSurvivesBadDownloads(t *testing.T) {
 		requests int
 		fails    string
 	}{
-		{"slow", []func(*http.Request) io.Reader{slow}, 1, ""},
+		{"slow", []func(*http.Request) io.Reader{slow, slow}, 1, ""},
 		{"stalled once", []func(*http.Request) io.Reader{stalled, complete}, 2, ""},
 		{"truncated once", []func(*http.Request) io.Reader{truncated, complete}, 2, ""},
 		{"always stalled", []func(*http.Request) io.Reader{stalled, stalled}, 2, "no data for"},

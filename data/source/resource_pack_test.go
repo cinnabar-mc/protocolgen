@@ -152,6 +152,67 @@ func TestResourcePackPassesOverChangedCachedTree(t *testing.T) {
 	}
 }
 
+func TestResourcePackCaseCollisions(t *testing.T) {
+	archive := sampleArchive(t, []tar.Header{
+		{Name: "samples/resource_pack/manifest.json", Typeflag: tar.TypeReg},
+		{Name: "samples/resource_pack/textures/Stone.png", Typeflag: tar.TypeReg},
+		{Name: "samples/resource_pack/textures/stone.png", Typeflag: tar.TypeReg},
+	})
+	sources, err := Open("")
+	if err != nil {
+		t.Fatal(err)
+	}
+	input := sources.Lock.Inputs["resource_pack"]
+	input.SHA256 = fmt.Sprintf("%x", sha256.Sum256(archive))
+	sources.Lock.Inputs["resource_pack"] = input
+	for _, test := range []struct {
+		name   string
+		repair bool
+	}{{"initial install", false}, {"repair", true}} {
+		t.Run(test.name, func(t *testing.T) {
+			cache := t.TempDir()
+			if err := os.WriteFile(filepath.Join(cache, "CaseProbe"), nil, 0o600); err != nil {
+				t.Fatal(err)
+			}
+			_, probeErr := os.Stat(filepath.Join(cache, "caseprobe"))
+			if probeErr != nil && !os.IsNotExist(probeErr) {
+				t.Fatal(probeErr)
+			}
+			if err := os.WriteFile(filepath.Join(cache, input.SHA256), archive, 0o600); err != nil {
+				t.Fatal(err)
+			}
+			packs := filepath.Join(cache, "packs")
+			installed := 0
+			if test.repair {
+				if err := os.MkdirAll(filepath.Join(packs, input.SHA256), 0o755); err != nil {
+					t.Fatal(err)
+				}
+				installed++
+			}
+			root, err := sources.ResourcePack(t.Context(), cache)
+			if probeErr == nil {
+				if err == nil || root != "" {
+					t.Fatalf("case-insensitive cache returned incomplete pack %q, %v", root, err)
+				}
+				if entries, err := os.ReadDir(packs); err != nil || len(entries) != installed {
+					t.Fatalf("failed extraction left cache entries %v, %v; want %d", entries, err, installed)
+				}
+				return
+			}
+			if err != nil {
+				t.Fatal(err)
+			}
+			expected, err := extractResourcePack(bytes.NewReader(archive), "")
+			if err != nil {
+				t.Fatal(err)
+			}
+			if err := verifyResourcePack(filepath.Dir(root), expected); err != nil {
+				t.Fatal(err)
+			}
+		})
+	}
+}
+
 func TestResourcePackConcurrentInstallation(t *testing.T) {
 	sources, cache := resourcePackFixture(t)
 	const callers = 12

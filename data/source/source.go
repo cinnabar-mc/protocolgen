@@ -208,9 +208,6 @@ func (s *Sources) ReadRemote(ctx context.Context, name, cache string) ([]byte, e
 	if cache != "" {
 		cachePath = filepath.Join(cache, input.SHA256)
 		data, err := os.ReadFile(cachePath)
-		if err != nil && !os.IsNotExist(err) {
-			return nil, fmt.Errorf("read source cache: %w", err)
-		}
 		if data, err = authenticate(name, input, data, err); err == nil {
 			return data, nil
 		}
@@ -250,7 +247,8 @@ func download(ctx context.Context, url string) ([]byte, error) {
 	if err != nil {
 		return nil, err
 	}
-	response, err := http.DefaultClient.Do(request)
+	client := &http.Client{}
+	response, err := client.Do(request)
 	if err != nil {
 		return nil, err
 	}
