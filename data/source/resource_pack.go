@@ -15,7 +15,8 @@ import (
 )
 
 // ResourcePack returns the resource subtree of the locked official sample pack.
-// Every cached entry is checked against the authenticated archive before reuse.
+// Every cached entry is checked against the authenticated archive before reuse,
+// and a damaged tree is passed over for a fresh one from that archive.
 // Passing an empty cache selects the user's protocolgen-data cache directory.
 func (s *Sources) ResourcePack(ctx context.Context, cache string) (string, error) {
 	input, ok := s.Lock.Inputs["resource_pack"]
@@ -41,35 +42,48 @@ func (s *Sources) ResourcePack(ctx context.Context, cache string) (string, error
 	if !ok || manifest.directory {
 		return "", fmt.Errorf("locked pack has no resource_pack/manifest.json")
 	}
-	dir := filepath.Join(cache, "packs", input.SHA256)
-	root := filepath.Join(dir, "resource_pack")
-	if _, err := os.Lstat(dir); err == nil {
-		if err := verifyResourcePack(dir, expected); err != nil {
-			return "", fmt.Errorf("cached resource pack is invalid: %w; remove %q and retry", err, dir)
+	packs := filepath.Join(cache, "packs")
+	if err := os.MkdirAll(packs, 0o755); err != nil {
+		return "", err
+	}
+	staging := ""
+	// Another process may be reading an installed tree, so a damaged one is left in
+	// place and the next name is used.
+	for n := 0; ; n++ {
+		dir := filepath.Join(packs, input.SHA256)
+		if n > 0 {
+			dir += fmt.Sprintf("-%d", n)
 		}
-		return root, nil
-	} else if !os.IsNotExist(err) {
-		return "", err
-	}
-	if err := os.MkdirAll(filepath.Dir(dir), 0o755); err != nil {
-		return "", err
-	}
-	staging, err := os.MkdirTemp(filepath.Dir(dir), ".pack-*")
-	if err != nil {
-		return "", err
-	}
-	defer os.RemoveAll(staging)
-	if _, err := extractResourcePack(bytes.NewReader(archive), staging); err != nil {
-		return "", err
-	}
-	if err := os.Rename(staging, dir); err != nil {
-		// A concurrent caller may have installed the same archive. Accept its tree
-		// only after checking the same complete manifest used for ordinary reuse.
-		if validationErr := verifyResourcePack(dir, expected); validationErr != nil {
-			return "", fmt.Errorf("install resource pack: %w; cached tree is invalid: %v; remove %q and retry", err, validationErr, dir)
+		root := filepath.Join(dir, "resource_pack")
+		if _, err := os.Lstat(dir); err == nil {
+			if verifyResourcePack(dir, expected) == nil {
+				return root, nil
+			}
+			continue
+		} else if !os.IsNotExist(err) {
+			return "", err
+		}
+		if staging == "" {
+			if staging, err = os.MkdirTemp(packs, ".pack-*"); err != nil {
+				return "", err
+			}
+			defer os.RemoveAll(staging)
+			if _, err := extractResourcePack(bytes.NewReader(archive), staging); err != nil {
+				return "", err
+			}
+			if err := verifyResourcePack(staging, expected); err != nil {
+				return "", fmt.Errorf("verify extracted resource pack: %w", err)
+			}
+		}
+		// The rename fails when a concurrent caller installed this name first.
+		err := os.Rename(staging, dir)
+		if err == nil || verifyResourcePack(dir, expected) == nil {
+			return root, nil
+		}
+		if _, statErr := os.Lstat(dir); statErr != nil {
+			return "", err
 		}
 	}
-	return root, nil
 }
 
 // resourcePackEntry records the exact type and contents of an extracted entry.

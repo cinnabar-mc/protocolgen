@@ -122,7 +122,7 @@ regeneration additionally requires the local BDS inputs.
 
 `source.Open("")` loads the embedded lock. `Sources.Read` authenticates each
 input with SHA-256. `Sources.ResourcePack` downloads and extracts the locked
-sample resource pack into the user's cache. Texture, glyph and block-metadata
+sample resource pack into the user's cache, and extracts a fresh copy when a cached one is damaged. Texture, glyph and block-metadata
 capture tools share those pins while retaining their own processing logic.
 Raw packs, textures and executables are not published here.
 
