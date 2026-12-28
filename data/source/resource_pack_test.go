@@ -9,7 +9,6 @@ import (
 	"fmt"
 	"os"
 	"path/filepath"
-	"strings"
 	"sync"
 	"testing"
 )
@@ -92,7 +91,7 @@ func TestResourcePackRejectsEscapesAndLinks(t *testing.T) {
 	}
 }
 
-func TestResourcePackRejectsChangedCachedTree(t *testing.T) {
+func TestResourcePackRepairsChangedCachedTree(t *testing.T) {
 	for _, test := range []struct {
 		name   string
 		change func(string) error
@@ -121,11 +120,23 @@ func TestResourcePackRejectsChangedCachedTree(t *testing.T) {
 			if err := test.change(root); err != nil {
 				t.Fatal(err)
 			}
-			for range 2 {
-				got, err := sources.ResourcePack(context.Background(), cache)
-				if err == nil || got != "" || !strings.Contains(err.Error(), filepath.Dir(root)) || !strings.Contains(err.Error(), "remove") {
-					t.Fatalf("invalid cache returned %q, %v; want an error naming the directory to remove", got, err)
-				}
+			got, err := sources.ResourcePack(context.Background(), cache)
+			if err != nil || got != root {
+				t.Fatalf("damaged cache returned %q, %v", got, err)
+			}
+			archive, err := sources.Read(context.Background(), "resource_pack", "")
+			if err != nil {
+				t.Fatal(err)
+			}
+			expected, err := extractResourcePack(bytes.NewReader(archive), "")
+			if err != nil {
+				t.Fatal(err)
+			}
+			if err := verifyResourcePack(filepath.Dir(root), expected); err != nil {
+				t.Fatalf("cache was not repaired: %v", err)
+			}
+			if entries, err := os.ReadDir(filepath.Join(cache, "packs")); err != nil || len(entries) != 1 {
+				t.Fatalf("repair left %v behind, %v", entries, err)
 			}
 		})
 	}

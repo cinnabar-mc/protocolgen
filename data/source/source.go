@@ -195,6 +195,7 @@ func (s *Sources) Read(ctx context.Context, name, cache string) ([]byte, error) 
 
 // ReadRemote loads only a locked upstream input, rejecting local inputs. Downloaded
 // and cached bytes are authenticated without linking bundled generator payloads.
+// A damaged cache entry is downloaded again, and a failed download is retried once.
 func (s *Sources) ReadRemote(ctx context.Context, name, cache string) ([]byte, error) {
 	input, ok := s.Lock.Inputs[name]
 	if !ok {
@@ -203,45 +204,87 @@ func (s *Sources) ReadRemote(ctx context.Context, name, cache string) ([]byte, e
 	if input.Path != "" {
 		return nil, fmt.Errorf("source %q is local; use Read for generator inputs", name)
 	}
-	var data []byte
-	var err error
 	cachePath := ""
 	if cache != "" {
 		cachePath = filepath.Join(cache, input.SHA256)
-		data, err = os.ReadFile(cachePath)
+		data, err := os.ReadFile(cachePath)
 		if err != nil && !os.IsNotExist(err) {
 			return nil, fmt.Errorf("read source cache: %w", err)
 		}
-	}
-	if data == nil {
-		request, reqErr := http.NewRequestWithContext(ctx, http.MethodGet, s.URL(name), nil)
-		if reqErr != nil {
-			return nil, reqErr
-		}
-		client := &http.Client{Timeout: 2 * time.Minute}
-		response, reqErr := client.Do(request)
-		if reqErr != nil {
-			return nil, reqErr
-		}
-		defer response.Body.Close()
-		if response.StatusCode != http.StatusOK {
-			return nil, fmt.Errorf("fetch source %q: %s", name, response.Status)
-		}
-		const limit = 256 << 20
-		data, err = io.ReadAll(io.LimitReader(response.Body, limit+1))
-		if len(data) > limit {
-			return nil, fmt.Errorf("source %q exceeds %d bytes", name, limit)
-		}
-		if err == nil && fmt.Sprintf("%x", sha256.Sum256(data)) == input.SHA256 && cachePath != "" {
-			if err := os.MkdirAll(cache, 0o755); err != nil {
-				return nil, err
-			}
-			if err := writeCache(cachePath, data); err != nil {
-				return nil, err
-			}
+		if data, err = authenticate(name, input, data, err); err == nil {
+			return data, nil
 		}
 	}
-	return authenticate(name, input, data, err)
+	var data []byte
+	var err error
+	for range downloadAttempts {
+		data, err = download(ctx, s.URL(name))
+		if data, err = authenticate(name, input, data, err); err == nil {
+			break
+		}
+	}
+	if err != nil || cachePath == "" {
+		return data, err
+	}
+	if err := os.MkdirAll(cache, 0o755); err != nil {
+		return nil, err
+	}
+	if err := writeCache(cachePath, data); err != nil {
+		return nil, err
+	}
+	return data, nil
+}
+
+const (
+	downloadAttempts = 2
+	// The largest input is about 160 MB, which a slow link needs minutes to deliver.
+	downloadTimeout = 10 * time.Minute
+	stallTimeout    = time.Minute
+)
+
+// download fetches url once, giving up when no data arrives for stallTimeout.
+func download(ctx context.Context, url string) ([]byte, error) {
+	ctx, cancel := context.WithTimeout(ctx, downloadTimeout)
+	defer cancel()
+	ctx, abort := context.WithCancelCause(ctx)
+	defer abort(nil)
+	stall := time.AfterFunc(stallTimeout, func() { abort(fmt.Errorf("no data for %s", stallTimeout)) })
+	defer stall.Stop()
+	request, err := http.NewRequestWithContext(ctx, http.MethodGet, url, nil)
+	if err != nil {
+		return nil, err
+	}
+	response, err := http.DefaultClient.Do(request)
+	if err != nil {
+		return nil, err
+	}
+	defer response.Body.Close()
+	if response.StatusCode != http.StatusOK {
+		return nil, fmt.Errorf("unexpected status %s", response.Status)
+	}
+	const limit = 256 << 20
+	data, err := io.ReadAll(&stallReader{io.LimitReader(response.Body, limit+1), stall})
+	if len(data) > limit {
+		return nil, fmt.Errorf("download exceeds %d bytes", limit)
+	}
+	if err != nil && ctx.Err() != nil {
+		err = context.Cause(ctx)
+	}
+	return data, err
+}
+
+// stallReader restarts its timer whenever data arrives.
+type stallReader struct {
+	io.Reader
+	stall *time.Timer
+}
+
+func (r *stallReader) Read(p []byte) (int, error) {
+	n, err := r.Reader.Read(p)
+	if n > 0 {
+		r.stall.Reset(stallTimeout)
+	}
+	return n, err
 }
 
 // authenticate checks read errors and requires the exact digest declared by the lock.

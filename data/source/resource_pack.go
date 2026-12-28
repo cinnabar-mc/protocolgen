@@ -15,7 +15,8 @@ import (
 )
 
 // ResourcePack returns the resource subtree of the locked official sample pack.
-// Every cached entry is checked against the authenticated archive before reuse.
+// Every cached entry is checked against the authenticated archive before reuse,
+// and a damaged tree is replaced from that archive.
 // Passing an empty cache selects the user's protocolgen-data cache directory.
 func (s *Sources) ResourcePack(ctx context.Context, cache string) (string, error) {
 	input, ok := s.Lock.Inputs["resource_pack"]
@@ -43,13 +44,8 @@ func (s *Sources) ResourcePack(ctx context.Context, cache string) (string, error
 	}
 	dir := filepath.Join(cache, "packs", input.SHA256)
 	root := filepath.Join(dir, "resource_pack")
-	if _, err := os.Lstat(dir); err == nil {
-		if err := verifyResourcePack(dir, expected); err != nil {
-			return "", fmt.Errorf("cached resource pack is invalid: %w; remove %q and retry", err, dir)
-		}
+	if verifyResourcePack(dir, expected) == nil {
 		return root, nil
-	} else if !os.IsNotExist(err) {
-		return "", err
 	}
 	if err := os.MkdirAll(filepath.Dir(dir), 0o755); err != nil {
 		return "", err
@@ -63,10 +59,18 @@ func (s *Sources) ResourcePack(ctx context.Context, cache string) (string, error
 		return "", err
 	}
 	if err := os.Rename(staging, dir); err != nil {
-		// A concurrent caller may have installed the same archive. Accept its tree
-		// only after checking the same complete manifest used for ordinary reuse.
-		if validationErr := verifyResourcePack(dir, expected); validationErr != nil {
-			return "", fmt.Errorf("install resource pack: %w; cached tree is invalid: %v; remove %q and retry", err, validationErr, dir)
+		// A concurrent caller may have installed the same archive. Keep its tree if it
+		// is complete, and otherwise replace the damaged one.
+		if verifyResourcePack(dir, expected) == nil {
+			return root, nil
+		}
+		damaged := staging + ".damaged"
+		defer os.RemoveAll(damaged)
+		if err := os.Rename(dir, damaged); err != nil {
+			return "", fmt.Errorf("replace damaged resource pack: %w", err)
+		}
+		if err := os.Rename(staging, dir); err != nil {
+			return "", fmt.Errorf("install resource pack: %w", err)
 		}
 	}
 	return root, nil
