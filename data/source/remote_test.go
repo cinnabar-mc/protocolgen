@@ -80,6 +80,31 @@ func TestReadRemoteRepairsUnreadableCache(t *testing.T) {
 	}
 }
 
+func TestReadRemoteUsesConfiguredTransport(t *testing.T) {
+	inputs, err := Open("")
+	if err != nil {
+		t.Fatal(err)
+	}
+	payload := []byte("synthetic remote archive")
+	input := inputs.Lock.Inputs["resource_pack"]
+	input.SHA256 = fmt.Sprintf("%x", sha256.Sum256(payload))
+	inputs.Lock.Inputs["resource_pack"] = input
+
+	// The fallback transport cannot serve this archive.
+	fallback := serveDownloads(t, func(*http.Request) io.Reader { return strings.NewReader("fallback") })
+	original := http.DefaultClient
+	http.DefaultClient = &http.Client{Transport: transportFunc(func(request *http.Request) (*http.Response, error) {
+		if want := inputs.URL("resource_pack"); request.URL.String() != want {
+			t.Fatalf("request URL = %q, want %q", request.URL, want)
+		}
+		return &http.Response{StatusCode: http.StatusOK, Body: io.NopCloser(bytes.NewReader(payload)), Request: request}, nil
+	})}
+	t.Cleanup(func() { http.DefaultClient = original })
+	if got, err := inputs.ReadRemote(t.Context(), "resource_pack", ""); err != nil || !bytes.Equal(got, payload) || *fallback != 0 {
+		t.Fatalf("download = %q, %v after %d fallback requests", got, err, *fallback)
+	}
+}
+
 // TestReadRemoteSurvivesBadDownloads runs slow and stalled transfers on a fake clock.
 func TestReadRemoteSurvivesBadDownloads(t *testing.T) {
 	original := http.DefaultClient

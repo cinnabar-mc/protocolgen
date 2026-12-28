@@ -247,7 +247,10 @@ func download(ctx context.Context, url string) ([]byte, error) {
 	if err != nil {
 		return nil, err
 	}
-	client := &http.Client{}
+	// Keep the caller's HTTP configuration while letting the stall timer and
+	// request context control how long the download can run.
+	client := *http.DefaultClient
+	client.Timeout = 0
 	response, err := client.Do(request)
 	if err != nil {
 		return nil, err
