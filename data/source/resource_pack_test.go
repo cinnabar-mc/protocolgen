@@ -91,7 +91,7 @@ func TestResourcePackRejectsEscapesAndLinks(t *testing.T) {
 	}
 }
 
-func TestResourcePackRepairsChangedCachedTree(t *testing.T) {
+func TestResourcePackPassesOverChangedCachedTree(t *testing.T) {
 	for _, test := range []struct {
 		name   string
 		change func(string) error
@@ -120,10 +120,6 @@ func TestResourcePackRepairsChangedCachedTree(t *testing.T) {
 			if err := test.change(root); err != nil {
 				t.Fatal(err)
 			}
-			got, err := sources.ResourcePack(context.Background(), cache)
-			if err != nil || got != root {
-				t.Fatalf("damaged cache returned %q, %v", got, err)
-			}
 			archive, err := sources.Read(context.Background(), "resource_pack", "")
 			if err != nil {
 				t.Fatal(err)
@@ -132,11 +128,25 @@ func TestResourcePackRepairsChangedCachedTree(t *testing.T) {
 			if err != nil {
 				t.Fatal(err)
 			}
-			if err := verifyResourcePack(filepath.Dir(root), expected); err != nil {
-				t.Fatalf("cache was not repaired: %v", err)
+			const callers = 12
+			roots := make([]string, callers)
+			errs := make([]error, callers)
+			var workers sync.WaitGroup
+			for i := range callers {
+				workers.Go(func() {
+					if roots[i], errs[i] = sources.ResourcePack(context.Background(), cache); errs[i] == nil {
+						errs[i] = verifyResourcePack(filepath.Dir(roots[i]), expected)
+					}
+				})
 			}
-			if entries, err := os.ReadDir(filepath.Join(cache, "packs")); err != nil || len(entries) != 1 {
-				t.Fatalf("repair left %v behind, %v", entries, err)
+			workers.Wait()
+			for i := range callers {
+				if errs[i] != nil || roots[i] == root || roots[i] != roots[0] {
+					t.Fatalf("damaged cache returned %q, %v; first caller got %q", roots[i], errs[i], roots[0])
+				}
+			}
+			if entries, err := os.ReadDir(filepath.Join(cache, "packs")); err != nil || len(entries) != 2 {
+				t.Fatalf("cache holds %v, %v; want the damaged and the fresh tree", entries, err)
 			}
 		})
 	}

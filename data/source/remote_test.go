@@ -65,7 +65,7 @@ func TestReadRemoteSurvivesBadDownloads(t *testing.T) {
 	slow := func(request *http.Request) io.Reader {
 		body := iotest.OneByteReader(bytes.NewReader(payload))
 		return readerFunc(func(p []byte) (int, error) {
-			time.Sleep(10 * time.Second)
+			time.Sleep(50 * time.Second)
 			if err := request.Context().Err(); err != nil {
 				return 0, err
 			}

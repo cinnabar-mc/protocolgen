@@ -237,15 +237,11 @@ func (s *Sources) ReadRemote(ctx context.Context, name, cache string) ([]byte, e
 
 const (
 	downloadAttempts = 2
-	// The largest input is about 160 MB, which a slow link needs minutes to deliver.
-	downloadTimeout = 10 * time.Minute
-	stallTimeout    = time.Minute
+	stallTimeout     = time.Minute
 )
 
 // download fetches url once, giving up when no data arrives for stallTimeout.
 func download(ctx context.Context, url string) ([]byte, error) {
-	ctx, cancel := context.WithTimeout(ctx, downloadTimeout)
-	defer cancel()
 	ctx, abort := context.WithCancelCause(ctx)
 	defer abort(nil)
 	stall := time.AfterFunc(stallTimeout, func() { abort(fmt.Errorf("no data for %s", stallTimeout)) })
